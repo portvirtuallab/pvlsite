@@ -27,7 +27,9 @@ for (let a = 65; a < 91; a++) for (let b = 65; b < 91; b++) {
 }
 const countryOptions = [...new Set(countries)].sort((x, y) => x.localeCompare(y, 'en')).map((n) => `<option>${n}</option>`).join('');
 
-const blocks = { flow: flowText, modules: moduleTable, countries: countryOptions };
+const logos = JSON.parse(read('app/src/data/logos.json')).map((l) => `<li><img src="assets/media/logos/net-${l.id}.webp" alt="${l.name.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}" width="${l.w}" height="${l.h}"></li>`).join('\n');
+
+const blocks = { family: read('app/partials/family.html').trim(), news: read('app/partials/news.html').trim(), logos, flow: flowText, modules: moduleTable, countries: countryOptions };
 let changed = 0;
 for (const file of fs.readdirSync('.').filter((f) => f.endsWith('.html'))) {
   const before = read(file);
