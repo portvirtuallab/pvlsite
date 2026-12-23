@@ -33,10 +33,15 @@ export function Modules() {
         ))}
       </div>
       <div className="mods-detail" id="mod-detail" role="region" aria-live="polite" aria-label={`${m.name} module`}>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={m.icon} /></svg>
+        <div className="mods-top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d={m.icon} /></svg>
+          {m.logo && <img src={`assets/media/companies/${m.logo}.webp`} alt={`${m.company}, simulated company`} />}
+        </div>
         <h3>{m.name}</h3>
+        <p>{m.about}</p>
         <dl>
           <div><dt>Students practise</dt><dd>{m.practise}</dd></div>
+          <div><dt>Why it matters</dt><dd>{m.benefit}</dd></div>
           <div><dt>Educators can assess</dt><dd>{m.assess}</dd></div>
           <div className="mods-output"><dt>Example output</dt><dd>{m.output}</dd></div>
         </dl>

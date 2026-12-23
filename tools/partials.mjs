@@ -14,8 +14,8 @@ const fill = (s) => s.replace(/\{(\w+)\}/g, (_, k) => sea[k]);
 const flowText = `<ol class="flow-text">
 ${flow.stages.map((s) => `<li><h3>${s.title}</h3><p>${fill(s.change).replace('Bill of lading is', 'bill of lading is')} ${s.learn}</p><ul>${s.roles.map((id) => { const r = flow.roles[id]; return `<li><b>${fill(r.name)}.</b> ${fill(r.task)} Decision: ${fill(r.decision)} ${fill(r.depends)} Output: ${r.output.toLowerCase()}.</li>`; }).join('')}</ul></li>`).join('\n')}
 </ol>`;
-const moduleTable = `<div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Module</th><th scope="col">Students practise</th><th scope="col">Educators can assess</th><th scope="col">Example output</th></tr></thead><tbody>
-${modules.map((m) => `<tr id="module-${m.id}"><th scope="row">${m.name}</th><td>${m.practise}</td><td>${m.assess}</td><td>${m.output}</td></tr>`).join('\n')}
+const moduleTable = `<div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Module</th><th scope="col">Students practise</th><th scope="col">Why it matters</th><th scope="col">Educators can assess</th><th scope="col">Example output</th></tr></thead><tbody>
+${modules.map((m) => `<tr id="module-${m.id}"><th scope="row">${m.name}</th><td>${m.practise}</td><td>${m.benefit}</td><td>${m.assess}</td><td>${m.output}</td></tr>`).join('\n')}
 </tbody></table></div>`;
 
 const names = new Intl.DisplayNames('en', { type: 'region' });
@@ -29,7 +29,7 @@ const countryOptions = [...new Set(countries)].sort((x, y) => x.localeCompare(y,
 
 const logos = JSON.parse(read('app/src/data/logos.json')).map((l) => `<li><img src="assets/media/logos/net-${l.id}.webp" alt="${l.name.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}" width="${l.w}" height="${l.h}"></li>`).join('\n');
 
-const blocks = { family: read('app/partials/family.html').trim(), news: read('app/partials/news.html').trim(), logos, flow: flowText, modules: moduleTable, countries: countryOptions };
+const blocks = { family: read('app/partials/family.html').trim(), voices: read('app/partials/voices.html').trim(), news: read('app/partials/news.html').trim(), logos, flow: flowText, modules: moduleTable, countries: countryOptions };
 let changed = 0;
 for (const file of fs.readdirSync('.').filter((f) => f.endsWith('.html'))) {
   const before = read(file);

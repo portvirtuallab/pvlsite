@@ -10,7 +10,10 @@ They illustrate ports in general. They do not show Barcelona, and no carrier or 
 | `video-*` | youtube.com, Port Virtual Lab videos | Port Virtual Lab | Own material | 2026-12-23 | Converted |
 | `class-gmlse-*`, `elwyn-pitt.webp` | https://escolaeuropea.eu/did-you-know/capital-follows-capability-elwyn-pitt-gmlse/ | GMLSe and Escola Europea | Web use confirmed by Escola Europea | 2026-12-23 | Resized, converted |
 | `erp-offer*` | Click & Cargo, supplied by Escola Europea | Click & Cargo | Real screen, web use confirmed by Escola Europea | 2026-12-23 | Cropped; user name removed |
-| `ship-night-*`, `social-preview.jpg` | https://commons.wikimedia.org/wiki/File:Houston_Express_at_Burchardkai-753331.jpeg | Julius Silver | CC0 1.0 | 2026-12-23 | Resized, converted |
 | `logos/net-*` | Member list in `assets/network-data.js` | Each institution | Trademark of each institution, use confirmed by Escola Europea | 2026-12-23 | Margins trimmed, converted |
-| `family/*` | Escola Europea, own logos | Escola Europea | Own material | 2026-12-23 | Margins trimmed; small print removed from the Game logo |
+| `family/*` | Escola Europea, own logos | Escola Europea | Own material | 2026-12-23 | Margins trimmed |
 | `learner-gmlse`, `case-study*`, `talent-2026`, `flash-madrid`, `arete-sculpture` | Published news on escolaeuropea.eu | Escola Europea and partners | Web use confirmed by Escola Europea | 2026-12-23 | Cropped, resized, converted |
+| `hero-students-*`, `hero-container-*`, `hero-future-*`, `social-preview.jpg` | Supplied by Escola Europea | Escola Europea | Digital illustrations, not photographs of real people or places | 2026-12-23 | Resized, converted |
+| `course-*` | Supplied by Escola Europea, PVL courses | Escola Europea | Web use requested by Escola Europea | 2026-12-23 | Cropped, resized, converted |
+| `marisa-clavero.webp` | https://escolaeuropea.eu/wp-content/uploads/2025/05/Entrega-Arete_MarisaClavero.jpg | Escola Europea | Web use requested by Escola Europea | 2026-12-23 | Cropped, resized, converted |
+| `companies/*` | https://portvirtuallab.github.io/pvlpresentations/commercial/ | Escola Europea and Click & Cargo | Own marks and partner mark | 2026-12-23 | Margins trimmed, converted |

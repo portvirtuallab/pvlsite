@@ -60,3 +60,34 @@
     }).observe(view);
   });
 })();
+
+/* Cover images: they fade every seven seconds. Same rules as the carousel. */
+(function () {
+  'use strict';
+  var root = document.querySelector('[data-slides]');
+  if (!root) return;
+  var pics = [].slice.call(root.querySelectorAll('.ship-hero-slides picture'));
+  var ctl = root.querySelector('.ship-hero-ctl');
+  var dots = [].slice.call(ctl.querySelectorAll('[data-go]'));
+  var hold = ctl.querySelector('[data-hold]');
+  var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var at = 0, timer;
+
+  function show(i) {
+    at = i;
+    pics.forEach(function (p, n) {
+      p.classList.toggle('is-on', n === i);
+      if (n === i) p.querySelector('img').loading = 'eager';
+    });
+    dots.forEach(function (d, n) { d.setAttribute('aria-pressed', String(n === i)); });
+  }
+  function run() {
+    clearInterval(timer);
+    if (!paused) timer = setInterval(function () { if (!document.hidden) show((at + 1) % pics.length); }, 7000);
+    hold.textContent = paused ? 'Play' : 'Pause';
+  }
+  dots.forEach(function (d, n) { d.addEventListener('click', function () { show(n); run(); }); });
+  hold.addEventListener('click', function () { paused = !paused; run(); });
+  ctl.hidden = false;
+  run();
+})();

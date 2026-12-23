@@ -40,11 +40,21 @@
 <main id="main">
 
 <!-- HERO -->
-<section class="ship-hero">
-  <picture>
-    <source type="image/avif" srcset="assets/media/ship-night-900.avif 900w, assets/media/ship-night-1400.avif 1400w, assets/media/ship-night-2050.avif 2050w" sizes="100vw">
-    <img class="ship-hero-bg" src="assets/media/ship-night-1400.webp" srcset="assets/media/ship-night-900.webp 900w, assets/media/ship-night-1400.webp 1400w, assets/media/ship-night-2050.webp 2050w" sizes="100vw" width="2050" height="1381" fetchpriority="high" alt="A fully loaded container ship under blue gantry cranes at night, with a tug alongside">
-  </picture>
+<section class="ship-hero" data-slides>
+  <div class="ship-hero-slides">
+    <picture class="is-on">
+      <source type="image/avif" srcset="assets/media/hero-students-900.avif 900w, assets/media/hero-students-1817.avif 1817w" sizes="(max-width: 760px) 170vw, 100vw">
+      <img src="assets/media/hero-students-1817.webp" srcset="assets/media/hero-students-900.webp 900w, assets/media/hero-students-1817.webp 1817w" sizes="(max-width: 760px) 170vw, 100vw" width="1817" height="866" fetchpriority="high" alt="Illustration: two students bring a port to life above a laptop">
+    </picture>
+    <picture>
+      <source type="image/avif" srcset="assets/media/hero-container-900.avif 900w, assets/media/hero-container-1817.avif 1817w" sizes="(max-width: 760px) 170vw, 100vw">
+      <img src="assets/media/hero-container-1817.webp" srcset="assets/media/hero-container-900.webp 900w, assets/media/hero-container-1817.webp 1817w" sizes="(max-width: 760px) 170vw, 100vw" width="1817" height="866" loading="lazy" alt="Illustration: a hand places a container on a train beside a keyboard">
+    </picture>
+    <picture>
+      <source type="image/avif" srcset="assets/media/hero-future-900.avif 900w, assets/media/hero-future-1817.avif 1817w" sizes="(max-width: 760px) 170vw, 100vw">
+      <img src="assets/media/hero-future-1817.webp" srcset="assets/media/hero-future-900.webp 900w, assets/media/hero-future-1817.webp 1817w" sizes="(max-width: 760px) 170vw, 100vw" width="1817" height="866" loading="lazy" alt="Illustration: a student looks ahead, with a port terminal behind her">
+    </picture>
+  </div>
   <div class="ship-hero-copy">
     <span class="eyebrow">Train. Connect. Inspire.</span>
     <h1>Train the next generation of port and logistics professionals.</h1>
@@ -56,7 +66,7 @@
     </div>
     <small>The demo is a 60-minute session with our team.</small>
   </div>
-  <figure class="ship-hero-desk"><img src="assets/media/learner-gmlse.webp" width="560" height="840" alt="A learner working on Port Virtual Lab on a laptop"><figcaption>The same job, in the classroom</figcaption></figure>
+  <div class="ship-hero-ctl" role="group" aria-label="Cover images" hidden><button type="button" data-go="0" aria-label="Image 1 of 3" aria-pressed="true"></button><button type="button" data-go="1" aria-label="Image 2 of 3" aria-pressed="false"></button><button type="button" data-go="2" aria-label="Image 3 of 3" aria-pressed="false"></button><button type="button" data-hold>Pause</button></div>
 </section>
 
 <!-- PVL FAMILY -->
@@ -67,7 +77,7 @@
 <li><a href="solutions.html#openlab"><img src="assets/media/family/open-lab.webp" alt="Port Virtual Open Lab" width="880" height="260"><span>Your own lab for 12 months, run by your teachers.</span></a></li>
 <li><a href="solutions.html#flash"><img src="assets/media/family/flash.webp" alt="Port Virtual Flash" width="566" height="260"><span>One operation against the clock, in three hours.</span></a></li>
 <li><a href="port-virtual-world.html"><img src="assets/media/family/world.webp" alt="Port Virtual World" width="525" height="260"><span>Explore how port communities are built.</span></a></li>
-<li><a href="https://pvl-game.ctnaval.com/dashboard"><img src="assets/media/family/game.webp" alt="Port Virtual Game" width="496" height="260"><span>Trade across the Mediterranean and beat your rivals.</span></a></li>
+<li><a href="https://pvl-game.ctnaval.com/dashboard"><img src="assets/media/family/game.webp" alt="Port Virtual Game" width="505" height="260"><span>Trade across the Mediterranean and beat your rivals.</span></a></li>
 </ul>
 <!-- /partial:family -->
 </section>
@@ -216,21 +226,22 @@
 <!-- NINE MODULES -->
 <section class="section section--panel" id="modules" aria-labelledby="modules-title">
   <div class="flow-head">
-    <h2 id="modules-title">Nine modules, one connected operation</h2>
-    <p class="lead">Use one on its own, or combine them into a full intermodal journey.</p>
+    <h2 id="modules-title">Every mode of transport. One platform.</h2>
+    <p class="lead">Ten operational modules. Use one on its own, or combine them into a full intermodal journey.</p>
   </div>
   <div data-island="modules">
 <!-- partial:modules -->
-<div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Module</th><th scope="col">Students practise</th><th scope="col">Educators can assess</th><th scope="col">Example output</th></tr></thead><tbody>
-<tr id="module-maritime"><th scope="row">Maritime</th><td>Choose a sailing and meet cut-offs</td><td>Booking and document consistency</td><td>Shipping instructions</td></tr>
-<tr id="module-airfreight"><th scope="row">Airfreight</th><td>Balance urgency and chargeable weight</td><td>Routing and air cargo accuracy</td><td>Draft AWB</td></tr>
-<tr id="module-railway"><th scope="row">Railway</th><td>Plan an intermodal connection</td><td>Terminal and schedule feasibility</td><td>Rail itinerary</td></tr>
-<tr id="module-haulier"><th scope="row">Haulier</th><td>Dispatch vehicles within time windows</td><td>Response to a collection delay</td><td>Transport order</td></tr>
-<tr id="module-inland-navigation"><th scope="row">Inland Navigation</th><td>Coordinate barge and terminal slots</td><td>Transfer planning</td><td>Barge schedule</td></tr>
-<tr id="module-customs"><th scope="row">Customs</th><td>Reconcile commercial and shipment data</td><td>How discrepancies are detected</td><td>Document checklist</td></tr>
-<tr id="module-insurance"><th scope="row">Insurance</th><td>Identify exposures and compare cover</td><td>Reasoning behind risk decisions</td><td>Risk assessment</td></tr>
-<tr id="module-negotiation"><th scope="row">Negotiation</th><td>Defend a commercial offer</td><td>Concessions and communication</td><td>Revised quotation</td></tr>
-<tr id="module-bomb-dashboard"><th scope="row">BOMB Dashboard</th><td>Prioritise actions during disruption</td><td>Justification of operational choices</td><td>Incident review</td></tr>
+<div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Module</th><th scope="col">Students practise</th><th scope="col">Why it matters</th><th scope="col">Educators can assess</th><th scope="col">Example output</th></tr></thead><tbody>
+<tr id="module-maritime"><th scope="row">Maritime</th><td>Book containers with SDG Lines, issue the bill of lading and coordinate with the terminal.</td><td>Students understand how a port call really works, from end to end.</td><td>Booking and document consistency</td><td>Shipping instructions</td></tr>
+<tr id="module-airfreight"><th scope="row">Airfreight</th><td>Quote and book air cargo, prepare the air waybill and clear customs.</td><td>Students learn to work against the clock with real air cargo rules.</td><td>Routing and air cargo accuracy</td><td>Draft AWB</td></tr>
+<tr id="module-railway"><th scope="row">Railway</th><td>Design an intermodal rail solution and compare it with road.</td><td>Students discover sustainable alternatives and European corridors.</td><td>Terminal and schedule feasibility</td><td>Rail itinerary</td></tr>
+<tr id="module-haulier"><th scope="row">Haulier</th><td>Plan routes and trucks, assign slots and deliver cargo to the terminal.</td><td>Students see how road transport links the port with its hinterland.</td><td>Response to a collection delay</td><td>Transport order</td></tr>
+<tr id="module-inland-navigation"><th scope="row">Inland Navigation</th><td>Coordinate barge and terminal slots.</td><td>Students see how waterways fit into an intermodal chain.</td><td>Transfer planning</td><td>Barge schedule</td></tr>
+<tr id="module-commercial"><th scope="row">Commercial</th><td>Close an international sale in MEDtrade and choose the right Incoterm.</td><td>Students connect trade decisions with their logistics and cost impact.</td><td>Choice of Incoterm and its cost impact</td><td>Sales contract</td></tr>
+<tr id="module-customs"><th scope="row">Customs</th><td>Reconcile commercial and shipment data.</td><td>Students learn to find a discrepancy before it stops the cargo.</td><td>How discrepancies are detected</td><td>Document checklist</td></tr>
+<tr id="module-insurance"><th scope="row">Insurance</th><td>Assess the risks of a shipment, choose the right cover and insure the cargo with Play TTCircle.</td><td>Students see how risk and insurance shape the cost and safety of every operation.</td><td>Reasoning behind risk decisions</td><td>Risk assessment</td></tr>
+<tr id="module-negotiation"><th scope="row">Negotiation</th><td>Prepare a negotiation strategy, make offers and counter-offers and close agreements.</td><td>Students build the communication, persuasion and teamwork skills employers ask for.</td><td>Concessions and communication</td><td>Revised quotation</td></tr>
+<tr id="module-bomb-dashboard"><th scope="row">BOMB Dashboard</th><td>Analyse KPIs, react to incidents and take management decisions.</td><td>Students practise decision-making under pressure, with data.</td><td>Justification of operational choices</td><td>Incident review</td></tr>
 </tbody></table></div>
 <!-- /partial:modules -->
   </div>
@@ -265,14 +276,24 @@
   </div>
 </section>
 
-<section class="section voice-sec" aria-label="An educator’s view">
-  <figure class="voice">
-    <img src="assets/media/elwyn-pitt.webp" alt="Elwyn Pitt" width="360" height="400" loading="lazy">
-    <div>
-      <blockquote><p>“They make their mistakes in the simulation, not on a client’s cargo, and they start work confident and productive from day one.”</p></blockquote>
-      <figcaption><b>Elwyn Pitt</b> Managing Director, GMLSe, South Africa<br><a class="text-link" href="https://escolaeuropea.eu/did-you-know/capital-follows-capability-elwyn-pitt-gmlse/">Read the interview</a></figcaption>
-    </div>
-  </figure>
+<section class="section voice-sec" aria-labelledby="voices-title">
+  <div class="flow-head"><h2 id="voices-title">What teachers say</h2></div>
+<!-- partial:voices -->
+<div class="voices">
+<figure>
+<blockquote><p>“Students gain a better understanding of logistics processes while developing essential skills such as decision-making and problem-solving. PVL plays a crucial role in preparing students for the job market.”</p></blockquote>
+<figcaption><img src="assets/media/marisa-clavero.webp" alt="" width="360" height="400" loading="lazy"><span><b>Marisa Clavero</b>Institut eCAT Lluïsa Cura, Barcelona</span></figcaption>
+</figure>
+<figure>
+<blockquote><p>“They make their mistakes in the simulation, not on a client’s cargo, and they start work confident and productive from day one.”</p></blockquote>
+<figcaption><img src="assets/media/elwyn-pitt.webp" alt="" width="360" height="400" loading="lazy"><span><b>Elwyn Pitt</b>Managing Director, GMLSe, South Africa<a class="text-link" href="https://escolaeuropea.eu/did-you-know/capital-follows-capability-elwyn-pitt-gmlse/">Read the interview</a></span></figcaption>
+</figure>
+<figure>
+<blockquote><p>“The key advantage of PVL is that it transforms theoretical concepts into practical applications. It helps bridge the gap between academic learning and professional practice.”</p></blockquote>
+<figcaption><i aria-hidden="true">HG</i><span><b>Hilda Ghiara</b>Università di Genova, EMMP Masters programme</span></figcaption>
+</figure>
+</div>
+<!-- /partial:voices -->
 </section>
 
 <!-- NEWS -->
