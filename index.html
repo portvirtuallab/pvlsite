@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PVL.ONE — Empowering the next generation of port talent</title>
-<meta name="description" content="PVL.ONE, the Port Virtual Lab by Escola Europea: strategic immersive training for port communities, institutions and logistics ecosystems. 4,500+ participants trained across 11 countries.">
+<meta name="description" content="Student teams compare freight quotes, book transport and issue an invoice using simulated companies and a real ERP. 4,900+ participants, 11 countries.">
 <link rel="icon" href="assets/pvl-one.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/pvl.css">
+<link rel="stylesheet" href="assets/shipment.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -22,13 +23,15 @@
 <a href="chiron.html">CHIRON</a>
 <a href="proof.html">Why PVL</a>
 <a href="news.html">News &amp; Events</a>
+<a class="nav-demo" href="demo.html">Request a demo &#8594;</a>
 </nav>
 <div class="header-actions">
 <details class="login">
-<summary>Log in</summary>
+<summary>Training</summary>
 <div class="login-menu">
 <a href="training-access.html"><strong>PVL Platform</strong><span>Course access for participants</span></a>
 <a href="https://chiron.escolaeuropea.eu" target="_blank" rel="noopener"><strong>CHIRON</strong><span>For educators in the programme &#8599;</span></a>
+<a href="https://pvw.one/" target="_blank" rel="noopener"><strong>Port Virtual World</strong><span>Explore port communities &#8599;</span></a>
 </div>
 </details>
 <a class="btn btn-primary btn-sm" href="demo.html">Request a demo &#8594;</a>
@@ -40,13 +43,12 @@
 <!-- 1. HERO -->
 <section class="hero hero--image">
   <div class="hero-copy">
-    <span class="eyebrow">For port communities and institutions</span>
-    <h1>Empowering the next generation of <span>port talent</span>.</h1>
-    <p class="lead" style="margin-top:18px;">Your students run real trade, transport and port operations in a living digital port community: simulated companies, a live document flow and a real ERP.<!-- TODO: the simulated-company count is not confirmed, so no number is published (Style Guide v1.1, KeyFigures) --></p>
+    <span class="eyebrow">For training centres, universities and ports</span>
+    <h1>Teach logistics by putting students in charge of a <span>shipment</span>.</h1>
+    <p class="lead" style="margin-top:18px;">Student teams compare freight quotes, book transport and issue an invoice using simulated companies and a real freight forwarding ERP.<!-- TODO: the simulated-company count is not confirmed, so no number is published (Style Guide v1.1, KeyFigures) --></p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="demo.html">Request a demo <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
-      <a class="hero-link" href="chiron.html#register">Join a free Training of Trainers</a>
-      <a class="hero-link" href="#how">Watch the video</a>
+      <a class="hero-link" href="#try-a-shipment">Try a shipment</a>
     </div>
   </div>
   <div class="hero-visual">
@@ -90,6 +92,30 @@
   <!-- Built from the member list in assets/network-data.js. Logos are the
        institutions' own, as published on their entries in the network directory. -->
   <div class="logo-wall" data-logo-wall data-limit="12"></div>
+</section>
+
+<!-- TRY A SHIPMENT: interactive example, built by assets/shipment.js -->
+<section class="section section--panel" id="try-a-shipment" aria-labelledby="ship-title">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Try a shipment</span>
+      <h2 id="ship-title">Thirty seconds in<br>your students&rsquo; seat</h2>
+      <p>One file, two quotes and a client in a hurry. No account needed.</p>
+    </div>
+  </div>
+  <div class="ship" data-shipment hidden></div>
+  <details class="ship-text">
+    <summary>Read the whole operation as text</summary>
+    <ol>
+      <li>A client needs olive oil moved from Barcelona to Genoa, door to door, in 6 days. File MQ-01 goes to Playforwarding, the freight forwarder.</li>
+      <li>SDG Lines offers two quotes. Quote A costs &euro;900 and takes 8 days. Quote B costs &euro;1,100 and takes 5 days.</li>
+      <li>Play Haulier collects the cargo, the truck reaches the quay and the booking is confirmed.</li>
+      <li>The details in the file fill in the draft transport document.</li>
+      <li>The client pays &euro;1,350. Quote A leaves a margin of &euro;450 but arrives 2 days late. Quote B leaves &euro;250 and arrives on time.</li>
+    </ol>
+    <p>What would your students choose? <a href="demo.html">Request a demo</a></p>
+  </details>
+  <p class="figure-source">Illustrative example with simulated companies, prices and transit times.</p>
 </section>
 
 <!-- 3. THE TALENT GAP -->
@@ -361,6 +387,7 @@
   </div>
 </aside>
 <script src="assets/pvl.js"></script>
+<script src="assets/shipment.js"></script>
 <script src="assets/cookies.js"></script>
 <script src="assets/network-data.js"></script>
 <script src="assets/logowall.js"></script>
