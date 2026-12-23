@@ -16,6 +16,8 @@ $types = @{
   ".png"  = "image/png"
   ".jpg"  = "image/jpeg"
   ".json" = "application/json"
+  ".webp" = "image/webp"
+  ".avif" = "image/avif"
 }
 
 while ($listener.IsListening) {

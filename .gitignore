@@ -9,3 +9,6 @@ desktop.ini
 # local scratch
 *.log
 /tmp/
+
+# React islands: dependencies stay out of the repository
+app/node_modules/

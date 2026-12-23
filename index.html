@@ -3,122 +3,101 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PVL.ONE — Empowering the next generation of port talent</title>
-<meta name="description" content="Student teams compare freight quotes, book transport and issue an invoice using simulated companies and a real ERP. 4,900+ participants, 11 countries.">
+<title>PVL.ONE | Train the next generation of port and logistics professionals</title>
+<meta name="description" content="Port Virtual Lab brings a working port community into your classroom. Students take on industry roles and manage shipments together using a real freight forwarding ERP.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Train the next generation of port and logistics professionals">
+<meta property="og:description" content="Port Virtual Lab brings a working port community into your classroom.">
+<meta property="og:image" content="https://portvirtuallab.github.io/pvlsite/assets/media/social-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/pvl-one.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=Open+Sans:wght@400;600&display=swap">
 <link rel="stylesheet" href="assets/pvl.css">
-<link rel="stylesheet" href="assets/shipment.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
-<a class="brand" href="index.html"><img src="assets/pvl-one.svg" alt="PVL.ONE — Port Virtual Lab"><span class="brand-tag">Powered by Escola Europea</span></a>
-<nav class="main-nav" aria-label="Main">
+<div class="masthead">
+<a class="brand" href="index.html"><img src="assets/pvl-one.svg" alt="PVL.ONE, Port Virtual Lab: home"><span class="brand-tag">By Escola Europea</span></a>
+<a class="brand-escola" href="https://escolaeuropea.eu/"><img src="assets/escola-europea.png" alt="Escola Europea – Intermodal Transport" width="600" height="535"></a>
+</div>
+<nav class="main-nav" id="main-nav" aria-label="Main">
 <a href="product.html">Platform</a>
 <a href="solutions.html">Formats</a>
-<a href="audiences.html">Who it is for</a>
-<a href="chiron.html">CHIRON</a>
-<a href="proof.html">Why PVL</a>
-<a href="news.html">News &amp; Events</a>
-<a class="nav-demo" href="demo.html">Request a demo &#8594;</a>
+<a href="audiences.html">Who it’s for</a>
+<a href="proof.html">PVL Network</a>
+<a class="nav-demo" href="demo.html">Request a demo</a>
 </nav>
 <div class="header-actions">
-<details class="login">
-<summary>Training</summary>
-<div class="login-menu">
-<a href="training-access.html"><strong>PVL Platform</strong><span>Course access for participants</span></a>
-<a href="https://chiron.escolaeuropea.eu" target="_blank" rel="noopener"><strong>CHIRON</strong><span>For educators in the programme &#8599;</span></a>
-<a href="https://pvw.one/" target="_blank" rel="noopener"><strong>Port Virtual World</strong><span>Explore port communities &#8599;</span></a>
+<a class="nav-live" href="training-access.html">Live Platform</a>
+<a class="btn btn-primary btn-sm" href="demo.html">Request a demo</a>
 </div>
-</details>
-<a class="btn btn-primary btn-sm" href="demo.html">Request a demo &#8594;</a>
-</div>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </header>
 <main id="main">
 
-<!-- 1. HERO -->
-<section class="hero hero--image">
-  <div class="hero-copy">
-    <span class="eyebrow">For training centres, universities and ports</span>
-    <h1>Teach logistics by putting students in charge of a <span>shipment</span>.</h1>
-    <p class="lead" style="margin-top:18px;">Student teams compare freight quotes, book transport and issue an invoice using simulated companies and a real freight forwarding ERP.<!-- TODO: the simulated-company count is not confirmed, so no number is published (Style Guide v1.1, KeyFigures) --></p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="demo.html">Request a demo <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
-      <a class="hero-link" href="#try-a-shipment">Try a shipment</a>
-    </div>
-  </div>
-  <div class="hero-visual">
-    <div class="route-card">
-      <div class="route-top"><span>Import file &middot; Port Community Team 3</span><span class="live">Live</span></div>
-      <div class="route-map">
-        <div class="route-line"></div>
-        <div class="route-stop is-done"><b>QT</b><p>Quotation<small>Accepted</small></p></div>
-        <div class="route-stop is-done"><b>BK</b><p>Booking<small>Confirmed with the carrier</small></p></div>
-        <div class="route-stop is-active"><b>INV</b><p>Commercial invoice<small>Mismatch detected</small></p></div>
-        <div class="route-stop"><b>CUS</b><p>Customs declaration<small>Waiting for the corrected invoice</small></p></div>
-        <div class="route-stop"><b>CMR</b><p>CMR &amp; delivery<small>Next</small></p></div>
+<!-- HERO -->
+<section class="port-hero">
+  <div class="port-hero-copy">
+    <span class="eyebrow">Train. Connect. Inspire.</span>
+    <h1>Train the next generation of port and logistics professionals.</h1>
+    <p>Port Virtual Lab brings a working port community into your classroom.</p>
+    <p>Students take on industry roles and manage shipments together using a real freight forwarding ERP.</p>
+    <p>They learn how a decision at one desk affects every team that follows.</p>
+    <div class="port-hero-actions">
+      <div>
+        <a class="btn btn-primary" href="demo.html?from=home">Request a demo</a>
+        <small>A 60-minute session with our team.</small>
       </div>
-    </div>
-    <!-- TODO: one photograph of participants working in PVL, consent confirmed.
-         Candidates in Drive > A-Port Virtual Lab > Communication > Material Gráfico:
-         BCN ACTIVA Winner Team - 261021PVL.png, TOT_260626PVL FOTO.png.
-         The Style Guide allows one photograph of people per commercial piece. -->
-  </div>
-</section>
-
-<!-- 2. PROOF BAR -->
-<section class="section section--tight" aria-labelledby="figures-title">
-  <h2 id="figures-title" class="sr-only">PVL.ONE in figures</h2>
-  <div class="stat-strip" data-reveal>
-    <div><strong>4,900+</strong><span>Participants trained</span></div>
-    <div><strong>11</strong><span>Countries active</span></div>
-    <div><strong>34</strong><span>Training institutions</span></div>
-    <div><strong>4.93/5</strong><span>Satisfaction score</span></div>
-  </div>
-  <p class="figure-source">Source: PVL figures, as of November 2026. <!-- TODO: add the number of responses behind the satisfaction score -->Satisfaction score from participant surveys. Powered by Escola Europea &ndash; Intermodal Transport &middot; ISO 9001:2015 certified.</p>
-  <!-- TODO: "Institutions using PVL" logo wall. Hidden until each institution gives
-       written permission (Style Guide v1.1, PartnerStrip). Do not publish before then. -->
-</section>
-
-<section class="section section--tight" aria-labelledby="wall-home">
-  <div class="logo-wall-head">
-    <h2 id="wall-home">Institutions using PVL</h2>
-    <p data-logo-wall-count></p>
-  </div>
-  <!-- Built from the member list in assets/network-data.js. Logos are the
-       institutions' own, as published on their entries in the network directory. -->
-  <div class="logo-wall" data-logo-wall data-limit="12"></div>
-</section>
-
-<!-- TRY A SHIPMENT: interactive example, built by assets/shipment.js -->
-<section class="section section--panel" id="try-a-shipment" aria-labelledby="ship-title">
-  <div class="section-head">
-    <div>
-      <span class="eyebrow">Try a shipment</span>
-      <h2 id="ship-title">Thirty seconds in<br>your students&rsquo; seat</h2>
-      <p>One file, two quotes and a client in a hurry. No account needed.</p>
+      <a class="text-link" href="#operational-flow">Explore the operational flow</a>
     </div>
   </div>
-  <div class="ship" data-shipment hidden></div>
-  <details class="ship-text">
-    <summary>Read the whole operation as text</summary>
-    <ol>
-      <li>A client needs olive oil moved from Barcelona to Genoa, door to door, in 6 days. File MQ-01 goes to Playforwarding, the freight forwarder.</li>
-      <li>SDG Lines offers two quotes. Quote A costs &euro;900 and takes 8 days. Quote B costs &euro;1,100 and takes 5 days.</li>
-      <li>Play Haulier collects the cargo, the truck reaches the quay and the booking is confirmed.</li>
-      <li>The details in the file fill in the draft transport document.</li>
-      <li>The client pays &euro;1,350. Quote A leaves a margin of &euro;450 but arrives 2 days late. Quote B leaves &euro;250 and arrives on time.</li>
-    </ol>
-    <p>What would your students choose? <a href="demo.html">Request a demo</a></p>
-  </details>
-  <p class="figure-source">Illustrative example with simulated companies, prices and transit times.</p>
+  <div class="port-hero-photo">
+    <picture>
+      <source media="(max-width: 900px)" type="image/avif" srcset="assets/media/quay-wide-800.avif 800w, assets/media/quay-wide-1400.avif 1400w" sizes="100vw">
+      <source media="(max-width: 900px)" type="image/webp" srcset="assets/media/quay-wide-800.webp 800w, assets/media/quay-wide-1400.webp 1400w" sizes="100vw">
+      <source type="image/avif" srcset="assets/media/quay-tall-700.avif 700w, assets/media/quay-tall-1200.avif 1200w" sizes="50vw">
+      <img src="assets/media/quay-tall-1200.webp" srcset="assets/media/quay-tall-700.webp 700w, assets/media/quay-tall-1200.webp 1200w" sizes="50vw" width="1200" height="1215" fetchpriority="high" alt="A loaded container ship, barges and gantry cranes at a quay, with one red container waiting on the edge">
+    </picture>
+    <svg class="port-hero-thread" viewBox="0 0 1920 1944" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect x="1410" y="1036" width="406" height="161"/>
+      <path pathLength="1" d="M1613 1197V1480H-40"/>
+      <path pathLength="1" d="M-40 1480V1610H-240V1350H-100L-40 1410V1480M-100 1350V1410H-40M-200 1470H-85M-200 1520H-85M-200 1565H-130"/>
+    </svg>
+  </div>
 </section>
 
-<!-- 3. THE TALENT GAP -->
+<!-- INSTITUTIONS AND IMPACT -->
+<section class="section section--tight" aria-labelledby="impact-title">
+  <h2 id="impact-title" class="sr-only">PVL in figures</h2>
+  <dl class="impact">
+    <div><dt>Participants trained</dt><dd>4,900+</dd></div>
+    <div><dt>Countries active</dt><dd>11</dd></div>
+    <div><dt>Training institutions</dt><dd>34</dd></div>
+    <div><dt>Participant satisfaction</dt><dd>4.93/5</dd></div>
+  </dl>
+  <p class="figure-source">PVL figures as of November 2026. Satisfaction score from participant surveys.</p>
+  <h2 class="inst-title">Institutions using PVL</h2>
+  <ul class="inst-grid">
+    <li><img src="assets/media/logos/prat.webp" alt="Ajuntament del Prat de Llobregat" width="280" height="103" loading="lazy"></li>
+    <li><img src="assets/media/logos/bcn-activa.webp" alt="Barcelona Activa" width="252" height="72" loading="lazy"></li>
+    <li><img src="assets/media/logos/politecnics.webp" alt="Centre d’Estudis Politècnics" width="271" height="68" loading="lazy"></li>
+    <li><img src="assets/media/logos/lluisa-cura.webp" alt="eCAT Institut Lluïsa Cura" width="280" height="122" loading="lazy"></li>
+    <li><img src="assets/media/logos/santurtzi.webp" alt="FP Santurtzi LH" width="211" height="164" loading="lazy"></li>
+    <li><img src="assets/media/logos/isyl.webp" alt="Fondazione I.S.Y.L." width="246" height="145" loading="lazy"></li>
+    <li><img src="assets/media/logos/its-la-spezia.webp" alt="Fondazione ITS Academy La Spezia" width="280" height="106" loading="lazy"></li>
+    <li><img src="assets/media/logos/gmls.webp" alt="GMLSe" width="266" height="121" loading="lazy"></li>
+    <li><img src="assets/media/logos/lopez-vicuna.webp" alt="Centre López Vicuña" width="203" height="188" loading="lazy"></li>
+    <li><img src="assets/media/logos/ilb.webp" alt="Institut de Logística de Barcelona" width="234" height="122" loading="lazy"></li>
+    <li><img src="assets/media/logos/poblenou.webp" alt="Institut Poblenou – ECAIB" width="280" height="66" loading="lazy"></li>
+    <li><img src="assets/media/logos/caboto.webp" alt="ITS Academy Fondazione G. Caboto" width="211" height="177" loading="lazy"></li>
+  </ul>
+  <a class="text-link" href="proof.html#network">See every institution on the map</a>
+</section>
+
+<!-- THE TALENT GAP -->
 <section class="section">
   <div class="grid grid-2" style="gap:52px; align-items:center;">
     <div data-reveal>
@@ -142,237 +121,174 @@
   </div>
 </section>
 
-<!-- 4. HOW IT WORKS — the method is explained here, once -->
-<section class="section section--panel" id="how">
-  <div class="section-head" data-reveal>
-    <div>
-      <span class="eyebrow">How it works</span>
-      <h2>Students are active participants in<br>their own <span class="text-cyan">learning</span></h2>
-      <p>Constructivist learning is student-centred, built on discovery and inquiry. Instructors facilitate rather than lecture, which is what turns a class into an operation. We believe the tools of the sector should be open to the people learning it.</p>
-    </div>
-    <a class="btn btn-secondary" href="product.html">See the method in detail</a>
+<!-- FROM ZERO TO INVOICE -->
+<section class="section section--panel" id="operational-flow" aria-labelledby="flow-title">
+  <div class="flow-head">
+    <h2 id="flow-title">From zero to invoice.</h2>
+    <p class="lead">One shipment. Many roles. Every decision counts.</p>
   </div>
+  <div data-island="flow" class="island-flow">
+<!-- partial:flow -->
+<ol class="flow-text">
+<li><h3>Customer enquiry</h3><p>Cargo, destination and deadline open a job file. Spot the instructions that are missing before you quote.</p><ul><li><b>Shipper.</b> Describe the cargo, the destination and the date it is needed. Decision: Which offer to accept, on price, time and cover. The forwarder cannot quote until your instructions are complete. Output: shipping request.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
+<li><h3>Quotation and risk</h3><p>Routing, cost and cover sit side by side in one offer. Explain the trade-off to the client in plain words.</p><ul><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li><li><b>Cargo insurance.</b> Identify what could go wrong with this cargo on this route. Decision: What cover to recommend, and what it leaves out. The client carries any risk you do not explain. Output: risk assessment.</li></ul></li>
+<li><h3>Booking and collection</h3><p>Space is confirmed and a truck takes the unit to the quay, under a transport order. Plan backwards from the cut-off.</p><ul><li><b>Road dispatch.</b> Assign a truck and a driver inside the collection window. Decision: Which vehicle to send, and what to do if it runs late. The quay is expecting the unit before the cut-off. Output: transport order.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li></ul></li>
+<li><h3>Documents and clearance</h3><p>The invoice says 480 boxes and the packing list says 460. The team corrects it, then the bill of lading is drafted. Resolve a discrepancy before release, not after.</p><ul><li><b>Customs representative.</b> Compare the invoice, the packing list and the job file. Decision: Whether the file is ready to declare or needs a correction. The cargo stays where it is until the data agrees. Output: document checklist.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
+<li><h3>Main transport and arrival</h3><p>The unit is loaded, the pre-alert goes out and the port of Genoa prepares to receive it. Give the next team what it needs before it asks.</p><ul><li><b>Terminal operator.</b> Receive the unit and plan its transfer. Decision: Which units to move first when time is short. The sailing leaves with what you have loaded. Output: loading list.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li><li><b>Import agent.</b> Read the pre-alert and prepare receipt and delivery. Decision: When to book the final delivery. The receiving warehouse needs a time slot from you. Output: delivery order.</li></ul></li>
+<li><h3>Billing and review</h3><p>Actual costs are matched against the offer and the service invoice is issued in the ERP. Explain the margin, and the decisions behind it.</p><ul><li><b>Finance team.</b> Match every actual cost against the offer. Decision: Whether an extra cost can be charged or reduces the margin. The team learns what its decisions cost. Output: service invoice.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
+</ol>
+<!-- /partial:flow -->
+  </div>
+  <details class="flow-all">
+    <summary>Read the whole flow as text</summary>
+<!-- partial:flow -->
+<ol class="flow-text">
+<li><h3>Customer enquiry</h3><p>Cargo, destination and deadline open a job file. Spot the instructions that are missing before you quote.</p><ul><li><b>Shipper.</b> Describe the cargo, the destination and the date it is needed. Decision: Which offer to accept, on price, time and cover. The forwarder cannot quote until your instructions are complete. Output: shipping request.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
+<li><h3>Quotation and risk</h3><p>Routing, cost and cover sit side by side in one offer. Explain the trade-off to the client in plain words.</p><ul><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li><li><b>Cargo insurance.</b> Identify what could go wrong with this cargo on this route. Decision: What cover to recommend, and what it leaves out. The client carries any risk you do not explain. Output: risk assessment.</li></ul></li>
+<li><h3>Booking and collection</h3><p>Space is confirmed and a truck takes the unit to the quay, under a transport order. Plan backwards from the cut-off.</p><ul><li><b>Road dispatch.</b> Assign a truck and a driver inside the collection window. Decision: Which vehicle to send, and what to do if it runs late. The quay is expecting the unit before the cut-off. Output: transport order.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li></ul></li>
+<li><h3>Documents and clearance</h3><p>The invoice says 480 boxes and the packing list says 460. The team corrects it, then the bill of lading is drafted. Resolve a discrepancy before release, not after.</p><ul><li><b>Customs representative.</b> Compare the invoice, the packing list and the job file. Decision: Whether the file is ready to declare or needs a correction. The cargo stays where it is until the data agrees. Output: document checklist.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
+<li><h3>Main transport and arrival</h3><p>The unit is loaded, the pre-alert goes out and the port of Genoa prepares to receive it. Give the next team what it needs before it asks.</p><ul><li><b>Terminal operator.</b> Receive the unit and plan its transfer. Decision: Which units to move first when time is short. The sailing leaves with what you have loaded. Output: loading list.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li><li><b>Import agent.</b> Read the pre-alert and prepare receipt and delivery. Decision: When to book the final delivery. The receiving warehouse needs a time slot from you. Output: delivery order.</li></ul></li>
+<li><h3>Billing and review</h3><p>Actual costs are matched against the offer and the service invoice is issued in the ERP. Explain the margin, and the decisions behind it.</p><ul><li><b>Finance team.</b> Match every actual cost against the offer. Decision: Whether an extra cost can be charged or reduces the margin. The team learns what its decisions cost. Output: service invoice.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
+</ol>
+<!-- /partial:flow -->
+  </details>
+  <p class="figure-source">Teaching example with simulated companies, prices and dates.</p>
+</section>
 
-  <h3 class="path-title">One operation, end to end</h3>
-  <p class="path-intro">The path every team follows, repeated in each transport module.</p>
-  <ol class="op-path" data-reveal>
-    <li><span class="op-n">01</span><b>Quotation</b><small>The commercial offer</small></li>
-    <li><span class="op-n">02</span><b>Export shipment</b><small>Opened in Click &amp; Cargo</small></li>
-    <li><span class="op-n">03</span><b>Documents</b><small>Transport order, customs, B/L</small></li>
-    <li><span class="op-n">04</span><b>Send</b><small>Pre-alert to the counterpart</small></li>
-    <li><span class="op-n">05</span><b>Import shipment</b><small>Received and checked</small></li>
-    <li><span class="op-n is-last">06</span><b>Billing</b><small>The file is closed</small></li>
-  </ol>
-
-  <div class="grid grid-2" style="gap:24px; margin-top:34px; align-items:start;">
+<!-- LEARNING BY DOING -->
+<section class="section" id="how" aria-labelledby="learn-title">
+  <div class="learn">
+    <div>
+      <h2 id="learn-title">Students run the operation. Teachers guide the learning.</h2>
+      <p class="lead">PVL uses a constructivist approach. Students build knowledge by making decisions, comparing outcomes and explaining their choices. Teachers set the challenge, introduce incidents and guide the debrief.</p>
+      <h3>What one shipment lets you assess</h3>
+      <dl class="learn-list">
+        <div><dt>Teamwork</dt><dd>Did each desk pass on what the next one needed?</dd></div>
+        <div><dt>Technical choices</dt><dd>Do the route, the cost and the documents hold together?</dd></div>
+        <div><dt>Communication</dt><dd>Can the team explain a delay to its client, and its margin to you?</dd></div>
+      </dl>
+    </div>
     <a class="video-facade" href="https://www.youtube.com/watch?v=quLtCtCMr9U" target="_blank" rel="noopener" data-reveal aria-label="Play the Port Virtual Lab video on YouTube">
-      <img class="video-thumb" src="https://i.ytimg.com/vi/quLtCtCMr9U/hqdefault.jpg" alt="" loading="lazy" aria-hidden="true">
+      <img class="video-thumb" src="assets/media/video-quLtCtCMr9U.webp" alt="" loading="lazy" aria-hidden="true">
       <span class="video-facade-inner">
         <span class="video-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span>
         <h3>Transforming logistics training with immersive simulations</h3>
-        <p>Watch on YouTube &#8599; &mdash; the video plays here once you accept cookies.</p>
+        <p>Opens on YouTube &#8599;</p>
       </span>
     </a>
-    <div class="card" style="padding:30px; border-left:3px solid var(--cyan);" data-reveal>
-      <span class="eyebrow">The role brief &middot; Freight Forwarder</span>
-      <p style="font-size:17px; line-height:1.75; color:var(--ink); margin-top:12px;">&ldquo;You have been selected to play a key role as a <strong>Freight Forwarder</strong>, representing a Port Community Team. Your role is crucial in ensuring the smooth transportation of goods from one place to another: coordinating with carriers, handling documentation and ensuring compliance with all necessary regulations.&rdquo;</p>
-      <p class="small">This is what a participant reads when a simulation begins. From there on, every decision is theirs.</p>
-      <a class="card-foot" href="hub-modules.html">See a module inside the Training Hub &#8599;</a>
-    </div>
   </div>
 </section>
 
-<!-- 5. NINE MODULES -->
-<section class="section">
-  <div class="section-head" data-reveal>
-    <div>
-      <span class="eyebrow">Nine modules</span>
-      <h2>One integrated<br>experience</h2>
-      <p>Each module replicates a specific sector of the port-logistics chain, activated on its own or combined into a fully intermodal journey.</p>
-    </div>
-    <a class="btn btn-secondary" href="product.html#modules">See every module</a>
+<!-- NINE MODULES -->
+<section class="section section--panel" id="modules" aria-labelledby="modules-title">
+  <div class="flow-head">
+    <h2 id="modules-title">Nine modules, one connected operation</h2>
+    <p class="lead">Use one on its own, or combine them into a full intermodal journey.</p>
   </div>
-  <div class="grid grid-3">
-    <a class="module-card m-maritime" href="product.html#modules" data-reveal><span class="icon">MAR</span><span class="arrow">&#8599;</span><span class="label">Maritime</span><h3>Maritime</h3><p>Sea freight, port operations, vessel scheduling and containerisation.</p></a>
-    <a class="module-card m-air" href="product.html#modules" data-reveal><span class="icon">AIR</span><span class="arrow">&#8599;</span><span class="label">Airfreight</span><h3>Airfreight</h3><p>Time-sensitive cargo, AWB, packaging and IATA documentation.</p></a>
-    <a class="module-card m-rail" href="product.html#modules" data-reveal><span class="icon">RWY</span><span class="arrow">&#8599;</span><span class="label">Railway</span><h3>Railway</h3><p>Intermodal rail, EU corridors and SDG railway operations.</p></a>
-    <a class="module-card m-import" href="product.html#modules" data-reveal><span class="icon">HAU</span><span class="arrow">&#8599;</span><span class="label">Haulier</span><h3>Haulier</h3><p>Last-mile transport, CMR, dispatch and terminal coordination.</p></a>
-    <a class="module-card m-commercial" href="product.html#modules" data-reveal><span class="icon">INL</span><span class="arrow">&#8599;</span><span class="label">Inland Navigation</span><h3>Inland Navigation</h3><p>River transport, barge operations, cargo handling and terminals.</p></a>
-    <a class="module-card m-maritime" href="product.html#modules" data-reveal><span class="icon">CUS</span><span class="arrow">&#8599;</span><span class="label">Customs</span><h3>Customs</h3><p>Clearance, documentation control, tariff management and border coordination.</p></a>
-    <a class="module-card m-import" href="product.html#modules" data-reveal><span class="icon">INS</span><span class="arrow">&#8599;</span><span class="label">Insurance</span><h3>Insurance</h3><p>Cargo insurance, risk assessment, claims handling and policy coordination.</p></a>
-    <a class="module-card m-game" href="product.html#modules" data-reveal><span class="icon">NEG</span><span class="arrow">&#8599;</span><span class="label">Negotiation</span><h3>Negotiation</h3><p>Deal negotiation, persuasive offers, case-study simulation and final evaluation.</p></a>
-    <a class="module-card m-air" href="product.html#modules" data-reveal><span class="icon">BMB</span><span class="arrow">&#8599;</span><span class="label">BOMB Dashboard</span><h3>BOMB Dashboard</h3><p>Business decisions under pressure: incidents, disruption and KPI analysis.</p></a>
+  <div data-island="modules">
+<!-- partial:modules -->
+<div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Module</th><th scope="col">Students practise</th><th scope="col">Educators can assess</th><th scope="col">Example output</th></tr></thead><tbody>
+<tr id="module-maritime"><th scope="row">Maritime</th><td>Choose a sailing and meet cut-offs</td><td>Booking and document consistency</td><td>Shipping instructions</td></tr>
+<tr id="module-airfreight"><th scope="row">Airfreight</th><td>Balance urgency and chargeable weight</td><td>Routing and air cargo accuracy</td><td>Draft AWB</td></tr>
+<tr id="module-railway"><th scope="row">Railway</th><td>Plan an intermodal connection</td><td>Terminal and schedule feasibility</td><td>Rail itinerary</td></tr>
+<tr id="module-haulier"><th scope="row">Haulier</th><td>Dispatch vehicles within time windows</td><td>Response to a collection delay</td><td>Transport order</td></tr>
+<tr id="module-inland-navigation"><th scope="row">Inland Navigation</th><td>Coordinate barge and terminal slots</td><td>Transfer planning</td><td>Barge schedule</td></tr>
+<tr id="module-customs"><th scope="row">Customs</th><td>Reconcile commercial and shipment data</td><td>How discrepancies are detected</td><td>Document checklist</td></tr>
+<tr id="module-insurance"><th scope="row">Insurance</th><td>Identify exposures and compare cover</td><td>Reasoning behind risk decisions</td><td>Risk assessment</td></tr>
+<tr id="module-negotiation"><th scope="row">Negotiation</th><td>Defend a commercial offer</td><td>Concessions and communication</td><td>Revised quotation</td></tr>
+<tr id="module-bomb-dashboard"><th scope="row">BOMB Dashboard</th><td>Prioritise actions during disruption</td><td>Justification of operational choices</td><td>Incident review</td></tr>
+</tbody></table></div>
+<!-- /partial:modules -->
   </div>
+  <a class="text-link" href="product.html#modules">Explore all modules</a>
 </section>
 
-<!-- 6. THREE FORMATS -->
-<section class="section section--panel" id="entry">
-  <div class="section-head" data-reveal>
-    <div>
-      <span class="eyebrow">Three ways in</span>
-      <h2>Pick the level<br>of commitment</h2>
-      <p>From a three-hour event to a full year of self-managed institutional access. Every format is quoted on request.</p>
-    </div>
-    <a class="btn btn-secondary" href="solutions.html">Compare the formats</a>
-  </div>
-  <div class="grid grid-3">
-    <div class="card" data-reveal>
-      <h3>Flash</h3>
-      <p class="format-meta">3 hours &middot; online or hybrid &middot; facilitated by Escola Europea</p>
-      <p>A gamified session for conferences and events. Teams of two to four run one operation from end to end.</p>
-      <a class="card-foot" href="solutions.html#flash">What Flash includes &#8599;</a>
-    </div>
-    <div class="card" data-reveal>
-      <h3>PVL Immersion Course</h3>
-      <p class="format-meta">9 days &middot; facilitated, with educator training &middot; Escola Europea certification</p>
-      <p>The established programme, tailored to your institution, with all materials and ERP access.</p>
-      <a class="card-foot" href="solutions.html#immersion">What the course includes &#8599;</a>
-    </div>
-    <div class="card card--featured" data-reveal>
-      <span class="badge" style="background:var(--grad-sun); color:var(--navy);">Most popular</span>
+<!-- FORMATS -->
+<section class="section" id="entry" aria-labelledby="formats-title">
+  <div class="flow-head"><h2 id="formats-title">Choose how your students learn with PVL</h2></div>
+  <div class="formats">
+    <article>
+      <svg viewBox="0 0 300 150" aria-hidden="true"><g fill="none" stroke="#164194" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="150" cy="76" r="56"/><path d="M150 26v8M150 118v8M100 76h8M192 76h8"/><path d="M20 126h64M216 126h64"/><path d="M36 126v-22h32v22M232 126v-22h32v22M44 104V92h16v12M240 104V92h16v12"/></g><path d="M150 76V20a56 56 0 0 1 56 56z" fill="#F9B233"/><path d="M150 40v36h34" fill="none" stroke="#164194" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/></svg>
+      <h3>PVL Flash</h3>
+      <p class="formats-meta">3 hours, facilitated by Escola Europea</p>
+      <p>Teams of two to four run one operation from end to end at your event or conference.</p>
+      <a class="text-link" href="solutions.html#flash">See PVL Flash</a>
+    </article>
+    <article>
+      <svg viewBox="0 0 300 150" aria-hidden="true"><g fill="none" stroke="#164194" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M48 14h45v34h-45z"/><path d="M101 14h45v34h-45z"/><path d="M154 14h45v34h-45z"/><path d="M207 14h45v34h-45z"/><path d="M48 58h45v34h-45z"/><path d="M101 58h45v34h-45z"/><path d="M154 58h45v34h-45z"/><path d="M207 58h45v34h-45z"/><path d="M48 102h45v34h-45z"/><path d="M101 102h45v34h-45z"/><path d="M154 102h45v34h-45z"/><path d="M207 102h45v34h-45z"/></g><path d="M48 14h45v34H48z" fill="#F9B233" stroke="#164194" stroke-width="3"/><path d="M60 32l7 7 13-15" fill="none" stroke="#164194" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <h3>Open Lab</h3>
-      <p class="format-meta">12 months &middot; self-managed by your institution &middot; 20 accounts</p>
-      <p>Your own delegation, your own simulations, with technical support behind you.</p>
-      <a class="card-foot" href="solutions.html#openlab">What Open Lab includes &#8599;</a>
-    </div>
+      <p class="formats-meta">12 months, run by your own teachers</p>
+      <p>Your team designs its own cases and repeats them with every group, with technical support.</p>
+      <a class="text-link" href="solutions.html#openlab">See Open Lab</a>
+    </article>
+    <article>
+      <svg viewBox="0 0 300 150" aria-hidden="true"><path d="M22 122C70 122 58 74 104 74s36 44 84 44 34-84 88-84" fill="none" stroke="#164194" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="122" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="58" cy="106" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="78" cy="83" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="110" cy="74" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="140" cy="95" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="174" cy="116" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="212" cy="104" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="238" cy="58" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="276" cy="34" r="13" fill="#F9B233" stroke="#164194" stroke-width="3"/></svg>
+      <h3>PVL Immersion Course</h3>
+      <p class="formats-meta">Nine sessions, facilitated by Escola Europea</p>
+      <p>A guided course inside your programme, with ERP access and Escola Europea certification.</p>
+      <a class="text-link" href="solutions.html#immersion">See the Immersion Course</a>
+    </article>
   </div>
 </section>
 
-<!-- 7. ENTRY BY PROFILE -->
-<section class="section">
-  <div class="section-head" data-reveal>
-    <div>
-      <span class="eyebrow">Where you come in</span>
-      <h2>Three doors,<br>one platform</h2>
-    </div>
-  </div>
-  <div class="grid grid-3">
-    <a class="card" href="audiences.html" data-reveal>
-      <h3>Institutions</h3>
-      <p>Training centres, VET schools, universities and business schools bringing real operations into a programme.</p>
-      <span class="card-foot">See what fits your centre &#8599;</span>
-    </a>
-    <a class="card" href="chiron.html" data-reveal>
-      <h3>Trainers</h3>
-      <p>Teachers and programme coordinators who want the method, the platform skills and a network of peers.</p>
-      <span class="card-foot">The CHIRON Programme &#8599;</span>
-    </a>
-    <a class="card" href="audiences.html#ports" data-reveal>
-      <h3>Ports</h3>
-      <p>Port authorities and communities training their own people, and shaping what comes next.</p>
-      <span class="card-foot">For port communities &#8599;</span>
-    </a>
-  </div>
-</section>
-
-<!-- 8. SOCIAL PROOF -->
-<section class="section section--deep">
-  <div class="section-head" data-reveal>
-    <div>
-      <span class="eyebrow eyebrow--light">Who runs it today</span>
-      <h2>Institutions in <span class="text-cyan">11 countries</span></h2>
-      <p>Training centres, universities and professional schools from the Mediterranean to West Africa and the Gulf.</p>
-    </div>
-    <a class="btn btn-ghost" href="proof.html#network">See the full network</a>
-  </div>
-  <div class="grid grid-4" style="gap:12px; margin-bottom:26px;" data-reveal>
-    <div class="card card--deep" style="padding:20px;"><strong style="font-family:Sora; font-size:22px;">Spain</strong><span class="small" style="color:var(--on-navy-muted);">20 institutions</span></div>
-    <div class="card card--deep" style="padding:20px;"><strong style="font-family:Sora; font-size:22px;">Italy</strong><span class="small" style="color:var(--on-navy-muted);">4 institutions</span></div>
-    <div class="card card--deep" style="padding:20px;"><strong style="font-family:Sora; font-size:22px;">France</strong><span class="small" style="color:var(--on-navy-muted);">2 institutions</span></div>
-    <div class="card card--deep" style="padding:20px;"><strong style="font-family:Sora; font-size:22px;">+8 more</strong><span class="small" style="color:var(--on-navy-muted);">Romania, Portugal, Netherlands, Morocco, Egypt, Senegal, South Africa, Saudi Arabia</span></div>
-  </div>
-  <!-- TODO: replace with testimonials from the people who decide — programme
-       coordinators, heads of studies, port authorities — using PersonCard
-       (portrait, name, role · institution · country, one label). The three below
-       are participants, which Marta flagged as weak social proof. Written
-       consent required before publishing a name, photo or quote. -->
-  <div class="grid grid-3">
-    <div class="quote quote--deep" data-reveal><p>&ldquo;I consider that it has been a very useful activity because we have been able to apply the concepts acquired throughout the master&rsquo;s.&rdquo;</p><cite>Anna B. &middot; Participant</cite></div>
-    <div class="quote quote--deep" data-reveal><p>&ldquo;I would have liked it to be longer as I felt that there was a lot of information in a short time, but overall I liked it a lot and I feel that it added value.&rdquo;</p><cite>Linda B. &middot; Participant</cite></div>
-    <div class="quote quote--deep" data-reveal><p>&ldquo;Excellent experience! Good order and great result! Thank you!&rdquo;</p><cite>Santiago O. &middot; Participant</cite></div>
-  </div>
-</section>
-
-<!-- 9. ROADMAP TEASER -->
-<section class="section section--tight">
-  <a class="teaser" href="port-virtual-world.html" data-reveal>
-    <span class="badge badge-warn">Coming soon</span>
-    <p>The ecosystem is expanding: Port Virtual World and new tools are coming, built with port communities.</p>
-    <span class="teaser-go">See what is coming &#8594;</span>
-  </a>
-</section>
-
-<!-- 10. FINAL CTA -->
-<section class="section section--tight" aria-labelledby="cta-home">
-  <div class="card card--deep" style="padding:clamp(28px,4vw,46px);" data-reveal>
-    <div class="row" style="gap:32px; align-items:flex-start;">
-      <div style="flex:1 1 360px;">
-        <span class="eyebrow eyebrow--light">Next step</span>
-        <h2 id="cta-home" style="font-size:clamp(26px,2.8vw,38px); margin:12px 0 10px; color:#fff;">Bring PVL.ONE to your students</h2>
-        <p style="max-width:560px;">A one-hour demo with your programme and your learners on the table. If an hour is too much right now, start with a free Training of Trainers instead.</p>
-        <p class="small" style="color:var(--on-navy-muted); margin-top:12px;">international@escolaeuropea.eu &middot; (+34) 93 298 6070</p>
-      </div>
-      <div class="stack" style="flex:0 0 250px; gap:10px;">
-        <a class="btn btn-primary" href="demo.html" style="width:100%;">Request a demo &#8594;</a>
-        <a class="btn btn-ghost" href="chiron.html#register" style="width:100%;">Join a free Training of Trainers</a>
-      </div>
-    </div>
+<!-- CLOSE -->
+<section class="harbour" aria-labelledby="cta-home">
+  <picture>
+    <source type="image/avif" srcset="assets/media/harbour-night-1600.avif">
+    <img src="assets/media/harbour-night-1600.webp" width="1600" height="899" loading="lazy" alt="A container ship and raised gantry cranes at night, reflected in still water">
+  </picture>
+  <div class="harbour-copy">
+    <h2 id="cta-home">Bring PVL to your classroom</h2>
+    <p>In 60 minutes we show you one shipment from start to finish and talk about your programme.</p>
+    <a class="btn btn-amber" href="demo.html?from=home">Request a demo</a>
+    <p class="harbour-alt">Want to try it as a teacher first? <a href="chiron.html#register">Join a free Training of Trainers</a></p>
   </div>
 </section>
 </main>
-<footer class="site-footer">
-<div class="footer-grid">
-  <div class="footer-brand">
-    <img src="assets/pvl-one-white.svg" alt="PVL.ONE — Port Virtual Lab">
-    <p>The simulation and training environment of Escola Europea &ndash; Intermodal Transport, Port of Barcelona. Learning by doing, across the whole logistics chain.</p>
-  </div>
-  <div>
-    <h4>Platform</h4>
-    <a href="product.html">How it works</a>
-    <a href="product.html#ecosystem">Ecosystem</a>
-    <a href="hub-community.html">Virtual Port Community</a>
-    <a href="hub-tools.html">Tools &amp; simulators</a>
-  </div>
-  <div>
-    <h4>Formats</h4>
-    <a href="solutions.html">Open Lab</a>
-    <a href="solutions.html">Immersion Course</a>
-    <a href="product.html#companies">Simulated companies</a>
-  </div>
-  <div>
-    <h4>Who it is for</h4>
-    <a href="audiences.html#vet">Training centres</a>
-    <a href="audiences.html#universities">Universities</a>
-    <a href="audiences.html#companies">Companies</a>
-    <a href="audiences.html#trainers">Trainers</a>
-  </div>
-  <div>
-    <h4>Company</h4>
-        <a href="proof.html">Why PVL</a>
-    <a href="proof.html#network">Network map</a>
-    <a href="demo.html">Request a demo</a>
-    <a href="architecture.html">Architecture</a>
-    <a href="chiron.html">CHIRON Programme</a>
-    <a href="port-virtual-world.html">Port Virtual World</a>
-    <a href="certificates.html">Check a certificate</a>
-    <a href="news.html">News &amp; Events</a>
-  </div>
+<footer class="inst-footer" lang="en">
+<div class="foot-pvl">
+<nav aria-label="PVL.ONE">
+<a href="product.html">Platform</a>
+<a href="solutions.html">Formats</a>
+<a href="audiences.html">Who it’s for</a>
+<a href="proof.html">PVL Network</a>
+<a href="news.html">News &amp; Events</a>
+<a href="chiron.html#register">Training of Trainers</a>
+<a href="port-virtual-world.html">Port Virtual World</a>
+<a href="certificates.html">Check a certificate</a>
+<a href="game.html">Container Stacker</a>
+<a href="training-access.html">Live Platform</a>
+</nav>
+<div class="foot-partners">
+<span>Part of the CHIRON Programme</span><img src="assets/chiron.png" alt="CHIRON Programme" width="208" height="202" loading="lazy">
+<span>Created with the support of</span><img src="assets/click-and-cargo.png" alt="Click &amp; Cargo" width="293" height="114" loading="lazy">
 </div>
-<div class="footer-rel">
-  <div class="footer-rel-item"><span>Powered by</span><img src="assets/escola-europea.png" alt="Escola Europea &ndash; Intermodal Transport" width="600" height="535" loading="lazy"></div>
-  <div class="footer-rel-item"><span>Part of the CHIRON Programme</span><img src="assets/chiron.png" alt="CHIRON Programme" width="208" height="202" loading="lazy"></div>
-  <div class="footer-rel-item"><span>Created with the support of</span><img src="assets/click-and-cargo.png" alt="Click &amp; Cargo" width="293" height="114" loading="lazy"></div>
 </div>
-<div class="footer-bottom">
-  <span>Powered by Escola Europea &ndash; Intermodal Transport &middot; ISO 9001:2015 certified &middot; <span data-year>2026</span></span>
-  <span class="spacer"></span>
-  <a href="privacy.html">Privacy policy</a><a href="privacy.html#cookies">Cookies</a><a href="#">Legal notice</a><a href="#">Accessibility</a><a href="https://www.youtube.com/@portvirtuallab" target="_blank" rel="noopener">YouTube &#8599;</a><a href="game.html">Container Stacker</a>
+<div class="foot-inst">
+<div class="foot-top">
+<a href="https://escolaeuropea.eu/"><img src="assets/media/footer-escola.webp" alt="Escola Europea – Intermodal Transport" width="192" height="192" loading="lazy"></a>
+<address>Moll de Barcelona s/n · Jardins de l’Areté, 1<br>08039 Barcelona (Spain)<br><a href="tel:+34932986070">(+34) 93 298 6070</a> · <a href="mailto:info@escolaeuropea.eu">info@escolaeuropea.eu</a></address>
+<nav aria-label="Escola Europea links">
+<a href="https://www.linkedin.com/school/escola-europea-intermodal-transport/">LinkedIn</a>
+<a href="https://www.instagram.com/escolaeuropeaeu/">Instagram</a>
+<a href="https://www.facebook.com/ESCOLAEUROPEA/">Facebook</a>
+<a href="https://www.youtube.com/@EscolaEuropea">YouTube</a>
+<a href="https://www.pvl.one/">pvl.one</a>
+</nav>
 </div>
-<div class="footer-legal">
-  <p>&copy; Escola Europea Short Sea Shipping, Spain.</p>
-  <p><strong>Notice of Copyright Protection:</strong> All rights reserved. Unauthorised use, reproduction, or distribution of this content is prohibited and may result in legal action.</p>
-  <p>The Port Virtual Lab&reg; name and mark, and all other associated trademarks and logotypes, including but not limited to SDG Lines&reg;, SDG Airlines&reg;, MEDtrade&reg; and Playforwarding&reg;, are owned by The Escola Europea de Short Sea Shipping AEIE.</p>
-  <p><strong>Licence.</strong> This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License. Port Virtual Lab is developed by Escola Europea &ndash; Intermodal Transport.</p>
+<div class="foot-marks">
+<div><img class="is-iso" src="assets/media/footer-iso.webp" alt="ISO 9001:2015" width="180" height="97" loading="lazy"><p>Certified under UNE-EN ISO 9001:2015 for transport and logistics training activities.</p></div>
+<div><img src="assets/media/footer-pact.webp" alt="Pact for Skills Leader" width="180" height="75" loading="lazy"><p>Member of #PactForSkills, the European Commission initiative to develop workforce skills across Europe.</p></div>
+<div><a href="https://www.accio.gencat.cat/ca/accio/processos-acreditacio/agents-suport-internacionalitzacio/"><img src="assets/media/footer-accio.webp" alt="ACCIÓ · Agent de Suport a la Internacionalització" width="150" height="77" loading="lazy"></a><p>Accredited by ACCIÓ as an Internationalisation Support Agent.</p></div>
+</div>
+<div class="foot-rights">
+<p>The Port Virtual Lab® name and mark, and all other associated trademarks and logotypes, including but not limited to SDG Lines®, SDG Airlines®, MEDtrade® and Playforwarding®, are owned by The Escola Europea de Short Sea Shipping AEIE.</p>
+<p>This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.</p>
+</div>
+<div class="foot-base">
+<div>© 2026 Escola Europea – Intermodal Transport. All rights reserved.</div>
+<div><a href="https://escolaeuropea.eu/legal-notice/">Legal notice</a> · <a href="https://escolaeuropea.eu/privacy-policy/">Privacy policy</a> · <a href="privacy.html#cookies">Cookies</a> · <button type="button" data-cookie-open>Cookie settings</button></div>
+</div>
 </div>
 </footer>
 <aside class="cookie" data-cookie-banner role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-text" hidden>
@@ -387,9 +303,7 @@
   </div>
 </aside>
 <script src="assets/pvl.js"></script>
-<script src="assets/shipment.js"></script>
+<script type="module" src="assets/app/pvl-app.js"></script>
 <script src="assets/cookies.js"></script>
-<script src="assets/network-data.js"></script>
-<script src="assets/logowall.js"></script>
 </body>
 </html>

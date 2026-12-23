@@ -136,3 +136,12 @@ distribution of this content is prohibited and may result in legal action.
 The Port Virtual Lab® name and mark, and all other associated trademarks and logotypes,
 including but not limited to SDG Lines®, SDG Airlines®, MEDtrade® and Playforwarding®, are
 owned by The Escola Europea de Short Sea Shipping AEIE.
+
+## Shared parts and React islands
+
+The pages are static HTML. GitHub Pages publishes the `main` branch as it is, so built files are committed.
+
+- Header and footer: edit `app/partials/`, then run `node tools/partials.mjs`.
+- Operational flow, modules and Live Platform: edit `app/src/`, then run `npm ci` and `npm run build` inside `app/`. The result goes to `assets/app/`.
+- Texts of the flow and the modules: `app/src/data/`. Run both commands so the page text and the interactive version stay the same.
+- Live Platform data and API: `docs/live-platform.md`. Photo sources: `assets/media/MANIFEST.md`.

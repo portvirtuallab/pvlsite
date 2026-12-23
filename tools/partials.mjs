@@ -1,0 +1,42 @@
+// Writes the shared parts into every static page: header, footer, and the text
+// versions of the flow and the modules (from the same data the islands use).
+// Run from the repository root:  node tools/partials.mjs
+import fs from 'node:fs';
+
+const read = (p) => fs.readFileSync(p, 'utf8').replace(/\r\n/g, '\n');
+const header = read('app/partials/header.html').trim();
+const footer = read('app/partials/footer.html').trim();
+const flow = JSON.parse(read('app/src/data/flow.json'));
+const modules = JSON.parse(read('app/src/data/modules.json'));
+
+const sea = flow.modes.sea;
+const fill = (s) => s.replace(/\{(\w+)\}/g, (_, k) => sea[k]);
+const flowText = `<ol class="flow-text">
+${flow.stages.map((s) => `<li><h3>${s.title}</h3><p>${fill(s.change).replace('Bill of lading is', 'bill of lading is')} ${s.learn}</p><ul>${s.roles.map((id) => { const r = flow.roles[id]; return `<li><b>${fill(r.name)}.</b> ${fill(r.task)} Decision: ${fill(r.decision)} ${fill(r.depends)} Output: ${r.output.toLowerCase()}.</li>`; }).join('')}</ul></li>`).join('\n')}
+</ol>`;
+const moduleTable = `<div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Module</th><th scope="col">Students practise</th><th scope="col">Educators can assess</th><th scope="col">Example output</th></tr></thead><tbody>
+${modules.map((m) => `<tr id="module-${m.id}"><th scope="row">${m.name}</th><td>${m.practise}</td><td>${m.assess}</td><td>${m.output}</td></tr>`).join('\n')}
+</tbody></table></div>`;
+
+const names = new Intl.DisplayNames('en', { type: 'region' });
+const countries = [];
+for (let a = 65; a < 91; a++) for (let b = 65; b < 91; b++) {
+  const code = String.fromCharCode(a, b);
+  const name = names.of(code);
+  if (name !== code && !['AC', 'CP', 'CQ', 'DG', 'EA', 'EU', 'EZ', 'IC', 'QO', 'TA', 'UN', 'XA', 'XB', 'ZZ', 'AN', 'BU', 'CS', 'DD', 'DY', 'FX', 'HV', 'NH', 'RH', 'SU', 'TP', 'UK', 'VD', 'YD', 'YU', 'ZR', 'NT', 'PC', 'PZ', 'JT', 'MI', 'NQ', 'PU', 'WK', 'CT', 'FQ'].includes(code)) countries.push(name);
+}
+const countryOptions = [...new Set(countries)].sort((x, y) => x.localeCompare(y, 'en')).map((n) => `<option>${n}</option>`).join('');
+
+const blocks = { flow: flowText, modules: moduleTable, countries: countryOptions };
+let changed = 0;
+for (const file of fs.readdirSync('.').filter((f) => f.endsWith('.html'))) {
+  const before = read(file);
+  let html = before
+    .replace(/<header class="site-header">[\s\S]*?<\/header>/, () => (file === 'index.html' ? header : header.replace(`href="${file}"`, `href="${file}" aria-current="page"`)))
+    .replace(/<footer [\s\S]*?<\/footer>/, () => footer);
+  for (const [name, body] of Object.entries(blocks)) {
+    html = html.replace(new RegExp(`(<!-- partial:${name} -->)[\\s\\S]*?(<!-- /partial:${name} -->)`, 'g'), (_, a, b) => `${a}\n${body}\n${b}`);
+  }
+  if (html !== before) { fs.writeFileSync(file, html.replace(/\n/g, '\r\n')); changed++; }
+}
+console.log(`${changed} pages updated, ${countries.length} countries`);

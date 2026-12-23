@@ -8,34 +8,28 @@
 <link rel="icon" href="assets/pvl-one.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=Open+Sans:wght@400;600&display=swap">
 <link rel="stylesheet" href="assets/pvl.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
-<a class="brand" href="index.html"><img src="assets/pvl-one.svg" alt="PVL.ONE — Port Virtual Lab"><span class="brand-tag">Powered by Escola Europea</span></a>
-<nav class="main-nav" aria-label="Main">
+<div class="masthead">
+<a class="brand" href="index.html"><img src="assets/pvl-one.svg" alt="PVL.ONE, Port Virtual Lab: home"><span class="brand-tag">By Escola Europea</span></a>
+<a class="brand-escola" href="https://escolaeuropea.eu/"><img src="assets/escola-europea.png" alt="Escola Europea – Intermodal Transport" width="600" height="535"></a>
+</div>
+<nav class="main-nav" id="main-nav" aria-label="Main">
 <a href="product.html" aria-current="page">Platform</a>
 <a href="solutions.html">Formats</a>
-<a href="audiences.html">Who it is for</a>
-<a href="chiron.html">CHIRON</a>
-<a href="proof.html">Why PVL</a>
-<a href="news.html">News &amp; Events</a>
-<a class="nav-demo" href="demo.html">Request a demo &#8594;</a>
+<a href="audiences.html">Who it’s for</a>
+<a href="proof.html">PVL Network</a>
+<a class="nav-demo" href="demo.html">Request a demo</a>
 </nav>
 <div class="header-actions">
-<details class="login">
-<summary>Training</summary>
-<div class="login-menu">
-<a href="training-access.html"><strong>PVL Platform</strong><span>Course access for participants</span></a>
-<a href="https://chiron.escolaeuropea.eu" target="_blank" rel="noopener"><strong>CHIRON</strong><span>For educators in the programme &#8599;</span></a>
-<a href="https://pvw.one/" target="_blank" rel="noopener"><strong>Port Virtual World</strong><span>Explore port communities &#8599;</span></a>
+<a class="nav-live" href="training-access.html">Live Platform</a>
+<a class="btn btn-primary btn-sm" href="demo.html">Request a demo</a>
 </div>
-</details>
-<a class="btn btn-primary btn-sm" href="demo.html">Request a demo &#8594;</a>
-</div>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </header>
 <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><b>Platform</b></nav>
 <main id="main">
@@ -79,15 +73,15 @@
 
   <div class="grid grid-2" style="gap:24px; margin-top:30px; align-items:start;">
     <a class="video-facade" href="https://www.youtube.com/watch?v=quLtCtCMr9U" target="_blank" rel="noopener" data-reveal aria-label="Play the Port Virtual Lab video on YouTube">
-      <img class="video-thumb" src="https://i.ytimg.com/vi/quLtCtCMr9U/hqdefault.jpg" alt="" loading="lazy" aria-hidden="true">
+      <img class="video-thumb" src="assets/media/video-quLtCtCMr9U.webp" alt="" loading="lazy" aria-hidden="true">
       <span class="video-facade-inner">
         <span class="video-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span>
         <h3>Transforming logistics training with immersive simulations</h3>
-        <p>Watch on YouTube &#8599; &mdash; the video plays here once you accept cookies.</p>
+        <p>Opens on YouTube &#8599;</p>
       </span>
     </a>
     <a class="video-facade" href="https://www.youtube.com/watch?v=ZsmbmxQTOz0" target="_blank" rel="noopener" data-reveal aria-label="Play the earlier Port Virtual Lab video on YouTube">
-      <img class="video-thumb" src="https://i.ytimg.com/vi/ZsmbmxQTOz0/hqdefault.jpg" alt="" loading="lazy" aria-hidden="true">
+      <img class="video-thumb" src="assets/media/video-ZsmbmxQTOz0.webp" alt="" loading="lazy" aria-hidden="true">
       <span class="video-facade-inner">
         <span class="video-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span>
         <h3>Port Virtual Lab &mdash; the platform in motion</h3>
@@ -97,13 +91,30 @@
   </div>
 </section>
 
+<!-- THE OPERATIONAL FLOW -->
+<section class="section" id="operational-flow" aria-labelledby="flow-title">
+  <div class="flow-head"><h2 id="flow-title">From zero to invoice.</h2><p class="lead">Follow one shipment through every desk. Change the transport mode, or delay the truck and see who is affected.</p></div>
+  <div data-island="flow" class="island-flow">
+<!-- partial:flow -->
+<ol class="flow-text">
+<li><h3>Customer enquiry</h3><p>Cargo, destination and deadline open a job file. Spot the instructions that are missing before you quote.</p><ul><li><b>Shipper.</b> Describe the cargo, the destination and the date it is needed. Decision: Which offer to accept, on price, time and cover. The forwarder cannot quote until your instructions are complete. Output: shipping request.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
+<li><h3>Quotation and risk</h3><p>Routing, cost and cover sit side by side in one offer. Explain the trade-off to the client in plain words.</p><ul><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li><li><b>Cargo insurance.</b> Identify what could go wrong with this cargo on this route. Decision: What cover to recommend, and what it leaves out. The client carries any risk you do not explain. Output: risk assessment.</li></ul></li>
+<li><h3>Booking and collection</h3><p>Space is confirmed and a truck takes the unit to the quay, under a transport order. Plan backwards from the cut-off.</p><ul><li><b>Road dispatch.</b> Assign a truck and a driver inside the collection window. Decision: Which vehicle to send, and what to do if it runs late. The quay is expecting the unit before the cut-off. Output: transport order.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li></ul></li>
+<li><h3>Documents and clearance</h3><p>The invoice says 480 boxes and the packing list says 460. The team corrects it, then the bill of lading is drafted. Resolve a discrepancy before release, not after.</p><ul><li><b>Customs representative.</b> Compare the invoice, the packing list and the job file. Decision: Whether the file is ready to declare or needs a correction. The cargo stays where it is until the data agrees. Output: document checklist.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
+<li><h3>Main transport and arrival</h3><p>The unit is loaded, the pre-alert goes out and the port of Genoa prepares to receive it. Give the next team what it needs before it asks.</p><ul><li><b>Terminal operator.</b> Receive the unit and plan its transfer. Decision: Which units to move first when time is short. The sailing leaves with what you have loaded. Output: loading list.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li><li><b>Import agent.</b> Read the pre-alert and prepare receipt and delivery. Decision: When to book the final delivery. The receiving warehouse needs a time slot from you. Output: delivery order.</li></ul></li>
+<li><h3>Billing and review</h3><p>Actual costs are matched against the offer and the service invoice is issued in the ERP. Explain the margin, and the decisions behind it.</p><ul><li><b>Finance team.</b> Match every actual cost against the offer. Decision: Whether an extra cost can be charged or reduces the margin. The team learns what its decisions cost. Output: service invoice.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
+</ol>
+<!-- /partial:flow -->
+  </div>
+  <p class="figure-source">Teaching example with simulated companies, prices and dates.</p>
+</section>
+
 <!-- 3. THE VIRTUAL PORT COMMUNITY -->
 <section class="section" id="companies">
   <div class="section-head" data-reveal>
     <div>
       <span class="eyebrow">Virtual Port Community</span>
       <h2>A full port community,<br>played by real people</h2>
-      <!-- TODO: the company count is not confirmed, so no number is published (Style Guide v1.1, KeyFigures) -->
       <p>Carriers, forwarders, hauliers, terminals and customs agents, across five transport modes. Every company is run by a team, and every team needs the others.</p>
     </div>
     <a class="btn btn-secondary" href="hub-community.html">Open the directory</a>
@@ -114,6 +125,22 @@
     <div class="card" data-reveal><span class="icon-badge icon-badge--cyan">INF</span><h3>Terminals &amp; infrastructure</h3><p>Gate appointments, handling and the constraints that make a plan fail.</p></div>
     <div class="card" data-reveal><span class="icon-badge icon-badge--sun">AUT</span><h3>Customs &amp; authorities</h3><p>Declarations, controls and the consequences of an incomplete document.</p></div>
   </div>
+</section>
+
+<!-- COMPANY SEARCH -->
+<section class="section section--tight" aria-labelledby="co-title">
+  <h2 id="co-title" style="font-size:26px;">Find a simulated company</h2>
+  <div class="field" style="max-width:420px; margin:16px 0 20px;"><label for="co-search">Company, sector or role</label><input id="co-search" type="search" data-search-input></div>
+  <p class="small" role="status"><span data-result-count>6</span> companies</p>
+  <ul class="lp-res">
+    <li data-search="Playforwarding Freight forwarder Quotes, books and documents the whole journey"><b>Playforwarding</b><span>Freight forwarder · Quotes, books and documents the whole journey</span></li>
+    <li data-search="SDG Lines Shipping line Sailings, bookings and bills of lading"><b>SDG Lines</b><span>Shipping line · Sailings, bookings and bills of lading</span></li>
+    <li data-search="SDG Airlines Airline Flights, capacity and air waybills"><b>SDG Airlines</b><span>Airline · Flights, capacity and air waybills</span></li>
+    <li data-search="Play Haulier Road haulier Collection, delivery and transport orders"><b>Play Haulier</b><span>Road haulier · Collection, delivery and transport orders</span></li>
+    <li data-search="SDG Inland Barge operator Inland waterway services and terminal slots"><b>SDG Inland</b><span>Barge operator · Inland waterway services and terminal slots</span></li>
+    <li data-search="TT Circle Cargo insurance Risk assessment and cover"><b>TT Circle</b><span>Cargo insurance · Risk assessment and cover</span></li>
+  </ul>
+  <p data-empty-state hidden>No company matches. Try another word, such as “road”.</p>
 </section>
 
 <!-- 4. THE TOOLS -->
@@ -131,7 +158,7 @@
       </ul>
     </div>
     <div class="route-card route-card--flat" data-reveal>
-      <div class="route-top"><span>Document flow &middot; import file</span><span class="live">Live</span></div>
+      <div class="route-top"><span>Document flow &middot; example import file</span></div>
       <div class="route-map">
         <div class="route-line"></div>
         <div class="route-stop is-done"><b>QT</b><p>Quotation<small>Issued by the forwarder &middot; accepted</small></p></div>
@@ -155,16 +182,20 @@
     </div>
     <a class="btn btn-secondary" href="hub-modules.html">See a module in detail</a>
   </div>
-  <div class="grid grid-3">
-    <a class="module-card m-maritime" href="hub-modules.html" data-reveal><span class="icon">MAR</span><span class="arrow">&#8599;</span><span class="label">Sea</span><h3>Maritime</h3><p>Sea freight, port operations, vessel scheduling, containerisation.</p></a>
-    <a class="module-card m-air" href="hub-modules.html" data-reveal><span class="icon">AIR</span><span class="arrow">&#8599;</span><span class="label">Air</span><h3>Airfreight</h3><p>Time-sensitive cargo, AWB, packaging, IATA documentation.</p></a>
-    <a class="module-card m-rail" href="hub-modules.html" data-reveal><span class="icon">RWY</span><span class="arrow">&#8599;</span><span class="label">Rail</span><h3>Railway</h3><p>Intermodal rail, EU corridors, SDG railway operations.</p></a>
-    <a class="module-card m-import" href="hub-modules.html" data-reveal><span class="icon">HAU</span><span class="arrow">&#8599;</span><span class="label">Road</span><h3>Haulier</h3><p>Last-mile transport, CMR, dispatch, terminal coordination.</p></a>
-    <a class="module-card m-commercial" href="hub-modules.html" data-reveal><span class="icon">INL</span><span class="arrow">&#8599;</span><span class="label">Inland waterway</span><h3>Inland Navigation</h3><p>River transport, barge operations, cargo handling, terminal coordination.</p></a>
-    <a class="module-card m-maritime" href="hub-modules.html" data-reveal><span class="icon">CUS</span><span class="arrow">&#8599;</span><span class="label">Trade</span><h3>Customs</h3><p>Customs clearance, documentation control, tariff management, border coordination.</p></a>
-    <a class="module-card m-import" href="hub-modules.html" data-reveal><span class="icon">INS</span><span class="arrow">&#8599;</span><span class="label">Risk</span><h3>Insurance</h3><p>Cargo insurance, risk assessment, claims handling, policy coordination.</p></a>
-    <a class="module-card m-game" href="hub-modules.html" data-reveal><span class="icon">NEG</span><span class="arrow">&#8599;</span><span class="label">Commercial</span><h3>Negotiation</h3><p>Deal negotiation, persuasive offers, case-study simulation, final evaluation.</p></a>
-    <a class="module-card m-air" href="hub-modules.html" data-reveal><span class="icon">BMB</span><span class="arrow">&#8599;</span><span class="label">Decision-making</span><h3>BOMB Dashboard</h3><p>Business decisions under pressure: incidents, disruption, KPI analysis.</p></a>
+  <div data-island="modules">
+<!-- partial:modules -->
+<div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Module</th><th scope="col">Students practise</th><th scope="col">Educators can assess</th><th scope="col">Example output</th></tr></thead><tbody>
+<tr id="module-maritime"><th scope="row">Maritime</th><td>Choose a sailing and meet cut-offs</td><td>Booking and document consistency</td><td>Shipping instructions</td></tr>
+<tr id="module-airfreight"><th scope="row">Airfreight</th><td>Balance urgency and chargeable weight</td><td>Routing and air cargo accuracy</td><td>Draft AWB</td></tr>
+<tr id="module-railway"><th scope="row">Railway</th><td>Plan an intermodal connection</td><td>Terminal and schedule feasibility</td><td>Rail itinerary</td></tr>
+<tr id="module-haulier"><th scope="row">Haulier</th><td>Dispatch vehicles within time windows</td><td>Response to a collection delay</td><td>Transport order</td></tr>
+<tr id="module-inland-navigation"><th scope="row">Inland Navigation</th><td>Coordinate barge and terminal slots</td><td>Transfer planning</td><td>Barge schedule</td></tr>
+<tr id="module-customs"><th scope="row">Customs</th><td>Reconcile commercial and shipment data</td><td>How discrepancies are detected</td><td>Document checklist</td></tr>
+<tr id="module-insurance"><th scope="row">Insurance</th><td>Identify exposures and compare cover</td><td>Reasoning behind risk decisions</td><td>Risk assessment</td></tr>
+<tr id="module-negotiation"><th scope="row">Negotiation</th><td>Defend a commercial offer</td><td>Concessions and communication</td><td>Revised quotation</td></tr>
+<tr id="module-bomb-dashboard"><th scope="row">BOMB Dashboard</th><td>Prioritise actions during disruption</td><td>Justification of operational choices</td><td>Incident review</td></tr>
+</tbody></table></div>
+<!-- /partial:modules -->
   </div>
 </section>
 
@@ -208,7 +239,7 @@
     <div>
       <span class="eyebrow">Practical information</span>
       <h2>What your institution<br>needs to run it</h2>
-      <p>Short answer: a browser and an internet connection. The detail below is being confirmed with the product team.</p>
+      <p>Short answer: a browser and an internet connection.</p>
     </div>
   </div>
   <div class="grid grid-4">
@@ -218,18 +249,15 @@
     </div>
     <div class="card" data-reveal>
       <h3>Technical requirements</h3>
-      <!-- TODO: supported browsers and versions, minimum connection, whether anything needs allow-listing on an institutional network -->
-      <p>A current browser and a normal classroom connection. The supported browser versions and any network requirements are to be confirmed.</p>
+      <p>A current browser and a normal classroom connection. Ask us if your network needs specific permissions.</p>
     </div>
     <div class="card" data-reveal>
       <h3>Languages</h3>
-      <!-- TODO: confirm which languages the platform interface and the materials are available in -->
-      <p>Sessions run in EN &middot; ES. The languages of the interface and the materials are to be confirmed.</p>
+      <p>Sessions run in EN &middot; ES.</p>
     </div>
     <div class="card" data-reveal>
       <h3>Accounts</h3>
-      <!-- TODO: confirm how accounts are issued and what happens to them at the end of a course -->
-      <p>Open Lab includes 20 accounts. How accounts are issued for the other formats, and what happens at the end of a course, is to be confirmed.</p>
+      <p>Open Lab includes 17 team accounts and 3 trainer accounts. For the other formats, we prepare access with you before the first session.</p>
     </div>
   </div>
 </section>
@@ -241,7 +269,7 @@
       <div style="flex:1 1 360px;">
         <span class="eyebrow eyebrow--light">Ready when you are</span>
         <h2 id="cta-band" style="font-size:clamp(26px,2.8vw,38px); margin:12px 0 10px; color:#fff;">Book a demo, or ask for a proposal</h2>
-        <p style="max-width:560px;">A one-hour demo session to see the platform with your own use case &mdash; or a written proposal for Flash, the Immersion Course or Open Lab, priced for your institution and your group size.</p>
+        <p style="max-width:560px;">A 60-minute demo session to see the platform with your own use case &mdash; or a written proposal for Flash, the Immersion Course or Open Lab, priced for your institution and your group size.</p>
         <p class="small" style="color:rgba(255,255,255,.6); margin-top:12px;">international@escolaeuropea.eu &middot; (+34) 93 298 6070</p>
       </div>
       <div class="stack" style="flex:0 0 250px; gap:10px;">
@@ -252,59 +280,50 @@
   </div>
 </section>
 </main>
-<footer class="site-footer">
-<div class="footer-grid">
-  <div class="footer-brand">
-    <img src="assets/pvl-one-white.svg" alt="PVL.ONE — Port Virtual Lab">
-    <p>The simulation and training environment of Escola Europea &ndash; Intermodal Transport, Port of Barcelona. Learning by doing, across the whole logistics chain.</p>
-  </div>
-  <div>
-    <h4>Platform</h4>
-    <a href="product.html">How it works</a>
-    <a href="product.html#ecosystem">Ecosystem</a>
-    <a href="hub-community.html">Virtual Port Community</a>
-    <a href="hub-tools.html">Tools &amp; simulators</a>
-  </div>
-  <div>
-    <h4>Formats</h4>
-    <a href="solutions.html">Open Lab</a>
-    <a href="solutions.html">Immersion Course</a>
-    <a href="product.html#companies">Simulated companies</a>
-  </div>
-  <div>
-    <h4>Who it is for</h4>
-    <a href="audiences.html#vet">Training centres</a>
-    <a href="audiences.html#universities">Universities</a>
-    <a href="audiences.html#companies">Companies</a>
-    <a href="audiences.html#trainers">Trainers</a>
-  </div>
-  <div>
-    <h4>Company</h4>
-        <a href="proof.html">Why PVL</a>
-    <a href="proof.html#network">Network map</a>
-    <a href="demo.html">Request a demo</a>
-    <a href="architecture.html">Architecture</a>
-    <a href="chiron.html">CHIRON Programme</a>
-    <a href="port-virtual-world.html">Port Virtual World</a>
-    <a href="certificates.html">Check a certificate</a>
-    <a href="news.html">News &amp; Events</a>
-  </div>
+<footer class="inst-footer" lang="en">
+<div class="foot-pvl">
+<nav aria-label="PVL.ONE">
+<a href="product.html">Platform</a>
+<a href="solutions.html">Formats</a>
+<a href="audiences.html">Who it’s for</a>
+<a href="proof.html">PVL Network</a>
+<a href="news.html">News &amp; Events</a>
+<a href="chiron.html#register">Training of Trainers</a>
+<a href="port-virtual-world.html">Port Virtual World</a>
+<a href="certificates.html">Check a certificate</a>
+<a href="game.html">Container Stacker</a>
+<a href="training-access.html">Live Platform</a>
+</nav>
+<div class="foot-partners">
+<span>Part of the CHIRON Programme</span><img src="assets/chiron.png" alt="CHIRON Programme" width="208" height="202" loading="lazy">
+<span>Created with the support of</span><img src="assets/click-and-cargo.png" alt="Click &amp; Cargo" width="293" height="114" loading="lazy">
 </div>
-<div class="footer-rel">
-  <div class="footer-rel-item"><span>Powered by</span><img src="assets/escola-europea.png" alt="Escola Europea &ndash; Intermodal Transport" width="600" height="535" loading="lazy"></div>
-  <div class="footer-rel-item"><span>Part of the CHIRON Programme</span><img src="assets/chiron.png" alt="CHIRON Programme" width="208" height="202" loading="lazy"></div>
-  <div class="footer-rel-item"><span>Created with the support of</span><img src="assets/click-and-cargo.png" alt="Click &amp; Cargo" width="293" height="114" loading="lazy"></div>
 </div>
-<div class="footer-bottom">
-  <span>Powered by Escola Europea &ndash; Intermodal Transport &middot; ISO 9001:2015 certified &middot; <span data-year>2026</span></span>
-  <span class="spacer"></span>
-  <a href="privacy.html">Privacy policy</a><a href="privacy.html#cookies">Cookies</a><a href="#">Legal notice</a><a href="#">Accessibility</a><a href="https://www.youtube.com/@portvirtuallab" target="_blank" rel="noopener">YouTube &#8599;</a><a href="game.html">Container Stacker</a>
+<div class="foot-inst">
+<div class="foot-top">
+<a href="https://escolaeuropea.eu/"><img src="assets/media/footer-escola.webp" alt="Escola Europea – Intermodal Transport" width="192" height="192" loading="lazy"></a>
+<address>Moll de Barcelona s/n · Jardins de l’Areté, 1<br>08039 Barcelona (Spain)<br><a href="tel:+34932986070">(+34) 93 298 6070</a> · <a href="mailto:info@escolaeuropea.eu">info@escolaeuropea.eu</a></address>
+<nav aria-label="Escola Europea links">
+<a href="https://www.linkedin.com/school/escola-europea-intermodal-transport/">LinkedIn</a>
+<a href="https://www.instagram.com/escolaeuropeaeu/">Instagram</a>
+<a href="https://www.facebook.com/ESCOLAEUROPEA/">Facebook</a>
+<a href="https://www.youtube.com/@EscolaEuropea">YouTube</a>
+<a href="https://www.pvl.one/">pvl.one</a>
+</nav>
 </div>
-<div class="footer-legal">
-  <p>&copy; Escola Europea Short Sea Shipping, Spain.</p>
-  <p><strong>Notice of Copyright Protection:</strong> All rights reserved. Unauthorised use, reproduction, or distribution of this content is prohibited and may result in legal action.</p>
-  <p>The Port Virtual Lab&reg; name and mark, and all other associated trademarks and logotypes, including but not limited to SDG Lines&reg;, SDG Airlines&reg;, MEDtrade&reg; and Playforwarding&reg;, are owned by The Escola Europea de Short Sea Shipping AEIE.</p>
-  <p><strong>Licence.</strong> This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License. Port Virtual Lab is developed by Escola Europea &ndash; Intermodal Transport.</p>
+<div class="foot-marks">
+<div><img class="is-iso" src="assets/media/footer-iso.webp" alt="ISO 9001:2015" width="180" height="97" loading="lazy"><p>Certified under UNE-EN ISO 9001:2015 for transport and logistics training activities.</p></div>
+<div><img src="assets/media/footer-pact.webp" alt="Pact for Skills Leader" width="180" height="75" loading="lazy"><p>Member of #PactForSkills, the European Commission initiative to develop workforce skills across Europe.</p></div>
+<div><a href="https://www.accio.gencat.cat/ca/accio/processos-acreditacio/agents-suport-internacionalitzacio/"><img src="assets/media/footer-accio.webp" alt="ACCIÓ · Agent de Suport a la Internacionalització" width="150" height="77" loading="lazy"></a><p>Accredited by ACCIÓ as an Internationalisation Support Agent.</p></div>
+</div>
+<div class="foot-rights">
+<p>The Port Virtual Lab® name and mark, and all other associated trademarks and logotypes, including but not limited to SDG Lines®, SDG Airlines®, MEDtrade® and Playforwarding®, are owned by The Escola Europea de Short Sea Shipping AEIE.</p>
+<p>This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.</p>
+</div>
+<div class="foot-base">
+<div>© 2026 Escola Europea – Intermodal Transport. All rights reserved.</div>
+<div><a href="https://escolaeuropea.eu/legal-notice/">Legal notice</a> · <a href="https://escolaeuropea.eu/privacy-policy/">Privacy policy</a> · <a href="privacy.html#cookies">Cookies</a> · <button type="button" data-cookie-open>Cookie settings</button></div>
+</div>
 </div>
 </footer>
 <aside class="cookie" data-cookie-banner role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-text" hidden>
@@ -319,6 +338,7 @@
   </div>
 </aside>
 <script src="assets/pvl.js"></script>
+<script type="module" src="assets/app/pvl-app.js"></script>
 <script src="assets/cookies.js"></script>
 </body>
 </html>

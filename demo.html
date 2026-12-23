@@ -4,189 +4,125 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Request a demo — PVL.ONE</title>
-<meta name="description" content="Ask for a PVL.ONE demonstration: tell us what you teach and who your learners are.">
+<meta name="description" content="Request a 60-minute demo of Port Virtual Lab, or a proposal for PVL Flash, Open Lab or the Immersion Course.">
+<meta name="pvl-demo-endpoint" content="">
 <link rel="icon" href="assets/pvl-one.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=Open+Sans:wght@400;600&display=swap">
 <link rel="stylesheet" href="assets/pvl.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
-<a class="brand" href="index.html"><img src="assets/pvl-one.svg" alt="PVL.ONE — Port Virtual Lab"><span class="brand-tag">Powered by Escola Europea</span></a>
-<nav class="main-nav" aria-label="Main">
+<div class="masthead">
+<a class="brand" href="index.html"><img src="assets/pvl-one.svg" alt="PVL.ONE, Port Virtual Lab: home"><span class="brand-tag">By Escola Europea</span></a>
+<a class="brand-escola" href="https://escolaeuropea.eu/"><img src="assets/escola-europea.png" alt="Escola Europea – Intermodal Transport" width="600" height="535"></a>
+</div>
+<nav class="main-nav" id="main-nav" aria-label="Main">
 <a href="product.html">Platform</a>
 <a href="solutions.html">Formats</a>
-<a href="audiences.html">Who it is for</a>
-<a href="chiron.html">CHIRON</a>
-<a href="proof.html">Why PVL</a>
-<a href="news.html">News &amp; Events</a>
-<a class="nav-demo" href="demo.html">Request a demo &#8594;</a>
+<a href="audiences.html">Who it’s for</a>
+<a href="proof.html">PVL Network</a>
+<a class="nav-demo" href="demo.html" aria-current="page">Request a demo</a>
 </nav>
 <div class="header-actions">
-<details class="login">
-<summary>Training</summary>
-<div class="login-menu">
-<a href="training-access.html"><strong>PVL Platform</strong><span>Course access for participants</span></a>
-<a href="https://chiron.escolaeuropea.eu" target="_blank" rel="noopener"><strong>CHIRON</strong><span>For educators in the programme &#8599;</span></a>
-<a href="https://pvw.one/" target="_blank" rel="noopener"><strong>Port Virtual World</strong><span>Explore port communities &#8599;</span></a>
+<a class="nav-live" href="training-access.html">Live Platform</a>
+<a class="btn btn-primary btn-sm" href="demo.html">Request a demo</a>
 </div>
-</details>
-<a class="btn btn-primary btn-sm" href="demo.html">Request a demo &#8594;</a>
-</div>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </header>
 <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><b>Request a demo</b></nav>
 <main id="main">
-<section class="section">
-  <div class="orb orb-cyan" style="top:-200px; right:-180px;"></div>
-  <div class="grid grid-2" style="gap:44px; align-items:start;">
-    <div data-reveal>
-      <span class="eyebrow">Conversion</span>
-      <h1 style="font-size:clamp(34px,3.8vw,52px); margin:14px 0 16px;">Request a demo or a proposal</h1>
-      <p class="lead" style="margin-bottom:26px;">A one-hour session to introduce you and your team to the simulation platform: your programme, one operation running end to end, and the practical questions about delivery. We only ask for what we need to prepare that conversation.</p>
-
-      <form class="card" style="gap:20px; padding:32px;" novalidate>
-        <div class="alert alert-stop" role="alert">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
-          <span><strong>There is 1 problem with this form.</strong><br><a href="#email" style="color:inherit; text-decoration:underline;">Enter a work email address so we can reply to you</a></span>
+<section class="section section--tight">
+  <div class="demo">
+    <div>
+      <h1>Request a demo</h1>
+      <p class="lead" style="margin-top:14px;">A 60-minute session with our team. You see one shipment run from the client’s first request to the invoice, and we talk about how it would fit your programme.</p>
+      <form class="demo-form" id="demo-form" novalidate>
+        <div class="demo-pair">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required data-error="Enter your name."></div>
+          <div class="field"><label for="email">Professional email</label><input id="email" name="email" type="email" autocomplete="email" required data-error="Enter a complete email address, for example name@institution.edu."></div>
         </div>
-        <div class="grid grid-2" style="gap:16px;">
-          <div class="field"><label for="fname">First name</label><input id="fname" type="text" value="Marta"></div>
-          <div class="field"><label for="lname">Last name</label><input id="lname" type="text" value="Roig"></div>
+        <div class="demo-pair">
+          <div class="field"><label for="institution">Institution</label><input id="institution" name="institution" type="text" autocomplete="organization" required data-error="Enter the name of your institution."></div>
+          <div class="field"><label for="country">Country</label><select id="country" name="country" autocomplete="country-name" required data-error="Choose your country."><option value="">Choose a country</option>
+<!-- partial:countries -->
+<option>Afghanistan</option><option>Åland Islands</option><option>Albania</option><option>Algeria</option><option>American Samoa</option><option>Andorra</option><option>Angola</option><option>Anguilla</option><option>Antarctica</option><option>Antigua & Barbuda</option><option>Argentina</option><option>Armenia</option><option>Aruba</option><option>Australia</option><option>Austria</option><option>Azerbaijan</option><option>Bahamas</option><option>Bahrain</option><option>Bangladesh</option><option>Barbados</option><option>Belarus</option><option>Belgium</option><option>Belize</option><option>Benin</option><option>Bermuda</option><option>Bhutan</option><option>Bolivia</option><option>Bosnia & Herzegovina</option><option>Botswana</option><option>Bouvet Island</option><option>Brazil</option><option>British Indian Ocean Territory</option><option>British Virgin Islands</option><option>Brunei</option><option>Bulgaria</option><option>Burkina Faso</option><option>Burundi</option><option>Cambodia</option><option>Cameroon</option><option>Canada</option><option>Cape Verde</option><option>Caribbean Netherlands</option><option>Cayman Islands</option><option>Central African Republic</option><option>Chad</option><option>Chile</option><option>China</option><option>Christmas Island</option><option>Cocos (Keeling) Islands</option><option>Colombia</option><option>Comoros</option><option>Congo - Brazzaville</option><option>Congo - Kinshasa</option><option>Cook Islands</option><option>Costa Rica</option><option>Côte d’Ivoire</option><option>Croatia</option><option>Cuba</option><option>Curaçao</option><option>Cyprus</option><option>Czechia</option><option>Denmark</option><option>Djibouti</option><option>Dominica</option><option>Dominican Republic</option><option>Ecuador</option><option>Egypt</option><option>El Salvador</option><option>Equatorial Guinea</option><option>Eritrea</option><option>Estonia</option><option>Eswatini</option><option>Ethiopia</option><option>Falkland Islands</option><option>Faroe Islands</option><option>Fiji</option><option>Finland</option><option>France</option><option>French Guiana</option><option>French Polynesia</option><option>French Southern Territories</option><option>Gabon</option><option>Gambia</option><option>Georgia</option><option>Germany</option><option>Ghana</option><option>Gibraltar</option><option>Greece</option><option>Greenland</option><option>Grenada</option><option>Guadeloupe</option><option>Guam</option><option>Guatemala</option><option>Guernsey</option><option>Guinea</option><option>Guinea-Bissau</option><option>Guyana</option><option>Haiti</option><option>Heard & McDonald Islands</option><option>Honduras</option><option>Hong Kong SAR China</option><option>Hungary</option><option>Iceland</option><option>India</option><option>Indonesia</option><option>Iran</option><option>Iraq</option><option>Ireland</option><option>Isle of Man</option><option>Israel</option><option>Italy</option><option>Jamaica</option><option>Japan</option><option>Jersey</option><option>Jordan</option><option>Kazakhstan</option><option>Kenya</option><option>Kiribati</option><option>Kosovo</option><option>Kuwait</option><option>Kyrgyzstan</option><option>Laos</option><option>Latvia</option><option>Lebanon</option><option>Lesotho</option><option>Liberia</option><option>Libya</option><option>Liechtenstein</option><option>Lithuania</option><option>Luxembourg</option><option>Macao SAR China</option><option>Madagascar</option><option>Malawi</option><option>Malaysia</option><option>Maldives</option><option>Mali</option><option>Malta</option><option>Marshall Islands</option><option>Martinique</option><option>Mauritania</option><option>Mauritius</option><option>Mayotte</option><option>Mexico</option><option>Micronesia</option><option>Moldova</option><option>Monaco</option><option>Mongolia</option><option>Montenegro</option><option>Montserrat</option><option>Morocco</option><option>Mozambique</option><option>Myanmar (Burma)</option><option>Namibia</option><option>Nauru</option><option>Nepal</option><option>Netherlands</option><option>New Caledonia</option><option>New Zealand</option><option>Nicaragua</option><option>Niger</option><option>Nigeria</option><option>Niue</option><option>Norfolk Island</option><option>North Korea</option><option>North Macedonia</option><option>Northern Mariana Islands</option><option>Norway</option><option>Oman</option><option>Pakistan</option><option>Palau</option><option>Palestinian Territories</option><option>Panama</option><option>Papua New Guinea</option><option>Paraguay</option><option>Peru</option><option>Philippines</option><option>Pitcairn Islands</option><option>Poland</option><option>Portugal</option><option>Puerto Rico</option><option>Qatar</option><option>Réunion</option><option>Romania</option><option>Russia</option><option>Rwanda</option><option>Samoa</option><option>San Marino</option><option>São Tomé & Príncipe</option><option>Saudi Arabia</option><option>Senegal</option><option>Serbia</option><option>Seychelles</option><option>Sierra Leone</option><option>Singapore</option><option>Sint Maarten</option><option>Slovakia</option><option>Slovenia</option><option>Solomon Islands</option><option>Somalia</option><option>South Africa</option><option>South Georgia & South Sandwich Islands</option><option>South Korea</option><option>South Sudan</option><option>Spain</option><option>Sri Lanka</option><option>St. Barthélemy</option><option>St. Helena</option><option>St. Kitts & Nevis</option><option>St. Lucia</option><option>St. Martin</option><option>St. Pierre & Miquelon</option><option>St. Vincent & Grenadines</option><option>Sudan</option><option>Suriname</option><option>Svalbard & Jan Mayen</option><option>Sweden</option><option>Switzerland</option><option>Syria</option><option>Taiwan</option><option>Tajikistan</option><option>Tanzania</option><option>Thailand</option><option>Timor-Leste</option><option>Togo</option><option>Tokelau</option><option>Tonga</option><option>Trinidad & Tobago</option><option>Tunisia</option><option>Türkiye</option><option>Turkmenistan</option><option>Turks & Caicos Islands</option><option>Tuvalu</option><option>U.S. Outlying Islands</option><option>U.S. Virgin Islands</option><option>Uganda</option><option>Ukraine</option><option>United Arab Emirates</option><option>United Kingdom</option><option>United States</option><option>Uruguay</option><option>Uzbekistan</option><option>Vanuatu</option><option>Vatican City</option><option>Venezuela</option><option>Vietnam</option><option>Wallis & Futuna</option><option>Western Sahara</option><option>Yemen</option><option>Zambia</option><option>Zimbabwe</option>
+<!-- /partial:countries -->
+          </select></div>
         </div>
-        <div class="field field--error">
-          <label for="email">Work email</label>
-          <span class="hint" id="email-hint">We reply from an escolaeuropea.eu address within two working days.</span>
-          <input id="email" type="email" value="marta.roig@" aria-invalid="true" aria-describedby="email-hint email-err">
-          <span class="error-text" id="email-err"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>Enter a complete email address, for example name@institution.edu</span>
+        <div class="demo-pair" id="proposal">
+          <div class="field"><label for="profile">Your profile</label><select id="profile" name="profile" required data-error="Choose the profile closest to yours."><option value="">Choose a profile</option><option value="vet">Training centre or VET</option><option value="university">University or business school</option><option value="trainer">Teacher or trainer</option><option value="port">Port authority or community</option><option value="company">Company</option></select></div>
+          <div class="field"><label for="ask">What would you like?</label><select id="ask" name="ask" required><option value="demo">A demo</option><option value="flash">A proposal for PVL Flash</option><option value="openlab">A proposal for Open Lab</option><option value="immersion">A proposal for the Immersion Course</option></select></div>
         </div>
-        <div class="grid grid-2" style="gap:16px;">
-          <div class="field"><label for="org">Institution or organisation</label><input id="org" type="text" placeholder="Institut de Logística"></div>
-          <div class="field"><label for="country">Country</label>
-            <select id="country" class="select" style="width:100%;"><option>Select a country</option><option>Spain</option><option>Italy</option><option>France</option><option>Other</option></select>
-          </div>
-        </div>
-        <fieldset style="border:0; padding:0;" id="proposal">
-          <legend style="font-size:14px; font-weight:600; color:var(--navy); padding:0 0 10px;">What are you asking for?</legend>
-          <div class="filters" style="margin-bottom:16px;">
-            <label class="tag tag--active"><input type="radio" name="ask" value="demo" checked style="accent-color:var(--cyan);"> A demo session</label>
-            <label class="tag"><input type="radio" name="ask" value="flash" style="accent-color:var(--cyan);"> A proposal &mdash; Flash</label>
-            <label class="tag"><input type="radio" name="ask" value="immersion" style="accent-color:var(--cyan);"> A proposal &mdash; PVL Immersion Course</label>
-            <label class="tag"><input type="radio" name="ask" value="openlab" style="accent-color:var(--cyan);"> A proposal &mdash; Open Lab</label>
-          </div>
-          <legend style="font-size:14px; font-weight:600; color:var(--navy); padding:0 0 10px;">What describes you best?</legend>
-          <div class="filters">
-            <label class="tag tag--active"><input type="radio" name="p" value="vet" checked style="accent-color:var(--cyan);"> Training centre or VET</label>
-            <label class="tag"><input type="radio" name="p" value="university" style="accent-color:var(--cyan);"> University or business school</label>
-            <label class="tag"><input type="radio" name="p" value="company" style="accent-color:var(--cyan);"> Company</label>
-            <label class="tag"><input type="radio" name="p" value="port" style="accent-color:var(--cyan);"> Port community or authority</label>
-            <label class="tag"><input type="radio" name="p" value="trainer" style="accent-color:var(--cyan);"> Trainer or teacher</label>
-          </div>
-        </fieldset>
-        <div class="field"><label for="msg">What would you like to see? <span style="font-weight:400; color:var(--muted);">(optional)</span></label>
-          <textarea id="msg" rows="4" placeholder="For example: an import operation for a second-year group of 24 students, in one afternoon."></textarea></div>
-        <label class="row" style="gap:11px; align-items:flex-start; padding:16px; background:var(--panel); border-radius:var(--r-sm);">
-          <input type="checkbox" style="margin-top:3px; width:18px; height:18px; accent-color:var(--cyan);">
-          <span style="font-size:14px; line-height:1.6; color:var(--muted);">I agree that Escola Europea may use these details to answer my request. They are not used for anything else and are not shared with third parties. <a href="#">Privacy notice</a>.</span>
-        </label>
-        <div class="row">
-          <button class="btn btn-primary" type="submit">Send my request</button>
-          <span class="small">We reply within two working days.</span>
-        </div>
+        <div class="field"><label for="message">Message (optional)</label><textarea id="message" name="message" rows="4" maxlength="2000" aria-describedby="message-hint"></textarea><span class="hint" id="message-hint">For example, the size of your group and the subject you teach.</span></div>
+        <div class="demo-trap" aria-hidden="true"><label>Leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+        <div class="field"><label class="demo-consent"><input name="consent" type="checkbox" required data-error="Tick the box so that we can reply to you."><span>I agree that Escola Europea may use these details to answer my request. <a href="https://escolaeuropea.eu/privacy-policy/">Privacy policy</a></span></label></div>
+        <div><button class="btn btn-primary" type="submit">Request a demo</button></div>
+        <div class="demo-status" id="demo-status" role="status" tabindex="-1"></div>
       </form>
-
-      <div class="grid grid-4" style="gap:12px; margin-top:22px;">
-        <div class="card card--flat" style="padding:18px;"><span class="small" style="font-weight:700; color:var(--muted);">SUBMITTING</span><button class="btn btn-sm" disabled style="margin-top:8px;">Sending&hellip;</button></div>
-        <div class="card card--flat" style="padding:18px; background:var(--ok-bg); border-color:#BFE4CF;"><span class="small" style="font-weight:700; color:var(--ok-fg);">SUCCESS</span><p class="small" style="color:#0E5733; margin-top:6px;">Request received. Ref DEM-2026-0418.</p></div>
-        <div class="card card--flat" style="padding:18px; background:var(--stop-bg); border-color:#F5C9B8;"><span class="small" style="font-weight:700; color:var(--stop-fg);">FAILED</span><p class="small" style="color:#8C2A0C; margin-top:6px;">Not sent. Your answers are still here.</p></div>
-        <div class="card card--flat" style="padding:18px; background:var(--warn-bg); border-color:#F3DCAE;"><span class="small" style="font-weight:700; color:var(--warn-fg);">DUPLICATE</span><p class="small" style="color:#6B4700; margin-top:6px;">Already sent minutes ago.</p></div>
-      </div>
     </div>
-
-    <aside class="stack" style="gap:16px;" id="team" data-reveal>
-      <div class="card card--deep">
-        <h3>What happens next</h3>
-        <div class="stack" style="gap:12px; margin-top:6px;">
-          <span class="row" style="gap:10px; align-items:flex-start;"><b style="color:var(--yellow);">1.</b><span style="font-size:14.5px; color:rgba(255,255,255,.78);">A short reply confirming who will contact you.</span></span>
-          <span class="row" style="gap:10px; align-items:flex-start;"><b style="color:var(--yellow);">2.</b><span style="font-size:14.5px; color:rgba(255,255,255,.78);">A 30-minute call about your programme and learners.</span></span>
-          <span class="row" style="gap:10px; align-items:flex-start;"><b style="color:var(--yellow);">3.</b><span style="font-size:14.5px; color:rgba(255,255,255,.78);">One operation walked through end to end, with your questions.</span></span>
-        </div>
-      </div>
-      <div class="card">
-        <h3>Or try it free first</h3>
-        <p class="small">Teachers of universities and training institutes can join a Training of Trainers edition at no cost and experience the platform before bringing it to their students.</p>
-        <a class="btn btn-sun btn-sm" href="chiron.html">See the next ToT editions</a>
-      </div>
-      <div class="card">
-        <h3>Other ways in</h3>
-        <a class="card-foot" href="hub-help.html">Access support for participants &#8599;</a>
-        <a class="card-foot" href="audiences.html#trainers">Questions about teaching with it &#8599;</a>
-        <a class="card-foot" href="product.html#modules">The nine modules and the three formats &#8599;</a>
-        <p class="small" style="margin-top:10px;">international@escolaeuropea.eu &middot; (+34) 93 298 6070<br>Jardins de l&rsquo;Arete, Terminal Drassanes, Moll de Barcelona, 08039 Barcelona</p>
-      </div>
-      <div class="alert alert-warn">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L2.5 17.4A2 2 0 004.2 20.4h15.6a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg>
-        <span><strong>No form service is connected yet.</strong> In the first release the form runs behind a configurable adapter and will never claim a message was delivered when it was not.</span>
-      </div>
+    <aside class="demo-aside">
+      <h2>What happens in the 60 minutes</h2>
+      <ol>
+        <li><b>Your programme</b>Who your students are and what you want them to be able to do.</li>
+        <li><b>One shipment</b>We run it with you: roles, documents, the ERP and an incident.</li>
+        <li><b>The right format</b>PVL Flash, Open Lab or the Immersion Course, and your questions.</li>
+      </ol>
+      <h2>Are you a teacher?</h2>
+      <p style="margin:10px 0 4px; line-height:1.6;">The Training of Trainers is free for teachers of universities and training institutes.</p>
+      <a class="text-link" href="chiron.html#register">See the next editions</a>
+      <h2 style="margin-top:26px;">Prefer to write or call?</h2>
+      <p style="margin-top:10px; line-height:1.8;"><a href="mailto:international@escolaeuropea.eu">international@escolaeuropea.eu</a><br><a href="tel:+34932986070">(+34) 93 298 6070</a></p>
     </aside>
   </div>
 </section>
 </main>
-<footer class="site-footer">
-<div class="footer-grid">
-  <div class="footer-brand">
-    <img src="assets/pvl-one-white.svg" alt="PVL.ONE — Port Virtual Lab">
-    <p>The simulation and training environment of Escola Europea &ndash; Intermodal Transport, Port of Barcelona. Learning by doing, across the whole logistics chain.</p>
-  </div>
-  <div>
-    <h4>Platform</h4>
-    <a href="product.html">How it works</a>
-    <a href="product.html#ecosystem">Ecosystem</a>
-    <a href="hub-community.html">Virtual Port Community</a>
-    <a href="hub-tools.html">Tools &amp; simulators</a>
-  </div>
-  <div>
-    <h4>Formats</h4>
-    <a href="solutions.html">Open Lab</a>
-    <a href="solutions.html">Immersion Course</a>
-    <a href="product.html#companies">Simulated companies</a>
-  </div>
-  <div>
-    <h4>Who it is for</h4>
-    <a href="audiences.html#vet">Training centres</a>
-    <a href="audiences.html#universities">Universities</a>
-    <a href="audiences.html#companies">Companies</a>
-    <a href="audiences.html#trainers">Trainers</a>
-  </div>
-  <div>
-    <h4>Company</h4>
-        <a href="proof.html">Why PVL</a>
-    <a href="proof.html#network">Network map</a>
-    <a href="demo.html">Request a demo</a>
-    <a href="architecture.html">Architecture</a>
-    <a href="chiron.html">CHIRON Programme</a>
-    <a href="port-virtual-world.html">Port Virtual World</a>
-    <a href="certificates.html">Check a certificate</a>
-    <a href="news.html">News &amp; Events</a>
-  </div>
+<footer class="inst-footer" lang="en">
+<div class="foot-pvl">
+<nav aria-label="PVL.ONE">
+<a href="product.html">Platform</a>
+<a href="solutions.html">Formats</a>
+<a href="audiences.html">Who it’s for</a>
+<a href="proof.html">PVL Network</a>
+<a href="news.html">News &amp; Events</a>
+<a href="chiron.html#register">Training of Trainers</a>
+<a href="port-virtual-world.html">Port Virtual World</a>
+<a href="certificates.html">Check a certificate</a>
+<a href="game.html">Container Stacker</a>
+<a href="training-access.html">Live Platform</a>
+</nav>
+<div class="foot-partners">
+<span>Part of the CHIRON Programme</span><img src="assets/chiron.png" alt="CHIRON Programme" width="208" height="202" loading="lazy">
+<span>Created with the support of</span><img src="assets/click-and-cargo.png" alt="Click &amp; Cargo" width="293" height="114" loading="lazy">
 </div>
-<div class="footer-rel">
-  <div class="footer-rel-item"><span>Powered by</span><img src="assets/escola-europea.png" alt="Escola Europea &ndash; Intermodal Transport" width="600" height="535" loading="lazy"></div>
-  <div class="footer-rel-item"><span>Part of the CHIRON Programme</span><img src="assets/chiron.png" alt="CHIRON Programme" width="208" height="202" loading="lazy"></div>
-  <div class="footer-rel-item"><span>Created with the support of</span><img src="assets/click-and-cargo.png" alt="Click &amp; Cargo" width="293" height="114" loading="lazy"></div>
 </div>
-<div class="footer-bottom">
-  <span>Powered by Escola Europea &ndash; Intermodal Transport &middot; ISO 9001:2015 certified &middot; <span data-year>2026</span></span>
-  <span class="spacer"></span>
-  <a href="privacy.html">Privacy policy</a><a href="privacy.html#cookies">Cookies</a><a href="#">Legal notice</a><a href="#">Accessibility</a><a href="https://www.youtube.com/@portvirtuallab" target="_blank" rel="noopener">YouTube &#8599;</a><a href="game.html">Container Stacker</a>
+<div class="foot-inst">
+<div class="foot-top">
+<a href="https://escolaeuropea.eu/"><img src="assets/media/footer-escola.webp" alt="Escola Europea – Intermodal Transport" width="192" height="192" loading="lazy"></a>
+<address>Moll de Barcelona s/n · Jardins de l’Areté, 1<br>08039 Barcelona (Spain)<br><a href="tel:+34932986070">(+34) 93 298 6070</a> · <a href="mailto:info@escolaeuropea.eu">info@escolaeuropea.eu</a></address>
+<nav aria-label="Escola Europea links">
+<a href="https://www.linkedin.com/school/escola-europea-intermodal-transport/">LinkedIn</a>
+<a href="https://www.instagram.com/escolaeuropeaeu/">Instagram</a>
+<a href="https://www.facebook.com/ESCOLAEUROPEA/">Facebook</a>
+<a href="https://www.youtube.com/@EscolaEuropea">YouTube</a>
+<a href="https://www.pvl.one/">pvl.one</a>
+</nav>
 </div>
-<div class="footer-legal">
-  <p>&copy; Escola Europea Short Sea Shipping, Spain.</p>
-  <p><strong>Notice of Copyright Protection:</strong> All rights reserved. Unauthorised use, reproduction, or distribution of this content is prohibited and may result in legal action.</p>
-  <p>The Port Virtual Lab&reg; name and mark, and all other associated trademarks and logotypes, including but not limited to SDG Lines&reg;, SDG Airlines&reg;, MEDtrade&reg; and Playforwarding&reg;, are owned by The Escola Europea de Short Sea Shipping AEIE.</p>
-  <p><strong>Licence.</strong> This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License. Port Virtual Lab is developed by Escola Europea &ndash; Intermodal Transport.</p>
+<div class="foot-marks">
+<div><img class="is-iso" src="assets/media/footer-iso.webp" alt="ISO 9001:2015" width="180" height="97" loading="lazy"><p>Certified under UNE-EN ISO 9001:2015 for transport and logistics training activities.</p></div>
+<div><img src="assets/media/footer-pact.webp" alt="Pact for Skills Leader" width="180" height="75" loading="lazy"><p>Member of #PactForSkills, the European Commission initiative to develop workforce skills across Europe.</p></div>
+<div><a href="https://www.accio.gencat.cat/ca/accio/processos-acreditacio/agents-suport-internacionalitzacio/"><img src="assets/media/footer-accio.webp" alt="ACCIÓ · Agent de Suport a la Internacionalització" width="150" height="77" loading="lazy"></a><p>Accredited by ACCIÓ as an Internationalisation Support Agent.</p></div>
+</div>
+<div class="foot-rights">
+<p>The Port Virtual Lab® name and mark, and all other associated trademarks and logotypes, including but not limited to SDG Lines®, SDG Airlines®, MEDtrade® and Playforwarding®, are owned by The Escola Europea de Short Sea Shipping AEIE.</p>
+<p>This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.</p>
+</div>
+<div class="foot-base">
+<div>© 2026 Escola Europea – Intermodal Transport. All rights reserved.</div>
+<div><a href="https://escolaeuropea.eu/legal-notice/">Legal notice</a> · <a href="https://escolaeuropea.eu/privacy-policy/">Privacy policy</a> · <a href="privacy.html#cookies">Cookies</a> · <button type="button" data-cookie-open>Cookie settings</button></div>
+</div>
 </div>
 </footer>
 <aside class="cookie" data-cookie-banner role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-text" hidden>
@@ -201,6 +137,7 @@
   </div>
 </aside>
 <script src="assets/pvl.js"></script>
+<script src="assets/demo.js"></script>
 <script src="assets/cookies.js"></script>
 </body>
 </html>

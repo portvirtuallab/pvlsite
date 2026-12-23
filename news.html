@@ -8,34 +8,28 @@
 <link rel="icon" href="assets/pvl-one.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=Open+Sans:wght@400;600&display=swap">
 <link rel="stylesheet" href="assets/pvl.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
-<a class="brand" href="index.html"><img src="assets/pvl-one.svg" alt="PVL.ONE — Port Virtual Lab"><span class="brand-tag">Powered by Escola Europea</span></a>
-<nav class="main-nav" aria-label="Main">
+<div class="masthead">
+<a class="brand" href="index.html"><img src="assets/pvl-one.svg" alt="PVL.ONE, Port Virtual Lab: home"><span class="brand-tag">By Escola Europea</span></a>
+<a class="brand-escola" href="https://escolaeuropea.eu/"><img src="assets/escola-europea.png" alt="Escola Europea – Intermodal Transport" width="600" height="535"></a>
+</div>
+<nav class="main-nav" id="main-nav" aria-label="Main">
 <a href="product.html">Platform</a>
 <a href="solutions.html">Formats</a>
-<a href="audiences.html">Who it is for</a>
-<a href="chiron.html">CHIRON</a>
-<a href="proof.html">Why PVL</a>
-<a href="news.html" aria-current="page">News &amp; Events</a>
-<a class="nav-demo" href="demo.html">Request a demo &#8594;</a>
+<a href="audiences.html">Who it’s for</a>
+<a href="proof.html">PVL Network</a>
+<a class="nav-demo" href="demo.html">Request a demo</a>
 </nav>
 <div class="header-actions">
-<details class="login">
-<summary>Training</summary>
-<div class="login-menu">
-<a href="training-access.html"><strong>PVL Platform</strong><span>Course access for participants</span></a>
-<a href="https://chiron.escolaeuropea.eu" target="_blank" rel="noopener"><strong>CHIRON</strong><span>For educators in the programme &#8599;</span></a>
-<a href="https://pvw.one/" target="_blank" rel="noopener"><strong>Port Virtual World</strong><span>Explore port communities &#8599;</span></a>
+<a class="nav-live" href="training-access.html">Live Platform</a>
+<a class="btn btn-primary btn-sm" href="demo.html">Request a demo</a>
 </div>
-</details>
-<a class="btn btn-primary btn-sm" href="demo.html">Request a demo &#8594;</a>
-</div>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </header>
 <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><b>News &amp; Events</b></nav>
 <main id="main">
@@ -45,24 +39,7 @@
     <div style="flex:1 1 420px;">
       <span class="eyebrow">News</span>
       <h1 style="margin:14px 0 16px;">What is happening<br>in the lab</h1>
-      <p class="lead">Training of Trainers editions, institutions joining the network, events and what is new on the platform.</p>
-    </div>
-    <div class="row" role="group" aria-label="Filter by type">
-      <span class="tag tag--active">All</span><span class="tag">Training</span><span class="tag">CHIRON</span><span class="tag">Events</span><span class="tag">Platform</span>
-    </div>
-  </div>
-</section>
-
-<section class="section section--tight">
-  <div class="grid grid-3" id="news-grid">
-  </div>
-  <!-- Nothing is published here until it is real. Placeholder cards were removed on 5 Nov 2026. -->
-  <div class="card" style="text-align:center; padding:48px 32px;">
-    <h2 style="font-size:20px; margin:0 0 10px;">Nothing published yet</h2>
-    <p style="max-width:52ch; margin:0 auto;">The first items are being written. In the meantime, the next Training of Trainers editions are listed below, and the CHIRON page carries what the educator community is doing.</p>
-    <div class="row" style="justify-content:center; gap:10px; margin-top:20px;">
-      <a class="btn btn-primary btn-sm" href="chiron.html">See the CHIRON Programme &#8594;</a>
-      <a class="btn btn-secondary btn-sm" href="https://www.youtube.com/@portvirtuallab" target="_blank" rel="noopener">Watch on YouTube &#8599;</a>
+      <p class="lead">The next Training of Trainers editions and events.</p>
     </div>
   </div>
 </section>
@@ -70,7 +47,6 @@
 <section class="section section--tight" aria-labelledby="calendar-title">
   <div class="section-head"><div><span class="eyebrow">Calendar</span><h2 id="calendar-title">What is coming up</h2><p>Training of Trainers editions and events, in chronological order. Only future dates appear here.</p></div></div>
   <div class="panel">
-    <!-- Dates from the 2027 plan, to confirm before publishing. Past ones hide themselves (data-until). -->
     <div class="p-row" data-until="2027-01-28" style="grid-template-columns:auto 1fr auto;">
       <span class="file-icon f-web">JAN</span>
       <span class="p-name" style="gap:0;"><span><strong>Training of Trainers &middot; 25&ndash;28 January 2027</strong><small>15:30&ndash;19:30 CET &middot; online &middot; EN</small></span></span>
@@ -95,59 +71,50 @@
 </section>
 
 </main>
-<footer class="site-footer">
-<div class="footer-grid">
-  <div class="footer-brand">
-    <img src="assets/pvl-one-white.svg" alt="PVL.ONE — Port Virtual Lab">
-    <p>The simulation and training environment of Escola Europea &ndash; Intermodal Transport, Port of Barcelona. Learning by doing, across the whole logistics chain.</p>
-  </div>
-  <div>
-    <h4>Platform</h4>
-    <a href="product.html">How it works</a>
-    <a href="product.html#ecosystem">Ecosystem</a>
-    <a href="hub-community.html">Virtual Port Community</a>
-    <a href="hub-tools.html">Tools &amp; simulators</a>
-  </div>
-  <div>
-    <h4>Formats</h4>
-    <a href="solutions.html">Open Lab</a>
-    <a href="solutions.html">Immersion Course</a>
-    <a href="product.html#companies">Simulated companies</a>
-  </div>
-  <div>
-    <h4>Who it is for</h4>
-    <a href="audiences.html#vet">Training centres</a>
-    <a href="audiences.html#universities">Universities</a>
-    <a href="audiences.html#companies">Companies</a>
-    <a href="audiences.html#trainers">Trainers</a>
-  </div>
-  <div>
-    <h4>Company</h4>
-        <a href="proof.html">Why PVL</a>
-    <a href="proof.html#network">Network map</a>
-    <a href="demo.html">Request a demo</a>
-    <a href="architecture.html">Architecture</a>
-    <a href="chiron.html">CHIRON Programme</a>
-    <a href="port-virtual-world.html">Port Virtual World</a>
-    <a href="certificates.html">Check a certificate</a>
-    <a href="news.html">News &amp; Events</a>
-  </div>
+<footer class="inst-footer" lang="en">
+<div class="foot-pvl">
+<nav aria-label="PVL.ONE">
+<a href="product.html">Platform</a>
+<a href="solutions.html">Formats</a>
+<a href="audiences.html">Who it’s for</a>
+<a href="proof.html">PVL Network</a>
+<a href="news.html">News &amp; Events</a>
+<a href="chiron.html#register">Training of Trainers</a>
+<a href="port-virtual-world.html">Port Virtual World</a>
+<a href="certificates.html">Check a certificate</a>
+<a href="game.html">Container Stacker</a>
+<a href="training-access.html">Live Platform</a>
+</nav>
+<div class="foot-partners">
+<span>Part of the CHIRON Programme</span><img src="assets/chiron.png" alt="CHIRON Programme" width="208" height="202" loading="lazy">
+<span>Created with the support of</span><img src="assets/click-and-cargo.png" alt="Click &amp; Cargo" width="293" height="114" loading="lazy">
 </div>
-<div class="footer-rel">
-  <div class="footer-rel-item"><span>Powered by</span><img src="assets/escola-europea.png" alt="Escola Europea &ndash; Intermodal Transport" width="600" height="535" loading="lazy"></div>
-  <div class="footer-rel-item"><span>Part of the CHIRON Programme</span><img src="assets/chiron.png" alt="CHIRON Programme" width="208" height="202" loading="lazy"></div>
-  <div class="footer-rel-item"><span>Created with the support of</span><img src="assets/click-and-cargo.png" alt="Click &amp; Cargo" width="293" height="114" loading="lazy"></div>
 </div>
-<div class="footer-bottom">
-  <span>Powered by Escola Europea &ndash; Intermodal Transport &middot; ISO 9001:2015 certified &middot; <span data-year>2026</span></span>
-  <span class="spacer"></span>
-  <a href="privacy.html">Privacy policy</a><a href="privacy.html#cookies">Cookies</a><a href="#">Legal notice</a><a href="#">Accessibility</a><a href="https://www.youtube.com/@portvirtuallab" target="_blank" rel="noopener">YouTube &#8599;</a><a href="game.html">Container Stacker</a>
+<div class="foot-inst">
+<div class="foot-top">
+<a href="https://escolaeuropea.eu/"><img src="assets/media/footer-escola.webp" alt="Escola Europea – Intermodal Transport" width="192" height="192" loading="lazy"></a>
+<address>Moll de Barcelona s/n · Jardins de l’Areté, 1<br>08039 Barcelona (Spain)<br><a href="tel:+34932986070">(+34) 93 298 6070</a> · <a href="mailto:info@escolaeuropea.eu">info@escolaeuropea.eu</a></address>
+<nav aria-label="Escola Europea links">
+<a href="https://www.linkedin.com/school/escola-europea-intermodal-transport/">LinkedIn</a>
+<a href="https://www.instagram.com/escolaeuropeaeu/">Instagram</a>
+<a href="https://www.facebook.com/ESCOLAEUROPEA/">Facebook</a>
+<a href="https://www.youtube.com/@EscolaEuropea">YouTube</a>
+<a href="https://www.pvl.one/">pvl.one</a>
+</nav>
 </div>
-<div class="footer-legal">
-  <p>&copy; Escola Europea Short Sea Shipping, Spain.</p>
-  <p><strong>Notice of Copyright Protection:</strong> All rights reserved. Unauthorised use, reproduction, or distribution of this content is prohibited and may result in legal action.</p>
-  <p>The Port Virtual Lab&reg; name and mark, and all other associated trademarks and logotypes, including but not limited to SDG Lines&reg;, SDG Airlines&reg;, MEDtrade&reg; and Playforwarding&reg;, are owned by The Escola Europea de Short Sea Shipping AEIE.</p>
-  <p><strong>Licence.</strong> This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License. Port Virtual Lab is developed by Escola Europea &ndash; Intermodal Transport.</p>
+<div class="foot-marks">
+<div><img class="is-iso" src="assets/media/footer-iso.webp" alt="ISO 9001:2015" width="180" height="97" loading="lazy"><p>Certified under UNE-EN ISO 9001:2015 for transport and logistics training activities.</p></div>
+<div><img src="assets/media/footer-pact.webp" alt="Pact for Skills Leader" width="180" height="75" loading="lazy"><p>Member of #PactForSkills, the European Commission initiative to develop workforce skills across Europe.</p></div>
+<div><a href="https://www.accio.gencat.cat/ca/accio/processos-acreditacio/agents-suport-internacionalitzacio/"><img src="assets/media/footer-accio.webp" alt="ACCIÓ · Agent de Suport a la Internacionalització" width="150" height="77" loading="lazy"></a><p>Accredited by ACCIÓ as an Internationalisation Support Agent.</p></div>
+</div>
+<div class="foot-rights">
+<p>The Port Virtual Lab® name and mark, and all other associated trademarks and logotypes, including but not limited to SDG Lines®, SDG Airlines®, MEDtrade® and Playforwarding®, are owned by The Escola Europea de Short Sea Shipping AEIE.</p>
+<p>This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.</p>
+</div>
+<div class="foot-base">
+<div>© 2026 Escola Europea – Intermodal Transport. All rights reserved.</div>
+<div><a href="https://escolaeuropea.eu/legal-notice/">Legal notice</a> · <a href="https://escolaeuropea.eu/privacy-policy/">Privacy policy</a> · <a href="privacy.html#cookies">Cookies</a> · <button type="button" data-cookie-open>Cookie settings</button></div>
+</div>
 </div>
 </footer>
 <aside class="cookie" data-cookie-banner role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-text" hidden>

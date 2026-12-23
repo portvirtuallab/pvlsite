@@ -8,168 +8,92 @@
 <link rel="icon" href="assets/pvl-one.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=Open+Sans:wght@400;600&display=swap">
 <link rel="stylesheet" href="assets/pvl.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
-<a class="brand" href="index.html"><img src="assets/pvl-one.svg" alt="PVL.ONE — Port Virtual Lab"><span class="brand-tag">Powered by Escola Europea</span></a>
-<nav class="main-nav" aria-label="Main">
+<div class="masthead">
+<a class="brand" href="index.html"><img src="assets/pvl-one.svg" alt="PVL.ONE, Port Virtual Lab: home"><span class="brand-tag">By Escola Europea</span></a>
+<a class="brand-escola" href="https://escolaeuropea.eu/"><img src="assets/escola-europea.png" alt="Escola Europea – Intermodal Transport" width="600" height="535"></a>
+</div>
+<nav class="main-nav" id="main-nav" aria-label="Main">
 <a href="product.html">Platform</a>
 <a href="solutions.html" aria-current="page">Formats</a>
-<a href="audiences.html">Who it is for</a>
-<a href="chiron.html">CHIRON</a>
-<a href="proof.html">Why PVL</a>
-<a href="news.html">News &amp; Events</a>
-<a class="nav-demo" href="demo.html">Request a demo &#8594;</a>
+<a href="audiences.html">Who it’s for</a>
+<a href="proof.html">PVL Network</a>
+<a class="nav-demo" href="demo.html">Request a demo</a>
 </nav>
 <div class="header-actions">
-<details class="login">
-<summary>Training</summary>
-<div class="login-menu">
-<a href="training-access.html"><strong>PVL Platform</strong><span>Course access for participants</span></a>
-<a href="https://chiron.escolaeuropea.eu" target="_blank" rel="noopener"><strong>CHIRON</strong><span>For educators in the programme &#8599;</span></a>
-<a href="https://pvw.one/" target="_blank" rel="noopener"><strong>Port Virtual World</strong><span>Explore port communities &#8599;</span></a>
+<a class="nav-live" href="training-access.html">Live Platform</a>
+<a class="btn btn-primary btn-sm" href="demo.html">Request a demo</a>
 </div>
-</details>
-<a class="btn btn-primary btn-sm" href="demo.html">Request a demo &#8594;</a>
-</div>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </header>
 <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><b>Formats</b></nav>
 <main id="main">
-<!-- 1. HERO -->
-<section class="section section--tight">
-  <div class="orb orb-cyan" style="top:-260px; right:-180px;"></div>
-  <div style="max-width:840px;">
-    <span class="eyebrow">Ways to work with us</span>
-    <h1 style="margin:14px 0 20px;">Three formats, ordered by<br>how far you want to <span class="text-cyan">go</span></h1>
-    <p class="lead">Start with a three-hour session at an event, run a nine-day course with your group, or take the platform for a year and build your own simulations. Every format is quoted on request.</p>
+<section class="section section--tight" aria-labelledby="formats-h1">
+  <div class="flow-head">
+    <h1 id="formats-h1">Choose how your students learn with PVL</h1>
+    <p class="lead">What do you want to do?</p>
+    <div class="port-hero-actions" style="margin-top:6px;">
+      <a class="text-link" href="#flash">Run an event</a>
+      <a class="text-link" href="#openlab">Teach independently</a>
+      <a class="text-link" href="#immersion">Run a guided course</a>
+    </div>
   </div>
-  <div class="row" style="margin-top:28px;">
-    <a class="btn btn-primary" href="demo.html#proposal">Request a proposal &#8594;</a>
-    <a class="hero-link hero-link--dark" href="#compare">Compare them side by side</a>
+  <div class="formats">
+    <article id="flash">
+      <svg viewBox="0 0 300 150" aria-hidden="true"><g fill="none" stroke="#164194" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="150" cy="76" r="56"/><path d="M150 26v8M150 118v8M100 76h8M192 76h8"/><path d="M20 126h64M216 126h64"/><path d="M36 126v-22h32v22M232 126v-22h32v22M44 104V92h16v12M240 104V92h16v12"/></g><path d="M150 76V20a56 56 0 0 1 56 56z" fill="#F9B233"/><path d="M150 40v36h34" fill="none" stroke="#164194" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/></svg>
+      <h2>PVL Flash</h2>
+      <p class="formats-meta">3 hours, online or hybrid</p>
+      <p>People feel what the job is like, fast, with no preparation on your side.</p>
+      <ul><li>Teams of two to four</li><li>One operation from start to finish</li><li>Facilitated by Escola Europea</li></ul>
+      <a class="btn btn-secondary" href="demo.html?ask=flash&amp;from=formats">Request a Flash proposal</a>
+    </article>
+    <article id="openlab">
+      <svg viewBox="0 0 300 150" aria-hidden="true"><g fill="none" stroke="#164194" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M48 14h45v34h-45z"/><path d="M101 14h45v34h-45z"/><path d="M154 14h45v34h-45z"/><path d="M207 14h45v34h-45z"/><path d="M48 58h45v34h-45z"/><path d="M101 58h45v34h-45z"/><path d="M154 58h45v34h-45z"/><path d="M207 58h45v34h-45z"/><path d="M48 102h45v34h-45z"/><path d="M101 102h45v34h-45z"/><path d="M154 102h45v34h-45z"/><path d="M207 102h45v34h-45z"/></g><path d="M48 14h45v34H48z" fill="#F9B233" stroke="#164194" stroke-width="3"/><path d="M60 32l7 7 13-15" fill="none" stroke="#164194" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h2>Open Lab</h2>
+      <p class="formats-meta">12 months, run by your own teachers</p>
+      <p>The platform is available all year, and your teachers design their own cases.</p>
+      <ul><li>17 team accounts and 3 trainer accounts</li><li>10 technical support tickets a year</li><li>Your cases, repeated with every group</li></ul>
+      <a class="btn btn-secondary" href="demo.html?ask=openlab&amp;from=formats">Request an Open Lab proposal</a>
+    </article>
+    <article id="immersion">
+      <svg viewBox="0 0 300 150" aria-hidden="true"><path d="M22 122C70 122 58 74 104 74s36 44 84 44 34-84 88-84" fill="none" stroke="#164194" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="122" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="58" cy="106" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="78" cy="83" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="110" cy="74" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="140" cy="95" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="174" cy="116" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="212" cy="104" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="238" cy="58" r="9" fill="#fff" stroke="#164194" stroke-width="3"/><circle cx="276" cy="34" r="13" fill="#F9B233" stroke="#164194" stroke-width="3"/></svg>
+      <h2>PVL Immersion Course</h2>
+      <p class="formats-meta">Nine sessions, facilitated by Escola Europea</p>
+      <p>A guided course inside your programme, built around your learning outcomes.</p>
+      <ul><li>ERP access for your students</li><li>Your teachers trained alongside them</li><li>Escola Europea certification</li></ul>
+      <a class="btn btn-secondary" href="demo.html?ask=immersion&amp;from=formats">Request a course proposal</a>
+    </article>
   </div>
 </section>
 
-<!-- 2. QUICK SELECTOR -->
-<section class="section section--panel">
-  <div class="section-head" data-reveal>
-    <div>
-      <span class="eyebrow">Start here</span>
-      <h2>What do you need?</h2>
-    </div>
+<section class="section section--panel" id="compare" aria-labelledby="compare-title">
+  <div class="flow-head"><h2 id="compare-title">Compare the formats</h2></div>
+  <div class="compare-pick">
+    <label>First format<select><option value="1" selected>PVL Flash</option><option value="2">Open Lab</option><option value="3">Immersion Course</option></select></label>
+    <label>Second format<select><option value="1">PVL Flash</option><option value="2" selected>Open Lab</option><option value="3">Immersion Course</option></select></label>
   </div>
-  <div class="grid grid-3">
-    <a class="card" href="#flash" data-reveal>
-      <h3>&ldquo;I have three hours at an event.&rdquo;</h3>
-      <p>You want people to feel what the job is like, fast, with no preparation on your side.</p>
-      <span class="card-foot">Flash &#8595;</span>
-    </a>
-    <a class="card" href="#immersion" data-reveal>
-      <h3>&ldquo;I want this inside my programme.&rdquo;</h3>
-      <p>You have a class, a syllabus and learning outcomes, and you want it facilitated and certified.</p>
-      <span class="card-foot">PVL Immersion Course &#8595;</span>
-    </a>
-    <a class="card" href="#openlab" data-reveal>
-      <h3>&ldquo;I want to run it myself.&rdquo;</h3>
-      <p>You want the platform available all year and the freedom to design your own cases.</p>
-      <span class="card-foot">Open Lab &#8595;</span>
-    </a>
-  </div>
-</section>
-
-<!-- 3. THE THREE FORMATS -->
-<section class="section">
-  <div class="section-head" data-reveal>
-    <div>
-      <span class="eyebrow">The formats</span>
-      <h2>The same attributes,<br>so you can compare</h2>
-      <p>Prices are quoted on request, because they depend on your group and your programme. What that depends on is below.</p>
-    </div>
-  </div>
-  <div class="grid grid-3">
-    <div class="price" id="flash" data-reveal>
-      <h3>Flash</h3>
-      <span class="price-value">On request<small>3 hours</small></span>
-      <dl class="spec">
-        <dt>Duration</dt><dd>3 hours</dd>
-        <dt>Format</dt><dd>Online or hybrid</dd>
-        <dt>Facilitated by</dt><dd>Escola Europea</dd>
-        <dt>Participants</dt><dd>Teams of 2&ndash;4<!-- TODO: confirm the total number of participants a Flash can hold --></dd>
-        <dt>Support</dt><dd>During the event</dd>
-        <dt>Ideal for</dt><dd>Conferences and events</dd>
-      </dl>
-      <a class="btn btn-secondary" href="demo.html?profile=vet#proposal">Request a Flash proposal</a>
-    </div>
-    <div class="price" id="immersion" data-reveal>
-      <h3>PVL Immersion Course</h3>
-      <span class="price-value">On request<small>9 days</small></span>
-      <dl class="spec">
-        <dt>Duration</dt><dd>9 days</dd>
-        <dt>Format</dt><dd><!-- TODO: confirm the delivery format of the Immersion Course -->To be confirmed</dd>
-        <dt>Facilitated by</dt><dd>Escola Europea, with educator training</dd>
-        <dt>Participants</dt><dd><!-- TODO: confirm group size -->To be confirmed</dd>
-        <dt>Support</dt><dd>Full facilitation</dd>
-        <dt>Certification</dt><dd>Escola Europea</dd>
-      </dl>
-      <a class="btn btn-secondary" href="demo.html?profile=university#proposal">Request a course proposal</a>
-    </div>
-    <div class="price price--featured" id="openlab" data-reveal>
-      <span class="badge" style="background:var(--grad-sun); color:var(--navy);">Most popular</span>
-      <h3>Open Lab</h3>
-      <span class="price-value">On request<small>12 months</small></span>
-      <dl class="spec">
-        <dt>Duration</dt><dd>12 months</dd>
-        <dt>Format</dt><dd>Online, self-managed</dd>
-        <dt>Facilitated by</dt><dd>Your institution</dd>
-        <dt>Participants</dt><dd>20 accounts</dd>
-        <dt>Support</dt><dd>10 technical tickets</dd>
-        <dt>Design your own</dt><dd>Yes</dd>
-      </dl>
-      <a class="btn btn-primary" href="demo.html?profile=university#proposal">Request an Open Lab proposal</a>
-    </div>
-  </div>
-</section>
-
-<!-- 4. COMPARISON TABLE -->
-<section class="section section--panel" id="compare">
-  <div class="section-head" data-reveal>
-    <div>
-      <span class="eyebrow">Side by side</span>
-      <h2>The full comparison</h2>
-      <p>Cells marked <em>To be confirmed</em> are being settled with the PVL team. Nothing here is a guess.</p>
-    </div>
-  </div>
-  <div class="table-wrap" data-reveal>
-    <table class="compare">
-      <caption class="sr-only">Flash, PVL Immersion Course and Open Lab compared across eleven attributes</caption>
-      <thead>
-        <tr><th scope="col">Attribute</th><th scope="col">Flash</th><th scope="col">PVL Immersion Course</th><th scope="col">Open Lab</th></tr>
-      </thead>
+  <div class="table-wrap">
+    <table class="compare compare--pair">
+      <caption class="sr-only">PVL Flash, Open Lab and PVL Immersion Course compared</caption>
+      <thead><tr><th scope="col">What to compare</th><th scope="col">PVL Flash</th><th scope="col">Open Lab</th><th scope="col">PVL Immersion Course</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Duration</th><td>3 hours</td><td>9 days</td><td>12 months</td></tr>
-        <tr><th scope="row">Format</th><td>Online or hybrid</td><td class="tbc">To be confirmed</td><td>Online, self-managed</td></tr>
-        <tr><th scope="row">Facilitated by</th><td>Escola Europea</td><td>Escola Europea + educator training</td><td>Your institution</td></tr>
-        <tr><th scope="row">Participants</th><td>Teams of 2&ndash;4; total <span class="tbc">to be confirmed</span></td><td class="tbc">To be confirmed</td><td>20 accounts</td></tr>
-        <tr><th scope="row">Modules included</th><td class="tbc">To be confirmed</td><td class="tbc">To be confirmed</td><td class="tbc">To be confirmed</td></tr>
-        <tr><th scope="row">Click &amp; Cargo access</th><td class="tbc">To be confirmed</td><td>Yes</td><td class="tbc">To be confirmed</td></tr>
-        <tr><th scope="row">Certification</th><td class="tbc">To be confirmed</td><td>Escola Europea</td><td class="tbc">To be confirmed</td></tr>
-        <tr><th scope="row">Support</th><td>During the event</td><td>Full facilitation</td><td>10 technical tickets</td></tr>
-        <tr><th scope="row">Design your own simulations</th><td class="tbc">To be confirmed</td><td>Tailored to the institution</td><td>Yes</td></tr>
-        <tr><th scope="row">Ideal for</th><td>Conferences and events</td><td class="tbc">To be confirmed</td><td class="tbc">To be confirmed</td></tr>
-        <tr><th scope="row">Price</th><td>On request</td><td>On request</td><td>On request</td></tr>
+        <tr><th scope="row">Delivery</th><td>One 3-hour session, online or hybrid</td><td>12 months online, at your own pace</td><td>Nine facilitated sessions</td></tr>
+        <tr><th scope="row">Facilitator</th><td>Escola Europea</td><td>Your own teachers</td><td>Escola Europea, with your teachers trained</td></tr>
+        <tr><th scope="row">Capacity</th><td>Teams of two to four</td><td>17 team accounts and 3 trainer accounts</td><td>Agreed with your institution</td></tr>
+        <tr><th scope="row">ERP and modules</th><td>One prepared operation</td><td>Agreed in your proposal</td><td>ERP access, with modules chosen for your programme</td></tr>
+        <tr><th scope="row">Design your own cases</th><td>The case is prepared for you</td><td>Yes</td><td>Tailored for you by Escola Europea</td></tr>
+        <tr><th scope="row">Support</th><td>During the event</td><td>10 technical support tickets a year</td><td>Throughout the course</td></tr>
+        <tr><th scope="row">Certification</th><td>Ask us for your event</td><td>Ask us for your group</td><td>Escola Europea certification</td></tr>
+        <tr><th scope="row">Price depends on</th><td>Participants and delivery</td><td>Modules and support</td><td>Participants, modules and delivery</td></tr>
       </tbody>
     </table>
   </div>
-  <!-- TODO: resolve the module contradiction before this page is final.
-       Open Lab has been described as including "Commercial, Maritime and
-       Airfreight", but "Commercial" is not one of the nine modules
-       (MAR, AIR, RWY, HAU, INL, CUS, INS, NEG, BMB). Either it is a tenth
-       module, or it is the old name of one of the nine, or the list is wrong.
-       Until that is settled the "Modules included" row stays unfilled. -->
-  <p class="small" style="margin-top:16px;">The modules each format includes are being confirmed, so that row is deliberately empty rather than approximate.</p>
+  <p class="figure-source">Accounts and support follow the current Open Lab agreement. Your proposal confirms what is included.</p>
 </section>
 
 <!-- 5. THE LADDER -->
@@ -182,8 +106,8 @@
     </div>
   </div>
   <ol class="op-path op-path--three" data-reveal>
-    <li><span class="op-n">01</span><b>Flash</b><small>One session, no commitment. Your group feels what the job is like and you see the platform work.</small></li>
-    <li><span class="op-n">02</span><b>PVL Immersion Course</b><small>Nine days inside your programme, facilitated, with your teachers trained alongside the students.</small></li>
+    <li><span class="op-n">01</span><b>PVL Flash</b><small>One session, no commitment. Your group feels what the job is like and you see the platform work.</small></li>
+    <li><span class="op-n">02</span><b>PVL Immersion Course</b><small>Nine sessions inside your programme, facilitated, with your teachers trained alongside the students.</small></li>
     <li><span class="op-n is-last">03</span><b>Open Lab</b><small>The platform is yours for a year. Your teachers run it, design cases and repeat with every cohort.</small></li>
   </ol>
 </section>
@@ -198,7 +122,7 @@
     </div>
   </div>
   <div class="grid grid-5" style="gap:14px;">
-    <div class="flow-step" data-reveal><span class="n">01</span><h3 style="margin:10px 0 8px;">Demo</h3><p class="small">A one-hour session with your programme on the table. We show the platform against your use case, not a generic tour.</p></div>
+    <div class="flow-step" data-reveal><span class="n">01</span><h3 style="margin:10px 0 8px;">Demo</h3><p class="small">A 60-minute session with your programme on the table. We show the platform against your use case, not a generic tour.</p></div>
     <div class="flow-step" data-reveal><span class="n">02</span><h3 style="margin:10px 0 8px;">Proposal</h3><p class="small">A written proposal for the format that fits: what is included, the dates we can hold and the investment.</p></div>
     <div class="flow-step" data-reveal><span class="n">03</span><h3 style="margin:10px 0 8px;">Set-up</h3><p class="small">Accounts, the scenario built against your learning outcomes, and your teachers trained from the facilitator&rsquo;s side.</p></div>
     <div class="flow-step" data-reveal><span class="n">04</span><h3 style="margin:10px 0 8px;">Start</h3><p class="small">The first session runs with support behind you throughout.</p></div>
@@ -215,7 +139,7 @@
       <p class="lead" style="margin-bottom:22px;">Every quote is built for one institution, which is why there is no list price. Four things move it.</p>
       <ul class="ticks">
         <li><strong>Participants.</strong> How many people, and in how many teams.</li>
-        <li><strong>Duration.</strong> A three-hour session and a nine-day course are different animals.</li>
+        <li><strong>Duration.</strong> A three-hour session and a nine-session course need very different preparation.</li>
         <li><strong>Modules.</strong> One sector of the chain, or an intermodal journey across several.</li>
         <li><strong>Facilitation.</strong> Whether Escola Europea runs it, or your own teachers do after training.</li>
       </ul>
@@ -236,8 +160,7 @@
       </div>
       <div class="card">
         <h3>What happens after the twelve months?</h3>
-        <!-- TODO: confirm renewal terms for Open Lab -->
-        <p>Renewal terms are to be confirmed. Ask in the proposal and it will be stated in writing.</p>
+        <p>You can ask to renew. Your proposal states the terms in writing.</p>
       </div>
     </div>
   </div>
@@ -250,7 +173,7 @@
       <div style="flex:1 1 360px;">
         <span class="eyebrow eyebrow--light">Ready when you are</span>
         <h2 id="cta-band" style="font-size:clamp(26px,2.8vw,38px); margin:12px 0 10px; color:#fff;">Book a demo, or ask for a proposal</h2>
-        <p style="max-width:560px;">A one-hour demo session to see the platform with your own use case &mdash; or a written proposal for Flash, the Immersion Course or Open Lab, priced for your institution and your group size.</p>
+        <p style="max-width:560px;">A 60-minute demo session to see the platform with your own use case &mdash; or a written proposal for Flash, the Immersion Course or Open Lab, priced for your institution and your group size.</p>
         <p class="small" style="color:rgba(255,255,255,.6); margin-top:12px;">international@escolaeuropea.eu &middot; (+34) 93 298 6070</p>
       </div>
       <div class="stack" style="flex:0 0 250px; gap:10px;">
@@ -261,59 +184,50 @@
   </div>
 </section>
 </main>
-<footer class="site-footer">
-<div class="footer-grid">
-  <div class="footer-brand">
-    <img src="assets/pvl-one-white.svg" alt="PVL.ONE — Port Virtual Lab">
-    <p>The simulation and training environment of Escola Europea &ndash; Intermodal Transport, Port of Barcelona. Learning by doing, across the whole logistics chain.</p>
-  </div>
-  <div>
-    <h4>Platform</h4>
-    <a href="product.html">How it works</a>
-    <a href="product.html#ecosystem">Ecosystem</a>
-    <a href="hub-community.html">Virtual Port Community</a>
-    <a href="hub-tools.html">Tools &amp; simulators</a>
-  </div>
-  <div>
-    <h4>Formats</h4>
-    <a href="solutions.html">Open Lab</a>
-    <a href="solutions.html">Immersion Course</a>
-    <a href="product.html#companies">Simulated companies</a>
-  </div>
-  <div>
-    <h4>Who it is for</h4>
-    <a href="audiences.html#vet">Training centres</a>
-    <a href="audiences.html#universities">Universities</a>
-    <a href="audiences.html#companies">Companies</a>
-    <a href="audiences.html#trainers">Trainers</a>
-  </div>
-  <div>
-    <h4>Company</h4>
-        <a href="proof.html">Why PVL</a>
-    <a href="proof.html#network">Network map</a>
-    <a href="demo.html">Request a demo</a>
-    <a href="architecture.html">Architecture</a>
-    <a href="chiron.html">CHIRON Programme</a>
-    <a href="port-virtual-world.html">Port Virtual World</a>
-    <a href="certificates.html">Check a certificate</a>
-    <a href="news.html">News &amp; Events</a>
-  </div>
+<footer class="inst-footer" lang="en">
+<div class="foot-pvl">
+<nav aria-label="PVL.ONE">
+<a href="product.html">Platform</a>
+<a href="solutions.html">Formats</a>
+<a href="audiences.html">Who it’s for</a>
+<a href="proof.html">PVL Network</a>
+<a href="news.html">News &amp; Events</a>
+<a href="chiron.html#register">Training of Trainers</a>
+<a href="port-virtual-world.html">Port Virtual World</a>
+<a href="certificates.html">Check a certificate</a>
+<a href="game.html">Container Stacker</a>
+<a href="training-access.html">Live Platform</a>
+</nav>
+<div class="foot-partners">
+<span>Part of the CHIRON Programme</span><img src="assets/chiron.png" alt="CHIRON Programme" width="208" height="202" loading="lazy">
+<span>Created with the support of</span><img src="assets/click-and-cargo.png" alt="Click &amp; Cargo" width="293" height="114" loading="lazy">
 </div>
-<div class="footer-rel">
-  <div class="footer-rel-item"><span>Powered by</span><img src="assets/escola-europea.png" alt="Escola Europea &ndash; Intermodal Transport" width="600" height="535" loading="lazy"></div>
-  <div class="footer-rel-item"><span>Part of the CHIRON Programme</span><img src="assets/chiron.png" alt="CHIRON Programme" width="208" height="202" loading="lazy"></div>
-  <div class="footer-rel-item"><span>Created with the support of</span><img src="assets/click-and-cargo.png" alt="Click &amp; Cargo" width="293" height="114" loading="lazy"></div>
 </div>
-<div class="footer-bottom">
-  <span>Powered by Escola Europea &ndash; Intermodal Transport &middot; ISO 9001:2015 certified &middot; <span data-year>2026</span></span>
-  <span class="spacer"></span>
-  <a href="privacy.html">Privacy policy</a><a href="privacy.html#cookies">Cookies</a><a href="#">Legal notice</a><a href="#">Accessibility</a><a href="https://www.youtube.com/@portvirtuallab" target="_blank" rel="noopener">YouTube &#8599;</a><a href="game.html">Container Stacker</a>
+<div class="foot-inst">
+<div class="foot-top">
+<a href="https://escolaeuropea.eu/"><img src="assets/media/footer-escola.webp" alt="Escola Europea – Intermodal Transport" width="192" height="192" loading="lazy"></a>
+<address>Moll de Barcelona s/n · Jardins de l’Areté, 1<br>08039 Barcelona (Spain)<br><a href="tel:+34932986070">(+34) 93 298 6070</a> · <a href="mailto:info@escolaeuropea.eu">info@escolaeuropea.eu</a></address>
+<nav aria-label="Escola Europea links">
+<a href="https://www.linkedin.com/school/escola-europea-intermodal-transport/">LinkedIn</a>
+<a href="https://www.instagram.com/escolaeuropeaeu/">Instagram</a>
+<a href="https://www.facebook.com/ESCOLAEUROPEA/">Facebook</a>
+<a href="https://www.youtube.com/@EscolaEuropea">YouTube</a>
+<a href="https://www.pvl.one/">pvl.one</a>
+</nav>
 </div>
-<div class="footer-legal">
-  <p>&copy; Escola Europea Short Sea Shipping, Spain.</p>
-  <p><strong>Notice of Copyright Protection:</strong> All rights reserved. Unauthorised use, reproduction, or distribution of this content is prohibited and may result in legal action.</p>
-  <p>The Port Virtual Lab&reg; name and mark, and all other associated trademarks and logotypes, including but not limited to SDG Lines&reg;, SDG Airlines&reg;, MEDtrade&reg; and Playforwarding&reg;, are owned by The Escola Europea de Short Sea Shipping AEIE.</p>
-  <p><strong>Licence.</strong> This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License. Port Virtual Lab is developed by Escola Europea &ndash; Intermodal Transport.</p>
+<div class="foot-marks">
+<div><img class="is-iso" src="assets/media/footer-iso.webp" alt="ISO 9001:2015" width="180" height="97" loading="lazy"><p>Certified under UNE-EN ISO 9001:2015 for transport and logistics training activities.</p></div>
+<div><img src="assets/media/footer-pact.webp" alt="Pact for Skills Leader" width="180" height="75" loading="lazy"><p>Member of #PactForSkills, the European Commission initiative to develop workforce skills across Europe.</p></div>
+<div><a href="https://www.accio.gencat.cat/ca/accio/processos-acreditacio/agents-suport-internacionalitzacio/"><img src="assets/media/footer-accio.webp" alt="ACCIÓ · Agent de Suport a la Internacionalització" width="150" height="77" loading="lazy"></a><p>Accredited by ACCIÓ as an Internationalisation Support Agent.</p></div>
+</div>
+<div class="foot-rights">
+<p>The Port Virtual Lab® name and mark, and all other associated trademarks and logotypes, including but not limited to SDG Lines®, SDG Airlines®, MEDtrade® and Playforwarding®, are owned by The Escola Europea de Short Sea Shipping AEIE.</p>
+<p>This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.</p>
+</div>
+<div class="foot-base">
+<div>© 2026 Escola Europea – Intermodal Transport. All rights reserved.</div>
+<div><a href="https://escolaeuropea.eu/legal-notice/">Legal notice</a> · <a href="https://escolaeuropea.eu/privacy-policy/">Privacy policy</a> · <a href="privacy.html#cookies">Cookies</a> · <button type="button" data-cookie-open>Cookie settings</button></div>
+</div>
 </div>
 </footer>
 <aside class="cookie" data-cookie-banner role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-text" hidden>
@@ -328,6 +242,7 @@
   </div>
 </aside>
 <script src="assets/pvl.js"></script>
+<script src="assets/formats.js"></script>
 <script src="assets/cookies.js"></script>
 </body>
 </html>

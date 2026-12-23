@@ -1,0 +1,35 @@
+{
+  "modes": {
+    "sea": { "label": "Sea", "cargo": "Olive oil, one container", "route": "Barcelona to Genoa", "deadline": "6 days", "carrier": "SDG Lines", "carrierRole": "Shipping line", "doc": "Bill of lading", "hub": "quay", "far": "the port of Genoa", "departure": "sailing", "offer": 1350, "cost": 1100 },
+    "air": { "label": "Air", "cargo": "Medical devices, four pallets", "route": "Barcelona to Casablanca", "deadline": "2 days", "carrier": "SDG Airlines", "carrierRole": "Airline", "doc": "Air waybill", "hub": "air cargo terminal", "far": "the airport in Casablanca", "departure": "flight", "offer": 2900, "cost": 2480 },
+    "rail": { "label": "Rail", "cargo": "Machine parts, one container", "route": "Barcelona to Lyon", "deadline": "4 days", "carrier": "Rail operator", "carrierRole": "Rail operator", "doc": "Rail consignment note", "hub": "rail terminal", "far": "the rail terminal in Lyon", "departure": "train", "offer": 1700, "cost": 1420 },
+    "inland": { "label": "Inland", "cargo": "Building materials, two containers", "route": "Rotterdam to Duisburg", "deadline": "5 days", "carrier": "SDG Inland", "carrierRole": "Barge operator", "doc": "Inland waterway consignment note", "hub": "barge terminal", "far": "the port of Duisburg", "departure": "barge", "offer": 1250, "cost": 1020 }
+  },
+  "roles": {
+    "shipper": { "name": "Shipper", "company": "The client", "task": "Describe the cargo, the destination and the date it is needed.", "decision": "Which offer to accept, on price, time and cover.", "depends": "The forwarder cannot quote until your instructions are complete.", "output": "Shipping request" },
+    "forwarder": { "name": "Freight forwarder", "company": "Playforwarding", "task": "Organise the whole journey and answer to the client.", "decision": "Which route and carrier to put in the offer.", "depends": "Every other team works from the job file you open.", "output": "Client offer" },
+    "insurance": { "name": "Cargo insurance", "company": "TT Circle", "task": "Identify what could go wrong with this cargo on this route.", "decision": "What cover to recommend, and what it leaves out.", "depends": "The client carries any risk you do not explain.", "output": "Risk assessment" },
+    "carrier": { "name": "{carrierRole}", "company": "{carrier}", "task": "Confirm space and publish the cut-off for the {departure}.", "decision": "Whether to hold the space if the cargo is late.", "depends": "Road and terminal teams plan around your cut-off.", "output": "Booking confirmation" },
+    "road": { "name": "Road dispatch", "company": "Play Haulier", "task": "Assign a truck and a driver inside the collection window.", "decision": "Which vehicle to send, and what to do if it runs late.", "depends": "The {hub} is expecting the unit before the cut-off.", "output": "Transport order" },
+    "customs": { "name": "Customs representative", "company": "Customs Agents", "task": "Compare the invoice, the packing list and the job file.", "decision": "Whether the file is ready to declare or needs a correction.", "depends": "The cargo stays where it is until the data agrees.", "output": "Document checklist" },
+    "terminal": { "name": "Terminal operator", "company": "The {hub}", "task": "Receive the unit and plan its transfer.", "decision": "Which units to move first when time is short.", "depends": "The {departure} leaves with what you have loaded.", "output": "Loading list" },
+    "agent": { "name": "Import agent", "company": "Partner at destination", "task": "Read the pre-alert and prepare receipt and delivery.", "decision": "When to book the final delivery.", "depends": "The receiving warehouse needs a time slot from you.", "output": "Delivery order" },
+    "finance": { "name": "Finance team", "company": "Playforwarding", "task": "Match every actual cost against the offer.", "decision": "Whether an extra cost can be charged or reduces the margin.", "depends": "The team learns what its decisions cost.", "output": "Service invoice" }
+  },
+  "stages": [
+    { "id": "enquiry", "title": "Customer enquiry", "roles": ["shipper", "forwarder"], "change": "Cargo, destination and deadline open a job file.", "learn": "Spot the instructions that are missing before you quote." },
+    { "id": "quotation", "title": "Quotation and risk", "roles": ["forwarder", "carrier", "insurance"], "change": "Routing, cost and cover sit side by side in one offer.", "learn": "Explain the trade-off to the client in plain words." },
+    { "id": "collection", "title": "Booking and collection", "roles": ["road", "carrier"], "change": "Space is confirmed and a truck takes the unit to the {hub}, under a transport order.", "learn": "Plan backwards from the cut-off." },
+    { "id": "clearance", "title": "Documents and clearance", "roles": ["customs", "forwarder"], "change": "The invoice says 480 boxes and the packing list says 460. The team corrects it, then the {doc} is drafted.", "learn": "Resolve a discrepancy before release, not after." },
+    { "id": "transport", "title": "Main transport and arrival", "roles": ["terminal", "carrier", "agent"], "change": "The unit is loaded, the pre-alert goes out and {far} prepares to receive it.", "learn": "Give the next team what it needs before it asks." },
+    { "id": "billing", "title": "Billing and review", "roles": ["finance", "forwarder"], "change": "Actual costs are matched against the offer and the service invoice is issued in the ERP.", "learn": "Explain the margin, and the decisions behind it." }
+  ],
+  "incident": {
+    "name": "Missed collection window", "cost": 120,
+    "effects": ["", "",
+      "The truck arrives after the window closes. The handover from road to the {hub} is broken.",
+      "The booking moves to the next {departure}, two days later. The documents need the new date.",
+      "The pre-alert carries a new arrival date, and the import agent moves the delivery.",
+      "Waiting time and the change of booking add €120 to the actual costs."]
+  }
+}
