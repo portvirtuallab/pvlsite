@@ -29,7 +29,11 @@ const countryOptions = [...new Set(countries)].sort((x, y) => x.localeCompare(y,
 
 const logos = JSON.parse(read('app/src/data/logos.json')).map((l) => `<li><img src="assets/media/logos/net-${l.id}.webp" alt="${l.name.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}" width="${l.w}" height="${l.h}"></li>`).join('\n');
 
-const blocks = { family: read('app/partials/family.html').trim(), voices: read('app/partials/voices.html').trim(), news: read('app/partials/news.html').trim(), logos, flow: flowText, modules: moduleTable, countries: countryOptions };
+const esc = (s) => s.replace(/&/g, '&amp;');
+const companies = `<ul class="co-plain">
+${JSON.parse(read('app/src/data/companies.json')).map((c) => `<li><b>${esc(c.name)}</b> ${c.sector}. ${c.does}</li>`).join('\n')}
+</ul>`;
+const blocks = { companies, family: read('app/partials/family.html').trim(), voices: read('app/partials/voices.html').trim(), news: read('app/partials/news.html').trim(), logos, flow: flowText, modules: moduleTable, countries: countryOptions };
 let changed = 0;
 for (const file of fs.readdirSync('.').filter((f) => f.endsWith('.html'))) {
   const before = read(file);

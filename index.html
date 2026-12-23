@@ -72,6 +72,7 @@
 <!-- PVL FAMILY -->
 <section class="family-band" aria-labelledby="family-title">
   <h2 id="family-title">The PVL family</h2>
+<div data-island="family">
 <!-- partial:family -->
 <ul class="family">
 <li><a href="solutions.html#openlab"><img src="assets/media/family/open-lab.webp" alt="Port Virtual Open Lab" width="880" height="260"><span>Your own lab for 12 months, run by your teachers.</span></a></li>
@@ -80,6 +81,7 @@
 <li><a href="https://pvl-game.ctnaval.com/dashboard"><img src="assets/media/family/game.webp" alt="Port Virtual Game" width="505" height="260"><span>Trade across the Mediterranean and beat your rivals.</span></a></li>
 </ul>
 <!-- /partial:family -->
+</div>
 </section>
 
 <!-- INSTITUTIONS AND IMPACT -->
@@ -167,7 +169,7 @@
     <h2 id="flow-title">From zero to invoice.</h2>
     <p class="lead">One shipment. Many roles. Every decision counts.</p>
   </div>
-  <div data-island="flow" class="island-flow">
+  <div data-island="flow" data-brief class="island-flow island-flow--brief">
 <!-- partial:flow -->
 <ol class="flow-text">
 <li><h3>Customer enquiry</h3><p>Cargo, destination and deadline open a job file. Spot the instructions that are missing before you quote.</p><ul><li><b>Shipper.</b> Describe the cargo, the destination and the date it is needed. Decision: Which offer to accept, on price, time and cover. The forwarder cannot quote until your instructions are complete. Output: shipping request.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
@@ -179,19 +181,7 @@
 </ol>
 <!-- /partial:flow -->
   </div>
-  <details class="flow-all">
-    <summary>Read the whole flow as text</summary>
-<!-- partial:flow -->
-<ol class="flow-text">
-<li><h3>Customer enquiry</h3><p>Cargo, destination and deadline open a job file. Spot the instructions that are missing before you quote.</p><ul><li><b>Shipper.</b> Describe the cargo, the destination and the date it is needed. Decision: Which offer to accept, on price, time and cover. The forwarder cannot quote until your instructions are complete. Output: shipping request.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
-<li><h3>Quotation and risk</h3><p>Routing, cost and cover sit side by side in one offer. Explain the trade-off to the client in plain words.</p><ul><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li><li><b>Cargo insurance.</b> Identify what could go wrong with this cargo on this route. Decision: What cover to recommend, and what it leaves out. The client carries any risk you do not explain. Output: risk assessment.</li></ul></li>
-<li><h3>Booking and collection</h3><p>Space is confirmed and a truck takes the unit to the quay, under a transport order. Plan backwards from the cut-off.</p><ul><li><b>Road dispatch.</b> Assign a truck and a driver inside the collection window. Decision: Which vehicle to send, and what to do if it runs late. The quay is expecting the unit before the cut-off. Output: transport order.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li></ul></li>
-<li><h3>Documents and clearance</h3><p>The invoice says 480 boxes and the packing list says 460. The team corrects it, then the bill of lading is drafted. Resolve a discrepancy before release, not after.</p><ul><li><b>Customs representative.</b> Compare the invoice, the packing list and the job file. Decision: Whether the file is ready to declare or needs a correction. The cargo stays where it is until the data agrees. Output: document checklist.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
-<li><h3>Main transport and arrival</h3><p>The unit is loaded, the pre-alert goes out and the port of Genoa prepares to receive it. Give the next team what it needs before it asks.</p><ul><li><b>Terminal operator.</b> Receive the unit and plan its transfer. Decision: Which units to move first when time is short. The sailing leaves with what you have loaded. Output: loading list.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li><li><b>Import agent.</b> Read the pre-alert and prepare receipt and delivery. Decision: When to book the final delivery. The receiving warehouse needs a time slot from you. Output: delivery order.</li></ul></li>
-<li><h3>Billing and review</h3><p>Actual costs are matched against the offer and the service invoice is issued in the ERP. Explain the margin, and the decisions behind it.</p><ul><li><b>Finance team.</b> Match every actual cost against the offer. Decision: Whether an extra cost can be charged or reduces the margin. The team learns what its decisions cost. Output: service invoice.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
-</ol>
-<!-- /partial:flow -->
-  </details>
+  <p class="flow-more"><a class="text-link" href="product.html#operational-flow">See every role, document and cost</a></p>
   <p class="figure-source">Teaching example with simulated companies, prices and dates.</p>
 </section>
 
@@ -208,14 +198,13 @@
         <div><dt>Communication</dt><dd>Can the team explain a delay to its client, and its margin to you?</dd></div>
       </dl>
     </div>
-    <a class="video-facade" href="https://www.youtube.com/watch?v=quLtCtCMr9U" target="_blank" rel="noopener" data-reveal aria-label="Play the Port Virtual Lab video on YouTube">
-      <img class="video-thumb" src="assets/media/video-quLtCtCMr9U.webp" alt="" loading="lazy" aria-hidden="true">
-      <span class="video-facade-inner">
-        <span class="video-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-        <h3>Transforming logistics training with immersive simulations</h3>
-        <p>Opens on YouTube &#8599;</p>
-      </span>
-    </a>
+    <figure class="promo">
+      <video controls playsinline preload="none" poster="assets/media/video/pvl-promo.webp" width="1280" height="720" aria-label="Port Virtual Lab promotional video, 68 seconds">
+        <source src="assets/media/video/pvl-promo.mp4" type="video/mp4">
+        <a href="assets/media/video/pvl-promo.mp4">Watch the PVL video</a>
+      </video>
+      <figcaption>PVL and its family in 68 seconds.</figcaption>
+    </figure>
   </div>
   <div class="learn-pair">
     <figure><img src="assets/media/class-gmlse-1200.webp" srcset="assets/media/class-gmlse-700.webp 700w, assets/media/class-gmlse-1200.webp 1200w" sizes="(max-width: 900px) 92vw, 600px" width="1200" height="800" loading="lazy" alt="A trainer points at a laptop while a learner works through an exercise"><figcaption>A trainer and a learner working on PVL at GMLSe, South Africa.</figcaption></figure>
@@ -290,7 +279,7 @@
 </figure>
 <figure>
 <blockquote><p>“The key advantage of PVL is that it transforms theoretical concepts into practical applications. It helps bridge the gap between academic learning and professional practice.”</p></blockquote>
-<figcaption><i aria-hidden="true">HG</i><span><b>Hilda Ghiara</b>Università di Genova, EMMP Masters programme</span></figcaption>
+<figcaption><img src="assets/media/hilda-ghiara.webp" alt="" width="360" height="400" loading="lazy"><span><b>Hilda Ghiara</b>Università di Genova, EMMP Masters programme</span></figcaption>
 </figure>
 </div>
 <!-- /partial:voices -->

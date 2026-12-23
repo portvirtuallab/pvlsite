@@ -15,11 +15,13 @@ const SPOT: Record<RoleId, [number, number]> = {
 };
 const euro = (n: number) => '€' + n.toLocaleString('en-GB');
 
-export function Flow() {
+/** `brief` keeps the scene and its controls, without the job file and role card. */
+export function Flow({ brief = false }: { brief?: boolean }) {
   const [mode, setMode] = useState<Mode>('sea');
   const [stage, setStage] = useState(0);
   const [role, setRole] = useState<RoleId>('shipper');
   const [late, setLate] = useState(false);
+  const [picked, setPicked] = useState(false);
   const [playing, setPlaying] = useState(false);
 
   const info = data.modes[mode];
@@ -28,9 +30,10 @@ export function Flow() {
   const current = data.stages[stage];
   const who = data.roles[role];
 
-  const go = (n: number) => { setStage(n); setRole(data.stages[n].roles[0] as RoleId); };
+  const go = (n: number) => { setPicked(false); setStage(n); setRole(data.stages[n].roles[0] as RoleId); };
   const pickRole = (r: RoleId) => {
     setPlaying(false);
+    setPicked(true);
     setRole(r);
     if (!current.roles.includes(r)) setStage(data.stages.findIndex((s) => s.roles.includes(r)));
   };
@@ -43,6 +46,7 @@ export function Flow() {
     return () => clearTimeout(t);
   }, [playing, stage]);
 
+  const change = fill(current.change).replace(info.doc + ' is', lower(info.doc) + ' is');
   const cost = info.cost + (late ? data.incident.cost : 0);
   const effect = late ? data.incident.effects[stage] : '';
   const file: [string, string][] = [
@@ -83,11 +87,15 @@ export function Flow() {
           <li><svg viewBox="0 0 44 8" aria-hidden="true"><path d="M2 4h42" stroke="#A8330F" strokeWidth="4" strokeDasharray="1 9" strokeLinecap="round" /></svg>Payment</li>
         </ul>
 
-        <div className="flow-body">
+        {brief ? (
+          <p className="flow-say" aria-live={playing ? 'off' : 'polite'}>
+            {effect && !picked ? <><b>{data.incident.name}.</b> {fill(effect)}</> : picked ? <><b>{fill(who.name)}.</b> {fill(who.task)}</> : <><b>{current.title}.</b> {change}</>}
+          </p>
+        ) : <div className="flow-body">
           <div className="flow-stage" aria-live={playing ? 'off' : 'polite'}>
             <p className="flow-count">Stage {stage + 1} of {data.stages.length}</p>
             <h3>{current.title}</h3>
-            <p>{fill(current.change).replace(info.doc + ' is', lower(info.doc) + ' is')}</p>
+            <p>{change}</p>
             <p className="flow-learn"><b>What students learn</b>{current.learn}</p>
             {effect && <p className="flow-effect"><b>{data.incident.name}</b>{fill(effect)}</p>}
             <div className="flow-file"><p className="flow-file-title">Job file MQ-01</p><dl>
@@ -109,14 +117,14 @@ export function Flow() {
               </dl>
             </div>
           </div>
-        </div>
+        </div>}
 
         <div className="flow-controls">
           <button type="button" className="btn btn-secondary" disabled={stage === 0} onClick={() => { setPlaying(false); go(stage - 1); }}>Previous</button>
           <button type="button" className="btn btn-primary" disabled={stage === LAST} onClick={() => { setPlaying(false); go(stage + 1); }}>Next</button>
           <button type="button" className="flow-link" onClick={() => { if (!playing && stage === LAST) go(0); setPlaying(!playing); }}>{playing ? 'Pause' : stage === LAST ? 'Replay' : 'Play the whole flow'}</button>
           <button type="button" className="flow-link" onClick={reset}>Reset</button>
-          <label className="flow-incident"><input type="checkbox" checked={late} onChange={(e) => { setPlaying(false); setLate(e.target.checked); if (e.target.checked && stage < 2) { setStage(2); setRole('road'); } }} />Delay the truck</label>
+          <label className="flow-incident"><input type="checkbox" checked={late} onChange={(e) => { setPlaying(false); setLate(e.target.checked); if (e.target.checked && stage < 2) { go(2); } }} />Delay the truck</label>
         </div>
       </div>
     </LazyMotion>
