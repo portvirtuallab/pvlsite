@@ -87,6 +87,10 @@
     [].forEach.call(document.querySelectorAll('[data-until]'), function (el) {
       if (el.getAttribute('data-until') < today) el.remove();
     });
+    /* data-show="3" keeps only the next three */
+    [].forEach.call(document.querySelectorAll('[data-show]'), function (box) {
+      [].slice.call(box.querySelectorAll('[data-until]'), +box.getAttribute('data-show')).forEach(function (el) { el.remove(); });
+    });
     [].forEach.call(document.querySelectorAll('[data-until-empty]'), function (el) {
       el.hidden = !!el.parentNode.querySelector('[data-until]');
     });

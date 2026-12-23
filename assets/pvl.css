@@ -1333,3 +1333,26 @@ html { scroll-padding-top: 76px; }
 .example-band { padding: 10px var(--gutter); background: #FFF0CF; color: #4d3600; font-size: 14.5px; }
 .example-band a { font-weight: 700; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 @media (forced-colors: active) { .flow-spot, .flow-stages button, .mods-list button, .lp-tiles li { border: 1px solid ButtonText; } [aria-pressed=true], .flow-stages [aria-current] { outline: 3px solid Highlight; outline-offset: -3px; } }
+
+/* classroom, ERP and educator voice */
+.learn-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: start; margin-top: 56px; }
+.learn-pair figure, .erp-fig { margin: 0; }
+.learn-pair img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r-sm); }
+.learn-pair img.erp { object-position: top; }
+img.erp { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--r-sm); }
+.learn-pair figcaption, .erp-fig figcaption { margin-top: 12px; font-size: 14.5px; line-height: 1.5; color: #55657a; }
+.voice { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 48px; align-items: center; max-width: 980px; margin: 0 auto; }
+.voice img { width: 100%; height: auto; border-radius: var(--r-sm); }
+.voice blockquote { margin: 0; padding: 0; border: 0; }
+.voice blockquote p { font: 700 clamp(22px, 2.5vw, 31px)/1.35 Sora, sans-serif; color: var(--navy); }
+.voice figcaption { margin-top: 20px; line-height: 1.7; }
+.voice figcaption b { display: block; color: var(--navy); }
+.mani { max-width: 760px; padding-left: 28px; border-left: 4px solid var(--yellow); }
+.mani h2 { margin: 12px 0 16px; }
+.mani p + p { margin-top: 14px; }
+#register .row > * { min-width: 0; }
+#tot-edition { width: 100%; min-width: 0; max-width: 100%; }
+@media (max-width: 760px) {
+  .learn-pair, .voice { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .voice img { width: 132px; }
+}

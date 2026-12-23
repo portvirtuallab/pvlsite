@@ -2,7 +2,7 @@
   "modes": {
     "sea": { "label": "Sea", "cargo": "Olive oil, one container", "route": "Barcelona to Genoa", "deadline": "6 days", "carrier": "SDG Lines", "carrierRole": "Shipping line", "doc": "Bill of lading", "hub": "quay", "far": "the port of Genoa", "departure": "sailing", "offer": 1350, "cost": 1100 },
     "air": { "label": "Air", "cargo": "Medical devices, four pallets", "route": "Barcelona to Casablanca", "deadline": "2 days", "carrier": "SDG Airlines", "carrierRole": "Airline", "doc": "Air waybill", "hub": "air cargo terminal", "far": "the airport in Casablanca", "departure": "flight", "offer": 2900, "cost": 2480 },
-    "rail": { "label": "Rail", "cargo": "Machine parts, one container", "route": "Barcelona to Lyon", "deadline": "4 days", "carrier": "Rail operator", "carrierRole": "Rail operator", "doc": "Rail consignment note", "hub": "rail terminal", "far": "the rail terminal in Lyon", "departure": "train", "offer": 1700, "cost": 1420 },
+    "rail": { "label": "Rail", "cargo": "Machine parts, one container", "route": "Barcelona to Lyon", "deadline": "4 days", "carrier": "SDG Railway", "carrierRole": "Rail operator", "doc": "Rail consignment note", "hub": "rail terminal", "far": "the rail terminal in Lyon", "departure": "train", "offer": 1700, "cost": 1420 },
     "inland": { "label": "Inland", "cargo": "Building materials, two containers", "route": "Rotterdam to Duisburg", "deadline": "5 days", "carrier": "SDG Inland", "carrierRole": "Barge operator", "doc": "Inland waterway consignment note", "hub": "barge terminal", "far": "the port of Duisburg", "departure": "barge", "offer": 1250, "cost": 1020 }
   },
   "roles": {

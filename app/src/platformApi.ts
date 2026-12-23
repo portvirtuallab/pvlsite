@@ -17,22 +17,24 @@ export class AccessError extends Error {}
 const ICON = {
   lab: 'M4 9h16M6 9v11M18 9v11M8 9V5h8v4M10 14h4', route: 'M5 20a2 2 0 1 0 0-.01M19 5a2 2 0 1 0 0-.01M7 19h8a4 4 0 0 0 0-8H9a3 3 0 0 1 0-6h8',
   bolt: 'M13 2 5 14h6l-1 8 9-13h-6z', book: 'M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14',
+  game: 'M7 8h10a5 5 0 0 1 4 8c-1 2-3 2-4 0l-1-1H8l-1 1c-1 2-3 2-4 0a5 5 0 0 1 4-8zM8 10v4M6 12h4M15 11h.01M17 13h.01',
   globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18', folder: 'M3 6h6l2 3h10v11H3z', tools: 'M4 20l9-9M14 4a5 5 0 0 0 6 6l-4 4-6-6zM5 5l4 4',
 };
 const S: Record<string, Space> = {
   lab: { id: 'open-lab', label: 'Open Lab', text: 'Cases, companies, ERP, documents and help.', icon: ICON.lab, state: 'open' },
   course: { id: 'cohort', label: 'PVL Immersion Course', text: 'Your group, its sessions and its materials.', icon: ICON.route, state: 'open' },
-  flash: { id: 'flash', label: 'PVL Flash', text: 'The three-hour challenge for your event.', icon: ICON.bolt, state: 'locked', note: 'Opens when your host starts the event.' },
+  flash: { id: 'flash', label: 'PVL Flash', text: 'The three-hour challenge for your event.', icon: ICON.bolt, state: 'external', href: 'https://portvirtuallab.github.io/flash/' },
   chiron: { id: 'chiron', label: 'CHIRON', text: 'The educators’ space. It checks its own membership.', icon: ICON.book, state: 'external', href: 'https://chiron.escolaeuropea.eu' },
   world: { id: 'world', label: 'Port Virtual World', text: 'Explore how port communities are built.', icon: ICON.globe, state: 'external', href: 'https://pvw.one/' },
+  game: { id: 'game', label: 'Port Virtual Game', text: 'Trade across the Mediterranean. It has its own account.', icon: ICON.game, state: 'external', href: 'https://pvl-game.ctnaval.com/dashboard' },
   repo: { id: 'repository', label: 'Repository', text: 'Search the resources your group can use.', icon: ICON.folder, state: 'open' },
   commons: { id: 'commons', label: 'PVL Commons Studio', text: 'Classroom tools shared by teachers.', icon: ICON.tools, state: 'locked', note: 'In preparation.' },
 };
 const g = (institution: string, group: string, role: Role, spaces: Space[]): Session => ({ institution, group, role, until: '30 June 2027', spaces });
 /** Fictional. These exist only for the preview and open nothing real. */
 export const PREVIEW_CODES: Record<string, [string, Session | string]> = {
-  'PVL-STUDENT': ['Student, several spaces', g('Example Institute', 'Group A', 'student', [S.lab, S.world, S.repo, S.flash])],
-  'PVL-TRAINER': ['Trainer', g('Example Institute', 'Teaching team', 'trainer', [S.lab, S.course, S.chiron, S.world, S.repo, S.commons])],
+  'PVL-STUDENT': ['Student, several spaces', g('Example Institute', 'Group A', 'student', [S.lab, S.world, S.repo, S.flash, S.game])],
+  'PVL-TRAINER': ['Trainer', g('Example Institute', 'Teaching team', 'trainer', [S.lab, S.course, S.chiron, S.world, S.repo, S.flash, S.game, S.commons])],
   'PVL-COURSE': ['Student, one space', g('Example College', 'Course group 2', 'student', [S.course])],
   'PVL-EXPIRED': ['Expired code', 'This code has expired. Ask your trainer for the new one.'],
   'PVL-REVOKED': ['Access removed after sign-in', g('Example College', 'Closed group', 'student', [S.lab, S.world])],
