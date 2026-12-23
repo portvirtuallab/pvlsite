@@ -73,6 +73,19 @@
     window.addEventListener('pagehide', function () { targets.forEach(show); });
   }
 
+  /* ---- past dates hide themselves ----
+     data-until="YYYY-MM-DD" is the last day an item is shown. */
+  (function () {
+    var now = new Date();
+    var today = [now.getFullYear(), ('0' + (now.getMonth() + 1)).slice(-2), ('0' + now.getDate()).slice(-2)].join('-');
+    [].forEach.call(document.querySelectorAll('[data-until]'), function (el) {
+      if (el.getAttribute('data-until') < today) el.remove();
+    });
+    [].forEach.call(document.querySelectorAll('[data-until-empty]'), function (el) {
+      el.hidden = !!el.parentNode.querySelector('[data-until]');
+    });
+  })();
+
   /* ---- current year ---- */
   var year = document.querySelector('[data-year]');
   if (year) year.textContent = String(new Date().getFullYear());

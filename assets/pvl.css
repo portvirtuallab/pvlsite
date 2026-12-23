@@ -36,6 +36,7 @@
   --grad-neg: linear-gradient(145deg, #7A2B8F, #164194);
 
   /* shape + depth (always blue-tinted shadows, never black) */
+  --r-xs: 8px;
   --r-sm: 12px;
   --r-md: 20px;
   --r-lg: 28px;
@@ -490,7 +491,7 @@ a.card:hover, .card--link:hover { transform: translateY(-5px); box-shadow: var(-
 .proto-flag::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--yellow); }
 
 /* ---------- hub specifics ---------- */
-.hub-shell { display: grid; grid-template-columns: 268px 1fr; gap: 26px; padding: 26px var(--gutter) 64px; align-items: start; }
+.hub-shell { display: grid; grid-template-columns: 268px minmax(0, 1fr); gap: 26px; padding: 26px var(--gutter) 64px; align-items: start; }
 .side { position: sticky; top: 104px; display: flex; flex-direction: column; gap: 18px; }
 .side-box { padding: 20px; border: 1px solid var(--line); border-radius: var(--r-md); background: #fff; }
 .side-box h4 { margin: 0 0 12px; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
@@ -513,24 +514,11 @@ table.data tbody tr:hover { background: #F9FBFD; }
   .hero-visual { order: 2; }
   .grid-5, .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: repeat(3, 1fr); }
-  .hub-shell { grid-template-columns: 1fr; }
+  .hub-shell { grid-template-columns: minmax(0, 1fr); }
   .side { position: static; }
 }
 
 @media (max-width: 1000px) {
-  .main-nav, .header-actions .btn-secondary { display: none; }
-  .menu-toggle {
-    display: grid; place-items: center; width: 46px; height: 46px; margin-left: auto;
-    border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--navy); cursor: pointer;
-  }
-  .site-header--dark .menu-toggle { background: transparent; border-color: rgba(255,255,255,.28); color: #fff; }
-  .main-nav.is-open {
-    display: flex; flex-direction: column; align-items: stretch; gap: 2px;
-    position: absolute; left: 0; right: 0; top: 100%;
-    padding: 12px 20px 18px; background: #fff; border-bottom: 1px solid var(--line);
-    box-shadow: var(--shadow-sm);
-  }
-  .site-header--dark .main-nav.is-open { background: var(--navy); }
   .grid-2, .grid-3, .grid-4, .grid-5 { grid-template-columns: minmax(0, 1fr); }
   .section-head { flex-direction: column; align-items: flex-start; }
   .route-card { transform: none; }
@@ -779,8 +767,39 @@ table.data tbody tr:hover { background: #F9FBFD; }
    and the "BY ESCOLA EUROPEA" label collide between 1000 and 1180px, so the label
    steps aside there; below 1000px the horizontal nav is gone and it returns. */
 .brand { flex-shrink: 0; }
-@media (min-width: 1001px) and (max-width: 1180px) {
+@media (min-width: 1121px) and (max-width: 1300px) {
   .brand-tag { display: none; }
+}
+
+/* ---------- header, collapsed ----------
+   Training stays visible at every width; the demo button moves into the menu. */
+.nav-demo { display: none; }
+@media (max-width: 1120px) {
+  .main-nav, .header-actions .btn-secondary, .header-actions .btn-primary { display: none; }
+  .menu-toggle {
+    display: grid; place-items: center; width: 46px; height: 46px; flex-shrink: 0;
+    border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--navy); cursor: pointer;
+  }
+  .site-header--dark .menu-toggle { background: transparent; border-color: rgba(255,255,255,.28); color: #fff; }
+  .main-nav.is-open {
+    display: flex; flex-direction: column; align-items: stretch; gap: 2px;
+    position: absolute; left: 0; right: 0; top: 100%;
+    padding: 12px 20px 18px; background: #fff; border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow-sm);
+  }
+  .site-header--dark .main-nav.is-open { background: var(--navy); }
+  .header-actions { margin-left: auto; }
+  .site-header { gap: 12px; }
+  .main-nav a { padding: 13px 14px; }
+  .main-nav .nav-demo { display: block; margin-top: 6px; color: #fff; background: var(--blue); text-align: center; }
+  .main-nav .nav-demo:hover { color: #fff; background: var(--navy); }
+}
+@media (max-width: 700px) {
+  .site-header .brand-tag { display: none; }
+  .brand img { width: 118px; }
+  .login { position: static; }
+  .login > summary { min-height: 44px; }
+  .login-menu { right: 20px; top: calc(100% - 6px); }
 }
 
 /* ---------- Home: the operation path ---------- */
@@ -949,3 +968,20 @@ table.data tbody tr:hover { background: #F9FBFD; }
 @media (max-width: 1080px) { .profile-picker { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 680px) { .profile-picker { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 420px) { .profile-picker { grid-template-columns: minmax(0, 1fr); } }
+
+/* A training space that opens outside the Hub */
+.choice--wide { margin-top: 22px; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; }
+.choice--wide > div { flex: 1 1 420px; }
+.choice--wide h3 { margin: 8px 0; }
+.choice--soon, .choice--soon:hover { transform: none; background: var(--panel); box-shadow: none; border-color: var(--line); }
+
+/* The management menu is longer than the public one */
+@media (min-width: 1121px) and (max-width: 1380px) {
+  .site-header--dark .header-actions .btn-ghost { display: none; }
+}
+@media (max-width: 360px) {
+  h1 { font-size: 30px; }
+  .btn { white-space: normal; padding-block: 10px; }
+  .site-header--dark .btn-sm { padding: 0 10px; }
+  .site-header--dark .brand img { width: 100px; }
+}

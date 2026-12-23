@@ -22,13 +22,15 @@
 <a href="chiron.html" aria-current="page">CHIRON</a>
 <a href="proof.html">Why PVL</a>
 <a href="news.html">News &amp; Events</a>
+<a class="nav-demo" href="demo.html">Request a demo &#8594;</a>
 </nav>
 <div class="header-actions">
 <details class="login">
-<summary>Log in</summary>
+<summary>Training</summary>
 <div class="login-menu">
 <a href="training-access.html"><strong>PVL Platform</strong><span>Course access for participants</span></a>
 <a href="https://chiron.escolaeuropea.eu" target="_blank" rel="noopener"><strong>CHIRON</strong><span>For educators in the programme &#8599;</span></a>
+<a href="https://pvw.one/" target="_blank" rel="noopener"><strong>Port Virtual World</strong><span>Explore port communities &#8599;</span></a>
 </div>
 </details>
 <a class="btn btn-primary btn-sm" href="demo.html">Request a demo &#8594;</a>
@@ -115,6 +117,8 @@
     <div class="card card--deep" data-reveal><h3>Blog</h3><p>Teachers writing about how they run PVL with their own groups.</p></div>
     <div class="card card--deep" data-reveal><h3>PVL Ambassadors</h3><p>Professionals who carry the Escola&rsquo;s mission into their own networks. <a href="people.html" style="color:var(--yellow);">Meet them &#8599;</a></p></div>
   </div>
+  <!-- Proposal of 16 Dec 2026, awaiting approval. -->
+  <div class="card card--deep" style="margin-top:18px;" data-reveal><h3>PVL Commons Studio <span class="badge badge-warn" style="margin-left:8px; vertical-align:middle;">In preparation</span></h3><p>A shared workshop for the classroom tools teachers build around PVL. Find one that fits your module, adapt it with credit to its author, and share your version for Escola Europea to review.</p></div>
 </section>
 
 <section class="section" id="register">
@@ -122,16 +126,23 @@
   <div class="row" style="gap:28px; align-items:flex-start;">
     <div class="panel" style="flex:1 1 440px;">
       <div class="panel-title"><h3>Upcoming editions</h3><span class="badge badge-ok">Free for educators</span></div>
-      <div class="p-row" style="grid-template-columns:auto 1fr auto;">
-        <span class="file-icon f-web">NOV</span>
-        <span class="p-name" style="gap:0;"><span><strong>2&ndash;5 November 2026</strong><small>15:30&ndash;19:30 CET &middot; online &middot; EN</small></span></span>
-        <span class="badge badge-info">Running now</span>
+      <!-- Dates from the 2027 plan, to confirm before publishing. Past ones hide themselves (data-until). -->
+      <div class="p-row" data-until="2027-01-28" style="grid-template-columns:auto 1fr auto;">
+        <span class="file-icon f-web">JAN</span>
+        <span class="p-name" style="gap:0;"><span><strong>25&ndash;28 January 2027</strong><small>15:30&ndash;19:30 CET &middot; online &middot; EN</small></span></span>
+        <span class="badge badge-info">Planned</span>
       </div>
-      <div class="p-row" style="grid-template-columns:auto 1fr auto;">
-        <span class="file-icon f-doc">NOV</span>
-        <span class="p-name" style="gap:0;"><span><strong>30 November &ndash; 2 December 2026</strong><small><!-- TODO: confirm the schedule for the Spanish edition -->Time to be confirmed &middot; online &middot; ES</small></span></span>
-        <span class="badge badge-ok">Registrations open</span>
+      <div class="p-row" data-until="2027-02-11" style="grid-template-columns:auto 1fr auto;">
+        <span class="file-icon f-web">FEB</span>
+        <span class="p-name" style="gap:0;"><span><strong>8&ndash;11 February 2027</strong><small>15:30&ndash;19:30 CET &middot; online &middot; ES</small></span></span>
+        <span class="badge badge-info">Planned</span>
       </div>
+      <div class="p-row" data-until="2027-03-18" style="grid-template-columns:auto 1fr auto;">
+        <span class="file-icon f-web">MAR</span>
+        <span class="p-name" style="gap:0;"><span><strong>15&ndash;18 March 2027</strong><small>15:30&ndash;19:30 CET &middot; online &middot; EN</small></span></span>
+        <span class="badge badge-info">Planned</span>
+      </div>
+      <p class="small" data-until-empty hidden style="padding:18px 22px; margin:0;">New dates are being scheduled. Leave your details and we will write to you.</p>
       <div style="padding:18px 22px; border-top:1px solid var(--line);">
         <h3 style="font-size:15px; margin:0 0 8px;">What is the access code?</h3>
         <p class="small" style="margin:0;">Once you register, Escola Europea sends you a personal access code by email. You use it to enter the CHIRON space and, later, to open PVL.ONE from the facilitator&rsquo;s side. It is tied to your institutional email, so it is not transferable.</p>
@@ -147,8 +158,10 @@
       <div class="field" style="margin-top:14px;"><label for="tot-country">Country</label><input id="tot-country" name="country" type="text" autocomplete="country-name" required></div>
       <div class="field" style="margin-top:14px;"><label for="tot-edition">Edition</label>
         <select id="tot-edition" name="edition">
-          <option value="es-2026-11">30 November – 2 December 2026 · Spanish</option>
-          <option value="next">Tell me about the next English edition</option>
+          <option value="2027-01-28" data-until="2027-01-28">25&ndash;28 January 2027 &middot; English</option>
+          <option value="2027-02-11" data-until="2027-02-11">8&ndash;11 February 2027 &middot; Spanish</option>
+          <option value="2027-03-18" data-until="2027-03-18">15&ndash;18 March 2027 &middot; English</option>
+          <option value="next">Tell me about later editions</option>
         </select>
       </div>
       <div class="field" style="margin-top:14px;"><label for="tot-teach">What do you teach?</label><textarea id="tot-teach" name="teaching" rows="3"></textarea></div>
