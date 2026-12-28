@@ -1,63 +1,46 @@
-/* Logo carousel. Without JavaScript it is a plain row you can scroll.
-   It moves by itself unless the visitor pauses it, hovers, focuses it,
-   drags it, or has asked their system for less motion. */
+/* Network ship: each container turns to show the logo of one institution.
+   Without JavaScript every logo is already visible. */
 (function () {
   'use strict';
-  [].forEach.call(document.querySelectorAll('[data-carousel]'), function (root) {
-    var view = root.querySelector('.carousel-view');
-    var list = view.querySelector('ul');
-    var ctl = root.querySelector('.carousel-ctl');
-    var pause = ctl.querySelector('[data-pause]');
-    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var paused = calm, held = false, seen = false, pos = 0, last = 0, wait = 0;
+  [].forEach.call(document.querySelectorAll('[data-net]'), function (root) {
+    var boxes = [].slice.call(root.querySelectorAll('.boxes li'));
+    var name = root.querySelector('[data-net-name]');
+    var button = root.querySelector('[data-net-all]');
+    var brand = name.textContent, all = false;
 
-    [].slice.call(list.children).forEach(function (li) {
-      var copy = li.cloneNode(true);
-      copy.setAttribute('aria-hidden', 'true');
-      copy.firstElementChild.alt = '';
-      list.appendChild(copy);
+    function open(li, stay) {
+      clearTimeout(li.timer);
+      li.classList.add('is-open');
+      if (stay) li.timer = setTimeout(function () { li.classList.remove('is-open'); }, stay);
+    }
+    boxes.forEach(function (li) {
+      li.addEventListener('pointerenter', function () {
+        open(li);
+        li.classList.add('is-near');
+        name.textContent = li.querySelector('img').alt.split(' — ')[0];
+      });
+      li.addEventListener('pointerleave', function () {
+        open(li, 1800);
+        li.classList.remove('is-near');
+        name.textContent = brand;
+      });
     });
-    ctl.hidden = false;
+    button.addEventListener('click', function () {
+      all = !all;
+      root.classList.toggle('is-all', all);
+      button.textContent = all ? 'Close the containers' : 'Show all the logos';
+    });
+    button.hidden = false;
+    root.classList.add('is-live');
 
-    function label() { pause.textContent = paused ? 'Play' : 'Pause'; }
-    function wrap() {
-      var half = list.scrollWidth / 2;
-      if (view.scrollLeft >= half) view.scrollLeft -= half;
-      pos = view.scrollLeft;
-    }
-    function frame(now) {
-      var dt = Math.min(now - last, 60);
-      last = now;
-      if (!paused && !held && now > wait) {
-        pos += dt * 0.045;
-        if (pos >= list.scrollWidth / 2) pos -= list.scrollWidth / 2;
-        view.scrollLeft = pos;
-      } else pos = view.scrollLeft;
-      if (seen) requestAnimationFrame(frame);
-    }
-    function step(dir) {
-      wrap();
-      if (dir < 0 && view.scrollLeft < 10) view.scrollLeft += list.scrollWidth / 2;
-      wait = performance.now() + 2500;
-      view.scrollBy({ left: dir * list.firstElementChild.offsetWidth * 2, behavior: calm ? 'auto' : 'smooth' });
-    }
-
-    pause.addEventListener('click', function () { paused = !paused; held = false; wait = 0; label(); });
-    ctl.querySelector('[data-prev]').addEventListener('click', function () { step(-1); });
-    ctl.querySelector('[data-next]').addEventListener('click', function () { step(1); });
-    view.addEventListener('mouseenter', function () { held = true; });
-    view.addEventListener('mouseleave', function () { held = false; });
-    view.addEventListener('focus', function () { held = true; });
-    view.addEventListener('blur', function () { held = false; });
-    view.addEventListener('touchstart', function () { held = true; }, { passive: true });
-    view.addEventListener('touchend', function () { held = false; wait = performance.now() + 2500; });
-    label();
-
-    new IntersectionObserver(function (e) {
-      var on = e[0].isIntersecting;
-      if (on && !seen) { seen = true; last = performance.now(); requestAnimationFrame(frame); }
-      seen = on;
-    }).observe(view);
+    /* One wave along the ship the first time it comes into view. */
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var io = new IntersectionObserver(function (e) {
+      if (!e[0].isIntersecting) return;
+      io.disconnect();
+      boxes.forEach(function (li, i) { setTimeout(function () { open(li, 1500); }, 300 + (i % 9) * 130); });
+    }, { threshold: 0.45 });
+    io.observe(root.querySelector('.boxes'));
   });
 })();
 

@@ -14,8 +14,8 @@ const fill = (s) => s.replace(/\{(\w+)\}/g, (_, k) => sea[k]);
 const flowText = `<ol class="flow-text">
 ${flow.stages.map((s) => `<li><h3>${s.title}</h3><p>${fill(s.change).replace('Bill of lading is', 'bill of lading is')} ${s.learn}</p><ul>${s.roles.map((id) => { const r = flow.roles[id]; return `<li><b>${fill(r.name)}.</b> ${fill(r.task)} Decision: ${fill(r.decision)} ${fill(r.depends)} Output: ${r.output.toLowerCase()}.</li>`; }).join('')}</ul></li>`).join('\n')}
 </ol>`;
-const moduleTable = `<div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Module</th><th scope="col">Students practise</th><th scope="col">Why it matters</th><th scope="col">Educators can assess</th><th scope="col">Example output</th></tr></thead><tbody>
-${modules.map((m) => `<tr id="module-${m.id}"><th scope="row">${m.name}</th><td>${m.practise}</td><td>${m.benefit}</td><td>${m.assess}</td><td>${m.output}</td></tr>`).join('\n')}
+const moduleTable = `<div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Module</th><th scope="col">Students learn to</th><th scope="col">Why it matters</th><th scope="col">What you can assess</th></tr></thead><tbody>
+${modules.map((m) => `<tr id="module-${m.id}"><th scope="row">${m.name}</th><td><ul>${m.learn.map((l) => `<li>${l}</li>`).join('')}</ul></td><td>${m.benefit}</td><td>${m.assess}</td></tr>`).join('\n')}
 </tbody></table></div>`;
 
 const names = new Intl.DisplayNames('en', { type: 'region' });
@@ -27,13 +27,15 @@ for (let a = 65; a < 91; a++) for (let b = 65; b < 91; b++) {
 }
 const countryOptions = [...new Set(countries)].sort((x, y) => x.localeCompare(y, 'en')).map((n) => `<option>${n}</option>`).join('');
 
-const logos = JSON.parse(read('app/src/data/logos.json')).map((l) => `<li><img src="assets/media/logos/net-${l.id}.webp" alt="${l.name.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}" width="${l.w}" height="${l.h}"></li>`).join('\n');
+const institutions = JSON.parse(read('app/src/data/logos.json'));
+const logos = institutions.map((l) => `<li><span class="box"><span class="box-door" aria-hidden="true"></span><span class="box-logo"><img src="assets/media/logos/net-${l.id}.webp" alt="${l.name.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}" width="${l.w}" height="${l.h}" loading="lazy"></span></span></li>`).join('\n');
+const network = read('app/partials/network.html').trim().replace('{logos}', () => logos).replace('{count}', institutions.length);
 
 const esc = (s) => s.replace(/&/g, '&amp;');
 const companies = `<ul class="co-plain">
 ${JSON.parse(read('app/src/data/companies.json')).map((c) => `<li><b>${esc(c.name)}</b> ${c.sector}. ${c.does}</li>`).join('\n')}
 </ul>`;
-const blocks = { companies, family: read('app/partials/family.html').trim(), voices: read('app/partials/voices.html').trim(), news: read('app/partials/news.html').trim(), logos, flow: flowText, modules: moduleTable, countries: countryOptions };
+const blocks = { companies, family: read('app/partials/family.html').trim(), voices: read('app/partials/voices.html').trim(), news: read('app/partials/news.html').trim(), network, flow: flowText, modules: moduleTable, countries: countryOptions };
 let changed = 0;
 for (const file of fs.readdirSync('.').filter((f) => f.endsWith('.html'))) {
   const before = read(file);
