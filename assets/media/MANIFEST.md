@@ -17,11 +17,11 @@ They illustrate ports in general. They do not show Barcelona, and no carrier or 
 | `marisa-clavero.webp` | https://escolaeuropea.eu/wp-content/uploads/2025/05/Entrega-Arete_MarisaClavero.jpg | Escola Europea | Web use requested by Escola Europea | 2026-12-23 | Cropped, resized, converted |
 | `companies/*` | https://portvirtuallab.github.io/pvlpresentations/commercial/ | Escola Europea and Click & Cargo | Own marks and partner mark | 2026-12-23 | Margins trimmed, converted |
 | `hilda-ghiara.webp` | Supplied by Escola Europea | Escola Europea | Web use requested by Escola Europea | 2026-12-23 | Cropped, resized, converted |
-| `video/pvl-promo.mp4` | Supplied by Escola Europea, PVL promo 2026 v5 | Escola Europea | Own material | 2026-12-23 | Re-encoded at 720p |
 | `gap-team*.webp` | Supplied by Escola Europea, PVL course | Escola Europea | Web use requested by Escola Europea | 2026-12-28 | Resized, converted; account details on the laptop screen blurred |
 | `family/chiron.webp` | Supplied by Escola Europea, own logo | Escola Europea | Own material | 2026-12-28 | Cropped to symbol and name |
 | `video-AOAzQXKwOjA.webp` | https://www.youtube.com/watch?v=AOAzQXKwOjA | Port Virtual Lab | Own material | 2026-12-28 | Thumbnail, converted |
 | `terminal-aerial-*` | https://stocksnap.io/photo/container-van-3WNMV618K6 | Chuttersnap | CC0 1.0 | 2026-12-28 | Resized, converted |
 | `class-gmlse-portrait*.webp` | Supplied by Escola Europea, retouched version of the GMLSe photo | GMLSe and Escola Europea | Web use requested by Escola Europea | 2026-12-28 | Resized, converted |
 | `play-your-move*.webp` | Supplied by Escola Europea | Escola Europea | Own illustration | 2026-12-28 | Text and logo removed (they are page text), resized |
-| `video/pvl-dusk.webp` | Frame of the PVL promo 2026 v5 | Escola Europea | Own material | 2026-12-28 | Converted |
+| `port-barcelona-*` | https://commons.wikimedia.org/wiki/File:Shipping_containers_in_a_port_(Unsplash).jpg | Igor Ovsyannykov | CC0 1.0 | 2026-12-28 | Port of Barcelona; resized, converted, navy overlay in CSS |
+| `video/pvl-promo-chiron.mp4`, `video/pvl-promo-poster.webp` | Supplied by Escola Europea, PVL promo with CHIRON | Escola Europea | Own material | 2026-12-28 | Re-encoded at 1080p; poster is a frame of the video |

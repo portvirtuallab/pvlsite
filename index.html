@@ -232,15 +232,21 @@
 </section>
 
 <!-- PROMO VIDEO -->
-<section class="film" aria-labelledby="film-title" data-film>
-  <video controls playsinline preload="none" poster="assets/media/video/pvl-dusk.webp" width="1280" height="720" aria-label="Port Virtual Lab promotional video">
-    <source src="assets/media/video/pvl-promo.mp4" type="video/mp4">
-    <a href="assets/media/video/pvl-promo.mp4">Watch the PVL video</a>
-  </video>
+<section class="film" aria-labelledby="film-title">
+  <picture>
+    <source type="image/avif" srcset="assets/media/port-barcelona-1000.avif 1000w, assets/media/port-barcelona-2400.avif 2400w" sizes="100vw">
+    <img src="assets/media/port-barcelona-2400.webp" srcset="assets/media/port-barcelona-1000.webp 1000w, assets/media/port-barcelona-2400.webp 2400w" sizes="100vw" width="2400" height="1600" loading="lazy" alt="Stacks of containers at the Port of Barcelona">
+  </picture>
   <div class="film-copy">
     <h2 id="film-title">Don’t just study the port. Run it.</h2>
     <p>One shipment, several companies and a deadline. Every team has a job to do, and every decision reaches someone else.</p>
-    <button type="button" class="btn btn-amber" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>Watch the video</button>
+  </div>
+  <div class="film-frame" data-film>
+    <video controls playsinline preload="none" poster="assets/media/video/pvl-promo-poster.webp" width="1920" height="1080" aria-label="Port Virtual Lab promotional video">
+      <source src="assets/media/video/pvl-promo-chiron.mp4" type="video/mp4">
+      <a href="assets/media/video/pvl-promo-chiron.mp4">Watch the PVL video</a>
+    </video>
+    <button type="button" hidden><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span>Watch the video</span></button>
   </div>
 </section>
 
