@@ -18,11 +18,13 @@
         open(li);
         li.classList.add('is-near');
         name.textContent = li.querySelector('img').alt.split(' — ')[0];
+        name.parentNode.classList.add('is-centre');
       });
       li.addEventListener('pointerleave', function () {
         open(li, 1800);
         li.classList.remove('is-near');
         name.textContent = brand;
+        name.parentNode.classList.remove('is-centre');
       });
     });
     button.addEventListener('click', function () {
