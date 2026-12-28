@@ -91,3 +91,30 @@
   ctl.hidden = false;
   run();
 })();
+
+/* Film: the copy sits over the poster until the visitor plays it. */
+(function () {
+  'use strict';
+  var root = document.querySelector('[data-film]');
+  if (!root) return;
+  var video = root.querySelector('video');
+  var button = root.querySelector('button');
+  video.controls = false;
+  video.tabIndex = -1;
+  button.hidden = false;
+  button.addEventListener('click', function () {
+    root.classList.add('is-playing');
+    video.controls = true;
+    video.tabIndex = 0;
+    video.focus({ preventScroll: true });
+    video.play();
+  });
+  video.addEventListener('ended', function () {
+    if (document.fullscreenElement) document.exitFullscreen();
+    root.classList.remove('is-playing');
+    video.controls = false;
+    video.tabIndex = -1;
+    video.load();
+    button.focus({ preventScroll: true });
+  });
+})();

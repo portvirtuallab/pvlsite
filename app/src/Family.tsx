@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { LazyMotion, animate, domAnimation, m, useInView, useMotionValue, useMotionValueEvent, useReducedMotion } from 'motion/react';
 
 const FAMILY = [
-  { href: 'solutions.html#openlab', logo: 'open-lab', w: 880, h: 260, name: 'Port Virtual Open Lab', text: 'Your own lab for 12 months, run by your teachers.' },
+  { href: 'solutions.html#openlab', logo: 'open-lab', w: 880, h: 260, name: 'Port Virtual Open Lab', text: 'An exclusive space for your centre in our virtual campus.' },
   { href: 'solutions.html#flash', logo: 'flash', w: 566, h: 260, name: 'Port Virtual Flash', text: 'One operation against the clock, in three hours.' },
   { href: 'port-virtual-world.html', logo: 'world', w: 525, h: 260, name: 'Port Virtual World', text: 'Explore how port communities are built.' },
   { href: 'https://pvl-game.ctnaval.com/dashboard', logo: 'game', w: 505, h: 260, name: 'Port Virtual Game', text: 'Trade across the Mediterranean and beat your rivals.' },
