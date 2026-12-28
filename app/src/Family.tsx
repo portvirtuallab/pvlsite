@@ -6,6 +6,7 @@ const FAMILY = [
   { href: 'solutions.html#flash', logo: 'flash', w: 566, h: 260, name: 'Port Virtual Flash', text: 'One operation against the clock, in three hours.' },
   { href: 'port-virtual-world.html', logo: 'world', w: 525, h: 260, name: 'Port Virtual World', text: 'Explore how port communities are built.' },
   { href: 'https://pvl-game.ctnaval.com/dashboard', logo: 'game', w: 505, h: 260, name: 'Port Virtual Game', text: 'Trade across the Mediterranean and beat your rivals.' },
+  { href: 'chiron.html', logo: 'chiron', w: 330, h: 300, name: 'CHIRON', text: 'Training of Trainers for PVL teachers.' },
 ];
 
 type Point = [number, number];
@@ -26,22 +27,35 @@ function rounded(points: Point[], radius: number) {
   return d + `L${points[points.length - 1]}`;
 }
 
-/** The route weaves over one card and under the next, whatever the layout. */
+/** The route weaves over one card and under the next, or runs row by row on narrow screens. */
 function plan(box: HTMLElement): Route {
   const cards = [...box.querySelectorAll<HTMLElement>('li')].map((el) => ({ l: el.offsetLeft, r: el.offsetLeft + el.offsetWidth, t: el.offsetTop, b: el.offsetTop + el.offsetHeight }));
   const w = box.offsetWidth, h = box.offsetHeight;
-  const [a, b, c, e] = cards;
-  const gap = b.l - a.r, half = gap / 2, bleed = box.getBoundingClientRect().left + 30, out = w + bleed;
-  let points: Point[], marks: Point[];
-  const mid = (k: typeof a) => (k.l + k.r) / 2;
-  if (a.t === e.t) {
-    const top = a.t - half, bottom = a.b + half;
-    points = [[-bleed, top], [a.r + half, top], [a.r + half, bottom], [b.r + half, bottom], [b.r + half, top], [c.r + half, top], [c.r + half, bottom], [out, bottom]];
-    marks = [[mid(a), top], [mid(b), bottom], [mid(c), top], [mid(e), bottom]];
+  const rows: (typeof cards)[] = [];
+  for (const card of cards) {
+    if (rows.length && rows[rows.length - 1][0].t === card.t) rows[rows.length - 1].push(card);
+    else rows.push([card]);
+  }
+  const half = (rows[0][1].l - rows[0][0].r) / 2, bleed = box.getBoundingClientRect().left + 30, out = w + bleed;
+  const mid = (k: (typeof cards)[0]) => (k.l + k.r) / 2;
+  const points: Point[] = [[-bleed, rows[0][0].t - half]], marks: Point[] = [];
+  if (rows.length === 1) {
+    // One row: over a card, down the gap, under the next.
+    cards.forEach((k, i) => {
+      const y = i % 2 ? k.b + half : k.t - half;
+      marks.push([mid(k), y]);
+      if (i === cards.length - 1) { points.push([out, y]); return; }
+      points.push([k.r + half, y], [k.r + half, i % 2 ? k.t - half : k.b + half]);
+    });
   } else {
-    const x = a.r + half, top = a.t - half, row = (a.b + c.t) / 2, bottom = c.b + half, side = b.r + half;
-    points = [[-bleed, top], [x, top], [x, row], [side, row], [side, bottom], [x, bottom], [x, row], [a.l - half, row], [a.l - half, bottom], [mid(c), bottom]];
-    marks = [[mid(a), top], [mid(b), row], [mid(c), row], [mid(e), bottom]];
+    // Several rows: along the top of each one, turning at the edges.
+    rows.forEach((row, i) => {
+      const y = row[0].t - half, side = i % 2 ? -half : w + half;
+      const next = i === rows.length - 1 ? row[0].b + half : rows[i + 1][0].t - half;
+      row.forEach((k) => marks.push([mid(k), y]));
+      points.push([side, y], [side, next]);
+      if (i === rows.length - 1) points.push([i % 2 ? out : -bleed, next]);
+    });
   }
   const d = rounded(points, Math.min(half, 26));
   const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
@@ -82,7 +96,7 @@ export function Family() {
     const q = line.current.getPointAtLength(Math.min(total, total * v + 1));
     const back = line.current.getPointAtLength(Math.max(0, total * v - 1));
     unit.current.setAttribute('transform', `translate(${p.x} ${p.y}) rotate(${(Math.atan2(q.y - back.y, q.x - back.x) * 180) / Math.PI})`);
-    setNear(route.stops.findIndex((s) => Math.abs(s - v) < 0.07));
+    setNear(route.stops.findIndex((s) => Math.abs(s - v) < 0.06));
   };
   useMotionValueEvent(at, 'change', place);
   useEffect(() => { if (!still) place(at.get()); }, [route, still]);

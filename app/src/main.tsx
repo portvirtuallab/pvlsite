@@ -14,7 +14,8 @@ function mount(selector: string, load: (el: HTMLElement) => Promise<ReactNode>) 
     .catch((error) => console.error('PVL island not loaded:', selector, error));
 }
 
-mount('[data-island="flow"]', async (el) => { const { Flow } = await import('./Flow'); return <Flow brief={'brief' in el.dataset} />; });
+mount('[data-island="flow"]', async () => { const { Flow } = await import('./Flow'); return <Flow />; });
+mount('[data-island="story"]', async () => { const { Story } = await import('./Story'); return <Story />; });
 mount('[data-island="family"]', async () => { const { Family } = await import('./Family'); return <Family />; });
 mount('[data-island="companies"]', async () => { const { Companies } = await import('./Companies'); return <Companies />; });
 mount('[data-island="modules"]', async () => { const { Modules } = await import('./Modules'); return <Modules />; });

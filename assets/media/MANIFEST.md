@@ -19,3 +19,6 @@ They illustrate ports in general. They do not show Barcelona, and no carrier or 
 | `companies/*` | https://portvirtuallab.github.io/pvlpresentations/commercial/ | Escola Europea and Click & Cargo | Own marks and partner mark | 2026-12-23 | Margins trimmed, converted |
 | `hilda-ghiara.webp` | Supplied by Escola Europea | Escola Europea | Web use requested by Escola Europea | 2026-12-23 | Cropped, resized, converted |
 | `video/pvl-promo.mp4`, `video/pvl-promo.webp` | Supplied by Escola Europea, PVL promo 2026 v5 | Escola Europea | Own material | 2026-12-23 | Re-encoded at 720p; poster is a frame of the video |
+| `gap-team*.webp` | Supplied by Escola Europea, PVL course | Escola Europea | Web use requested by Escola Europea | 2026-12-28 | Resized, converted; account details on the laptop screen blurred |
+| `family/chiron.webp` | Supplied by Escola Europea, own logo | Escola Europea | Own material | 2026-12-28 | Cropped to symbol and name |
+| `video-AOAzQXKwOjA.webp` | https://www.youtube.com/watch?v=AOAzQXKwOjA | Port Virtual Lab | Own material | 2026-12-28 | Thumbnail, converted |
