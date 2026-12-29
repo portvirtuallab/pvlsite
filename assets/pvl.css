@@ -1755,3 +1755,5 @@ span#operational-flow { position: absolute; top: 0; }
 .educators dt { font: 700 17px Sora, sans-serif; color: var(--navy); } .educators dd { margin: 0; line-height: 1.5; }
 @media (max-width: 1100px) { .traders { grid-template-columns: repeat(6, minmax(0, 1fr)); } .screens { grid-template-columns: 1fr 1fr; } .screens .is-wide { grid-row: auto; } .papers, .watch, .built, .educators { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 620px) { .traders { grid-template-columns: repeat(3, minmax(0, 1fr)); } .screens, .desk { grid-template-columns: minmax(0, 1fr); } .screens .is-wide { grid-column: auto; } }
+.built-photo { grid-column: 1 / -1; margin: 0; color: rgba(255,255,255,.84); }
+.built-photo b { color: #fff; }

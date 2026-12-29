@@ -30,3 +30,4 @@ They illustrate ports in general. They do not show Barcelona, and no carrier or 
 | `case/*` | PVL extra case study, supplied by Escola Europea | Escola Europea | Own training material, CC BY-NC-ND, fictional data | 2026-12-29 | Cropped: prices, bank details and answers left out |
 | `companies/playforwarding.webp`, `companies/fine-*`, `companies/play-chemicals.webp` and the other trading companies | Playforwarding website and the logo folder of Escola Europea | Escola Europea | Own marks of simulated companies | 2026-12-29 | Margins trimmed, converted |
 | `platform-signs.webp` | The logos in `companies/*` | Port Virtual Lab | Own material | 2026-12-29 | Joined in one file for the 3D scene |
+| `chiron-teachers.webp` | Photograph supplied by Escola Europea | Escola Europea | Own material, supplied for this website | 2026-12-29 | Resized and converted |
