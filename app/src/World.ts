@@ -15,13 +15,12 @@ const C = {
 };
 /** Container colours seen in a real yard. */
 const TONES = [0x1f4368, 0x7d8894, 0x9f4231, 0x2f6d84, 0xe3e6e8, 0x34629a, 0x1f4368, 0xb98a3a];
-/** Company signs: cell in platform-signs.webp, centre, width. Cells without a logo are lettered. */
+/** Company signs: cell in platform-signs.webp, centre, width. */
 const SIGNS: [number, V3, number][] = [
   [0, [-18.4, 4, -10.7], 2.9], [1, [-23.2, 3.35, 6.8], 2.6], [2, [-18.8, 3.35, 6.8], 2.6], [3, [-13.5, 4.9, 6.2], 3.5], [4, [-10.4, 4.85, -11.1], 2.5], [5, [-13.6, 6.35, -12.6], 2.6],
   [6, [1.6, 2.85, -2.5], 2.5], [7, [11, 3.05, -11.2], 3.3], [8, [7.5, 4.4, -4.55], 3], [9, [1, 2.2, -17.6], 2.3], [10, [-23.4, 1.75, 9.9], 2],
   [11, [27.4, 3.4, -2.6], 2.9], [12, [15.6, 3.05, -2.7], 2.6], [13, [21.6, 3.5, -2.5], 2.6],
 ];
-const LETTERED: Record<number, string> = { 6: 'Play Customs', 9: 'SDG Inland' };
 const FLOW_COLOURS: Record<FlowId, number> = { physical: 0x0a6fd1, information: 0xf08a1c, financial: 0x1f9d62 };
 
 /** Where each label sits. */
@@ -215,8 +214,7 @@ export class World {
     const img = new Image();
     img.onload = () => {
       if (this.gone) return;
-      g.drawImage(img, 0, 0); g.fillStyle = '#0B2D63'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '700 43px Sora, Arial, sans-serif';
-      for (const [cell, name] of Object.entries(LETTERED)) g.fillText(name, (+cell % 4) * 320 + 160, Math.floor(+cell / 4) * 200 + 100, 292);
+      g.drawImage(img, 0, 0);
       this.signs.needsUpdate = true; this.wake();
     };
     img.src = 'assets/media/platform-signs.webp';

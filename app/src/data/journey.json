@@ -96,6 +96,9 @@
    "id": "customs",
    "name": "Customs agent",
    "company": "Play Customs",
+   "logo": "play-customs",
+   "lw": 220,
+   "lh": 200,
    "does": "Compares the documents and decides whether they are ready to declare.",
    "affects": "The cargo waits until the data agree.",
    "shot": "play-customs",
@@ -163,6 +166,10 @@
    "id": "inland",
    "name": "Inland waterways",
    "company": "SDG Inland",
+   "logo": "sdg-inland",
+   "lw": 254,
+   "lh": 200,
+   "site": "https://sdginland.playpcs.com/home",
    "text": "Match barge departures with terminal slots and judge which cargo suits the river."
   }
  ],
