@@ -20,7 +20,7 @@ They illustrate ports in general. They do not show Barcelona, and no carrier or 
 | `gap-team*.webp` | Supplied by Escola Europea, PVL course | Escola Europea | Web use requested by Escola Europea | 2026-12-28 | Resized, converted; account details on the laptop screen blurred |
 | `family/chiron.webp` | Supplied by Escola Europea, own logo | Escola Europea | Own material | 2026-12-28 | Cropped to symbol and name |
 | `video-AOAzQXKwOjA.webp` | https://www.youtube.com/watch?v=AOAzQXKwOjA | Port Virtual Lab | Own material | 2026-12-28 | Thumbnail, converted |
-| `terminal-aerial-*` | https://stocksnap.io/photo/container-van-3WNMV618K6 | Chuttersnap | CC0 1.0 | 2026-12-28 | Resized, converted |
+| `classroom-port-*` | Supplied by Escola Europea | Escola Europea | Digital illustration, not a photograph of real people or a real place | 2026-12-29 | Resized, cropped for small screens, converted |
 | `class-gmlse-portrait*.webp` | Supplied by Escola Europea, retouched version of the GMLSe photo | GMLSe and Escola Europea | Web use requested by Escola Europea | 2026-12-28 | Resized, converted |
 | `play-your-move*.webp` | Supplied by Escola Europea | Escola Europea | Own illustration | 2026-12-28 | Text and logo removed (they are page text), resized |
 | `port-barcelona-*` | https://commons.wikimedia.org/wiki/File:Shipping_containers_in_a_port_(Unsplash).jpg | Igor Ovsyannykov | CC0 1.0 | 2026-12-28 | Port of Barcelona; resized, converted, navy overlay in CSS |
