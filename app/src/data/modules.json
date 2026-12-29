@@ -36,7 +36,7 @@
     "learn": [
       "Plan a rail service from terminal to terminal",
       "Fit train schedules around the road legs at each end",
-      "Compare rail with road on cost, time and emissions"
+      "Compare rail with road on cost, time and CO₂ equivalent emissions"
     ],
     "benefit": "They can explain when rail is the better option, and defend it with figures.",
     "assess": "Whether the plan works with the real limits of terminals and schedules."

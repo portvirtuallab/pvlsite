@@ -155,7 +155,7 @@
    "id": "railway",
    "name": "Railway",
    "company": "SDG Railway",
-   "text": "Plan a terminal-to-terminal service and compare rail with road on cost, time and emissions.",
+   "text": "Plan a terminal-to-terminal service and compare rail with road on cost, time and CO₂ equivalent emissions.",
    "logo": "sdg-railway",
    "lw": 177,
    "lh": 127,
@@ -366,7 +366,7 @@
    "skill": "Analyse whether the operation is viable"
   },
   {
-   "name": "CO₂ emissions",
+   "name": "CO₂ equivalent emissions",
    "skill": "Compare the environmental impact of each option"
   },
   {

@@ -1526,6 +1526,7 @@ span#operational-flow { position: absolute; top: 0; }
 .journey-head { max-width: 1080px; padding: 0 var(--gutter) 30px; box-sizing: content-box; }
 .journey-head h2 { font-size: clamp(32px, 4.4vw, 62px); line-height: 1.06; }
 .journey-head h2 span, .ai h2 span { display: block; color: #007EB6; }
+.journey-note { max-width: 78ch; margin-top: 18px; padding-top: 18px; border-top: 1px solid #b9c8d9; font-size: 17px; line-height: 1.6; color: #44566b; } .journey-note b { color: var(--navy); }
 .journey-head .lead { max-width: 62ch; margin-top: 18px; color: #44566b; }
 .jn { --bar: 90px; position: relative; }
 .jn button, .jn select { font: inherit; cursor: pointer; }
