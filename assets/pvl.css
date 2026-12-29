@@ -1621,4 +1621,9 @@ img.photo { display: block; width: 100%; height: auto; border-radius: var(--r-sm
   #modules:has(.mods) > .text-link { align-self: start; justify-self: start; margin-top: 18px; }
 }
 @media (min-width: 601px) { .film-frame { width: 80%; } }
-@media (min-width: 901px) { .film-frame { justify-self: end; } }
+@media (min-width: 901px) {
+  .film { min-height: clamp(350px, 25vw, 460px); padding-block: 24px; } /* same height as .harbour */
+  .film h2 { font-size: clamp(32px, 3.4vw, 54px); }
+  .film p { margin-top: 16px; }
+  .film-frame { justify-self: end; }
+}
