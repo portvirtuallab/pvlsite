@@ -6,14 +6,16 @@ import fs from 'node:fs';
 const read = (p) => fs.readFileSync(p, 'utf8').replace(/\r\n/g, '\n');
 const header = read('app/partials/header.html').trim();
 const footer = read('app/partials/footer.html').trim();
-const flow = JSON.parse(read('app/src/data/flow.json'));
+const tour = JSON.parse(read('app/src/data/journey.json'));
 const modules = JSON.parse(read('app/src/data/modules.json'));
 
-const sea = flow.modes.sea;
-const fill = (s) => s.replace(/\{(\w+)\}/g, (_, k) => sea[k]);
-const flowText = `<ol class="flow-text">
-${flow.stages.map((s) => `<li><h3>${s.title}</h3><p>${fill(s.change).replace('Bill of lading is', 'bill of lading is')} ${s.learn}</p><ul>${s.roles.map((id) => { const r = flow.roles[id]; return `<li><b>${fill(r.name)}.</b> ${fill(r.task)} Decision: ${fill(r.decision)} ${fill(r.depends)} Output: ${r.output.toLowerCase()}.</li>`; }).join('')}</ul></li>`).join('\n')}
-</ol>`;
+const list = (items) => `<ul>${items.map(([a, b]) => `<li><b>${a.replace(/&/g, '&amp;')}.</b> ${b.replace(/&/g, '&amp;')}</li>`).join('')}</ul>`;
+const more = {
+  role: list(tour.roles.map((r) => [r.name, `${r.does} ${r.affects}`])), plan: list(tour.modes.map((m) => [`${m.name}, ${m.company}`, m.text])),
+  software: list(tour.tools.map((x) => [x.name, x.text])), connect: list(tour.flows.map((f) => [f.name, `${f.text}.`])),
+  documents: list(tour.documents.map((d) => [d.name, d.fields.map((f) => f[1]).join(' ')])), improve: `${list(tour.indicators.map((k) => [k.name, `${k.skill}.`]))}<p>${tour.debrief}</p>`,
+};
+const journey = `<ol class="jn-text">\n${tour.stages.map((s) => `<li><h3>${s.title}</h3><p>${s.text}</p>${more[s.id]}</li>`).join('\n')}\n</ol>`;
 const moduleTable = `<div class="table-wrap"><table class="compare"><thead><tr><th scope="col">Module</th><th scope="col">Students learn to</th><th scope="col">Why it matters</th><th scope="col">What you can assess</th></tr></thead><tbody>
 ${modules.map((m) => `<tr id="module-${m.id}"><th scope="row">${m.name}</th><td><ul>${m.learn.map((l) => `<li>${l}</li>`).join('')}</ul></td><td>${m.benefit}</td><td>${m.assess}</td></tr>`).join('\n')}
 </tbody></table></div>`;
@@ -35,7 +37,7 @@ const esc = (s) => s.replace(/&/g, '&amp;');
 const companies = `<ul class="co-plain">
 ${JSON.parse(read('app/src/data/companies.json')).map((c) => `<li><b>${esc(c.name)}</b> ${c.sector}. ${c.does}</li>`).join('\n')}
 </ul>`;
-const blocks = { companies, family: read('app/partials/family.html').trim(), voices: read('app/partials/voices.html').trim(), news: read('app/partials/news.html').trim(), network, flow: flowText, modules: moduleTable, countries: countryOptions };
+const blocks = { companies, family: read('app/partials/family.html').trim(), voices: read('app/partials/voices.html').trim(), news: read('app/partials/news.html').trim(), network, journey, modules: moduleTable, countries: countryOptions };
 let changed = 0;
 for (const file of fs.readdirSync('.').filter((f) => f.endsWith('.html'))) {
   const before = read(file);

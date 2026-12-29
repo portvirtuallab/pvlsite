@@ -1,0 +1,85 @@
+{
+  "stages": [
+    {
+      "id": "role", "title": "Step into a professional role",
+      "text": "Every simulation begins with a challenge. Learners take responsibility for a simulated company, interpret customer requirements and work towards a shared operational objective.",
+      "skills": ["Role-playing", "Serious games", "Teamwork", "Case-based learning"]
+    },
+    {
+      "id": "plan", "title": "Plan the transport chain",
+      "text": "Explore transport alternatives, compare routes, negotiate services and design an intermodal solution that meets the customer’s requirements.",
+      "skills": ["Intermodality", "Route planning", "Negotiation", "Risk assessment", "Sustainability"]
+    },
+    {
+      "id": "software", "title": "Operate professional software",
+      "text": "Learners work with professional ERP and transport management systems to manage customer requests, organise shipments, coordinate resources and follow operations from a single job file.",
+      "skills": ["ERP", "TMS", "Digital workflows", "Resource management"]
+    },
+    {
+      "id": "connect", "title": "Connect companies and information",
+      "text": "Every company depends on information provided by others. Learners communicate, negotiate, exchange documents and coordinate operations across a connected logistics community.",
+      "skills": ["Coordination", "Communication", "Supply chain visibility"]
+    },
+    {
+      "id": "documents", "title": "Understand the documents",
+      "text": "Every document tells part of the story. Learners create, exchange and analyse transport and trade documents, identify inconsistencies and understand their operational consequences.",
+      "skills": ["Trade documents", "Attention to detail", "Compliance"]
+    },
+    {
+      "id": "improve", "title": "Measure, analyse and improve",
+      "text": "Once the operation is complete, learners review performance, interpret key indicators and explain how their decisions affected the final outcome.",
+      "skills": ["Data analysis", "Critical thinking", "Decision-making"]
+    }
+  ],
+  "roles": [
+    { "id": "exporter", "name": "Exporter", "company": "MEDtrade", "does": "Describes the cargo, agrees the Incoterm and chooses which offer to accept.", "affects": "The forwarder cannot plan until these instructions are complete." },
+    { "id": "forwarder", "name": "Freight forwarder", "company": "Works in the Click & Cargo ERP", "does": "Organises the whole journey and answers to the customer.", "affects": "Every other team works from the job file the forwarder opens." },
+    { "id": "maritime", "name": "Shipping line", "company": "SDG Lines", "does": "Publishes sailings, confirms bookings and issues the bill of lading.", "affects": "The haulier and the terminal plan around its cut-off." },
+    { "id": "haulier", "name": "Haulier", "company": "Haulier Services", "does": "Assigns a vehicle and a driver, and collects the container on time.", "affects": "A late collection can mean a missed departure." },
+    { "id": "terminal", "name": "Terminal operator", "company": "Port terminal", "does": "Receives the units and decides what moves first.", "affects": "The vessel sails with what the terminal has loaded." },
+    { "id": "customs", "name": "Customs agent", "company": "Customs services", "does": "Compares the documents and decides whether they are ready to declare.", "affects": "The cargo waits until the data agree." },
+    { "id": "finance", "name": "Insurance and finance", "company": "Play TTCircle and the finance teams", "does": "Assess the risk, arrange the cover and match costs with invoices.", "affects": "Their figures show whether the operation made sense." }
+  ],
+  "modes": [
+    { "id": "maritime", "name": "Maritime", "company": "SDG Lines", "text": "Choose a service, book space, prepare shipping instructions and coordinate the port call." },
+    { "id": "airfreight", "name": "Airfreight", "company": "SDG Airlines", "text": "Calculate chargeable weight, compare routes and prepare the air waybill." },
+    { "id": "haulier", "name": "Road", "company": "Haulier Services", "text": "Plan routes, assign trucks and drivers, and respond when something goes wrong." },
+    { "id": "railway", "name": "Railway", "company": "SDG Railway", "text": "Plan a terminal-to-terminal service and compare rail with road on cost, time and emissions." },
+    { "id": "inland", "name": "Inland waterways", "company": "SDG Inland", "text": "Match barge departures with terminal slots and judge which cargo suits the river." }
+  ],
+  "tools": [
+    { "id": "erp", "name": "Click & Cargo ERP", "short": "Job files, offers, bookings and invoicing", "text": "The freight forwarding ERP. Learners open the job file, build the offer, manage the booking and issue the invoice.", "image": "assets/media/erp-offer-detail.webp", "full": "assets/media/erp-offer.webp", "w": 700, "h": 466, "alt": "New commercial offer in Click & Cargo: transport mode, customer, dates, Incoterm, goods, weight and currency" },
+    { "id": "tms", "name": "TMS", "short": "Transport planning and tracking", "text": "The transport management system. Learners plan each leg, follow its progress and react when the plan changes." },
+    { "id": "play-haulier", "name": "Play Haulier", "short": "Road transport management", "text": "The haulier’s side of the operation. Learners handle collection and delivery orders and keep the customer informed." },
+    { "id": "dispatcher", "name": "Dispatcher PRO", "short": "Vehicle and resource allocation", "text": "Learners assign vehicles, drivers and time slots, and see how one decision limits the next." },
+    { "id": "dashboard", "name": "PVL Dashboard", "short": "Activity monitoring and analysis", "text": "Learners follow the activity of their company and use the data to prepare the debriefing." },
+    { "id": "edocs", "name": "E-Docs", "short": "Document management", "text": "Learners create, share and check the documents that travel with the cargo." }
+  ],
+  "flows": [
+    { "id": "physical", "name": "Physical flow", "text": "Goods, vehicles and operations" },
+    { "id": "information", "name": "Information flow", "text": "Documents, bookings and messages" },
+    { "id": "financial", "name": "Financial flow", "text": "Costs, invoices and payments" }
+  ],
+  "documents": [
+    { "id": "invoice", "name": "Commercial Invoice", "fields": [["Seller and buyer", "Who is trading with whom?", "The names must match the contract and the other documents."], ["Description of goods", "What exactly is being sold?", "Customs relies on this description to classify the goods."], ["Incoterm", "Who pays for each part of the journey?", "It also sets where the risk passes from seller to buyer."], ["Value and currency", "What is the cargo worth?", "Duties and insurance are usually calculated from this value."]] },
+    { "id": "packing", "name": "Packing List", "fields": [["Packages", "How many packages are there?", "The number must match the invoice and the transport document."], ["Gross and net weight", "What does the cargo weigh, with and without packaging?", "Loading and vehicle limits depend on the gross weight."], ["Marks and numbers", "How is each package identified?", "They let the warehouse and customs find a specific package."]] },
+    { "id": "bl", "name": "Bill of Lading", "fields": [["Shipper", "Who is identified as the shipper?", "The party that hands the goods over for carriage."], ["Consignee", "Who is named to receive the cargo?", "This field affects who can claim the goods at destination."], ["Gross weight", "Why does weight matter for the operation?", "Lifting equipment and vessel stability both depend on it."], ["Port of discharge", "Where will the cargo be unloaded?", "A mistake here can send the container to the wrong port."], ["Freight terms", "How are the freight charges arranged?", "Prepaid or collect: it should agree with the Incoterm."]] },
+    { "id": "awb", "name": "Air Waybill", "fields": [["Consignee", "Who will receive the cargo?", "The air waybill is not negotiable, so the goods go to the party named here."], ["Airport of departure", "Where does the flight leg begin?", "The road collection is planned around this point."], ["Chargeable weight", "Is the cargo charged by weight or by volume?", "Airlines charge the higher of actual and volumetric weight."], ["Handling information", "Does the cargo need special care?", "Temperature, fragility or dangerous goods change how it is handled."]] },
+    { "id": "cmr", "name": "CMR", "fields": [["Carrier", "Who is responsible on the road?", "The CMR note is evidence of the road transport contract."], ["Place of delivery", "Where does the journey end?", "It must match the instructions given to the driver."], ["Reservations", "What did the driver notice at loading?", "Remarks about damage or missing packages protect the carrier."], ["Signatures", "Who confirms the handover?", "Sender, carrier and consignee each sign their part."]] },
+    { "id": "rail", "name": "Rail Consignment Note", "fields": [["Place of delivery", "Which terminal will receive the unit?", "The last road leg is booked from there."], ["Wagon and unit number", "Where is the container on the train?", "It links the unit with the wagon that carries it."], ["Consignee", "Who collects at destination?", "The terminal needs to know who may collect the unit."]] },
+    { "id": "customs", "name": "Customs Declaration", "fields": [["Commodity code", "How are the goods classified?", "The code determines duties, controls and licences."], ["Origin", "Where were the goods made?", "Origin can change the duty that applies."], ["Customs value", "Which value is declared?", "It must be supported by the commercial invoice."]] },
+    { "id": "insurance", "name": "Insurance Certificate", "fields": [["Insured value", "How much is covered?", "Too low a value leaves part of the loss uncovered."], ["Cover", "Which risks are included?", "The clauses decide whether a claim can succeed."], ["Voyage", "From where to where is the cargo insured?", "Gaps between legs are a common mistake."]] },
+    { "id": "booking", "name": "Booking Confirmation", "fields": [["Vessel and voyage", "Which departure has been confirmed?", "The rest of the chain is planned around it."], ["Cut-off", "When must the container be at the terminal?", "The haulier plans backwards from this moment."], ["Equipment", "What type of container was requested?", "The wrong type can stop the loading."]] }
+  ],
+  "indicators": [
+    { "name": "Transit time", "skill": "Assess how efficient a route is" },
+    { "name": "Operational costs", "skill": "Understand how costs are built up" },
+    { "name": "Profitability", "skill": "Analyse whether the operation is viable" },
+    { "name": "CO₂ emissions", "skill": "Compare the environmental impact of each option" },
+    { "name": "Service reliability", "skill": "Evaluate the quality of the service" },
+    { "name": "Resource utilisation", "skill": "Make better use of the resources available" },
+    { "name": "Documentation accuracy", "skill": "Find and explain documentary errors" },
+    { "name": "Decision-making", "skill": "Justify the decisions that were taken" }
+  ],
+  "debrief": "The teacher then leads the debriefing. Teams explain what they decided, how it affected the others and what they would do differently."
+}

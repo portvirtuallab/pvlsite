@@ -21,6 +21,7 @@ They illustrate ports in general. They do not show Barcelona, and no carrier or 
 | `family/chiron.webp` | Supplied by Escola Europea, own logo | Escola Europea | Own material | 2026-12-28 | Cropped to symbol and name |
 | `video-AOAzQXKwOjA.webp` | https://www.youtube.com/watch?v=AOAzQXKwOjA | Port Virtual Lab | Own material | 2026-12-28 | Thumbnail, converted |
 | `classroom-port-*` | Supplied by Escola Europea | Escola Europea | Digital illustration, not a photograph of real people or a real place | 2026-12-29 | Resized, cropped for small screens, converted |
+| `platform-scene.webp` | Own 3D scene, `app/src/World.ts` | Port Virtual Lab | Own material | 2026-12-29 | Still image, shown when 3D is not available |
 | `class-gmlse-portrait*.webp` | Supplied by Escola Europea, retouched version of the GMLSe photo | GMLSe and Escola Europea | Web use requested by Escola Europea | 2026-12-28 | Resized, converted |
 | `play-your-move*.webp` | Supplied by Escola Europea | Escola Europea | Own illustration | 2026-12-28 | Text and logo removed (they are page text), resized |
 | `port-barcelona-*` | https://commons.wikimedia.org/wiki/File:Shipping_containers_in_a_port_(Unsplash).jpg | Igor Ovsyannykov | CC0 1.0 | 2026-12-28 | Port of Barcelona; resized, converted, navy overlay in CSS |

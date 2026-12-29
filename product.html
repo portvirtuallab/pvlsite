@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Platform — how PVL.ONE works</title>
-<meta name="description" content="How PVL.ONE works: a simulation step by step, the virtual port community, the Click &amp; Cargo document flow, the ten modules and support for educators.">
+<meta name="description" content="See how a Port Virtual Lab simulation runs: professional roles, five transport modes, industry software, documents, indicators and the judgement to work with AI.">
 <link rel="icon" href="assets/pvl-one.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,10 +41,11 @@
     <span class="eyebrow">The platform</span>
     <h1 style="margin:14px 0 20px;">A logistics lab, not<br>a course player</h1>
     <p class="lead">PVL.ONE is a web-based platform where students and professionals in international trade, logistics and transport run real operations with the tools of the trade. Not videos about the job: the job.</p>
+    <p class="promise">Real tools. Simulated companies. Connected operations. Professional judgement.</p>
   </div>
   <div class="row" style="margin-top:28px;">
     <a class="btn btn-primary" href="demo.html">Request a demo &#8594;</a>
-    <a class="hero-link hero-link--dark" href="#how-a-simulation-runs">See how a simulation runs</a>
+    <a class="hero-link hero-link--dark" href="#how-a-simulation-runs">Take the interactive tour</a>
   </div>
   <div class="fact-row" data-reveal>
     <div><strong>5</strong><span>Transport modes</span></div>
@@ -54,42 +55,101 @@
   </div>
 </section>
 
-<!-- THE OPERATIONAL FLOW -->
-<section class="section" id="operational-flow" aria-labelledby="flow-title">
-  <div class="flow-head"><h2 id="flow-title">From zero to invoice.</h2><p class="lead">Follow one shipment through every desk. Change the transport mode, or delay the truck and see who is affected.</p></div>
-  <div data-island="flow" class="island-flow">
-<!-- partial:flow -->
-<ol class="flow-text">
-<li><h3>Customer enquiry</h3><p>Cargo, destination and deadline open a job file. Spot the instructions that are missing before you quote.</p><ul><li><b>Shipper.</b> Describe the cargo, the destination and the date it is needed. Decision: Which offer to accept, on price, time and cover. The forwarder cannot quote until your instructions are complete. Output: shipping request.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
-<li><h3>Quotation and risk</h3><p>Routing, cost and cover sit side by side in one offer. Explain the trade-off to the client in plain words.</p><ul><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li><li><b>Cargo insurance.</b> Identify what could go wrong with this cargo on this route. Decision: What cover to recommend, and what it leaves out. The client carries any risk you do not explain. Output: risk assessment.</li></ul></li>
-<li><h3>Booking and collection</h3><p>Space is confirmed and a truck takes the unit to the quay, under a transport order. Plan backwards from the cut-off.</p><ul><li><b>Road dispatch.</b> Assign a truck and a driver inside the collection window. Decision: Which vehicle to send, and what to do if it runs late. The quay is expecting the unit before the cut-off. Output: transport order.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li></ul></li>
-<li><h3>Documents and clearance</h3><p>The invoice says 480 boxes and the packing list says 460. The team corrects it, then the bill of lading is drafted. Resolve a discrepancy before release, not after.</p><ul><li><b>Customs representative.</b> Compare the invoice, the packing list and the job file. Decision: Whether the file is ready to declare or needs a correction. The cargo stays where it is until the data agrees. Output: document checklist.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
-<li><h3>Main transport and arrival</h3><p>The unit is loaded, the pre-alert goes out and the port of Genoa prepares to receive it. Give the next team what it needs before it asks.</p><ul><li><b>Terminal operator.</b> Receive the unit and plan its transfer. Decision: Which units to move first when time is short. The sailing leaves with what you have loaded. Output: loading list.</li><li><b>Shipping line.</b> Confirm space and publish the cut-off for the sailing. Decision: Whether to hold the space if the cargo is late. Road and terminal teams plan around your cut-off. Output: booking confirmation.</li><li><b>Import agent.</b> Read the pre-alert and prepare receipt and delivery. Decision: When to book the final delivery. The receiving warehouse needs a time slot from you. Output: delivery order.</li></ul></li>
-<li><h3>Billing and review</h3><p>Actual costs are matched against the offer and the service invoice is issued in the ERP. Explain the margin, and the decisions behind it.</p><ul><li><b>Finance team.</b> Match every actual cost against the offer. Decision: Whether an extra cost can be charged or reduces the margin. The team learns what its decisions cost. Output: service invoice.</li><li><b>Freight forwarder.</b> Organise the whole journey and answer to the client. Decision: Which route and carrier to put in the offer. Every other team works from the job file you open. Output: client offer.</li></ul></li>
-</ol>
-<!-- /partial:flow -->
+<!-- 2. HOW A SIMULATION RUNS: one interactive journey, driven by the scroll -->
+<section class="journey" id="how-a-simulation-runs" aria-labelledby="journey-title">
+  <span id="operational-flow"></span>
+  <div class="journey-head">
+    <h2 id="journey-title">How a simulation runs. <span>From zero to invoice. And beyond.</span></h2>
+    <p class="lead">Discover how learners step into professional roles, collaborate across simulated companies, operate industry software and turn logistics data into informed decisions.</p>
   </div>
-  <p class="figure-source">Teaching example with simulated companies, prices and dates.</p>
+  <div data-island="journey">
+<!-- partial:journey -->
+<ol class="jn-text">
+<li><h3>Step into a professional role</h3><p>Every simulation begins with a challenge. Learners take responsibility for a simulated company, interpret customer requirements and work towards a shared operational objective.</p><ul><li><b>Exporter.</b> Describes the cargo, agrees the Incoterm and chooses which offer to accept. The forwarder cannot plan until these instructions are complete.</li><li><b>Freight forwarder.</b> Organises the whole journey and answers to the customer. Every other team works from the job file the forwarder opens.</li><li><b>Shipping line.</b> Publishes sailings, confirms bookings and issues the bill of lading. The haulier and the terminal plan around its cut-off.</li><li><b>Haulier.</b> Assigns a vehicle and a driver, and collects the container on time. A late collection can mean a missed departure.</li><li><b>Terminal operator.</b> Receives the units and decides what moves first. The vessel sails with what the terminal has loaded.</li><li><b>Customs agent.</b> Compares the documents and decides whether they are ready to declare. The cargo waits until the data agree.</li><li><b>Insurance and finance.</b> Assess the risk, arrange the cover and match costs with invoices. Their figures show whether the operation made sense.</li></ul></li>
+<li><h3>Plan the transport chain</h3><p>Explore transport alternatives, compare routes, negotiate services and design an intermodal solution that meets the customer’s requirements.</p><ul><li><b>Maritime, SDG Lines.</b> Choose a service, book space, prepare shipping instructions and coordinate the port call.</li><li><b>Airfreight, SDG Airlines.</b> Calculate chargeable weight, compare routes and prepare the air waybill.</li><li><b>Road, Haulier Services.</b> Plan routes, assign trucks and drivers, and respond when something goes wrong.</li><li><b>Railway, SDG Railway.</b> Plan a terminal-to-terminal service and compare rail with road on cost, time and emissions.</li><li><b>Inland waterways, SDG Inland.</b> Match barge departures with terminal slots and judge which cargo suits the river.</li></ul></li>
+<li><h3>Operate professional software</h3><p>Learners work with professional ERP and transport management systems to manage customer requests, organise shipments, coordinate resources and follow operations from a single job file.</p><ul><li><b>Click &amp; Cargo ERP.</b> The freight forwarding ERP. Learners open the job file, build the offer, manage the booking and issue the invoice.</li><li><b>TMS.</b> The transport management system. Learners plan each leg, follow its progress and react when the plan changes.</li><li><b>Play Haulier.</b> The haulier’s side of the operation. Learners handle collection and delivery orders and keep the customer informed.</li><li><b>Dispatcher PRO.</b> Learners assign vehicles, drivers and time slots, and see how one decision limits the next.</li><li><b>PVL Dashboard.</b> Learners follow the activity of their company and use the data to prepare the debriefing.</li><li><b>E-Docs.</b> Learners create, share and check the documents that travel with the cargo.</li></ul></li>
+<li><h3>Connect companies and information</h3><p>Every company depends on information provided by others. Learners communicate, negotiate, exchange documents and coordinate operations across a connected logistics community.</p><ul><li><b>Physical flow.</b> Goods, vehicles and operations.</li><li><b>Information flow.</b> Documents, bookings and messages.</li><li><b>Financial flow.</b> Costs, invoices and payments.</li></ul></li>
+<li><h3>Understand the documents</h3><p>Every document tells part of the story. Learners create, exchange and analyse transport and trade documents, identify inconsistencies and understand their operational consequences.</p><ul><li><b>Commercial Invoice.</b> Who is trading with whom? What exactly is being sold? Who pays for each part of the journey? What is the cargo worth?</li><li><b>Packing List.</b> How many packages are there? What does the cargo weigh, with and without packaging? How is each package identified?</li><li><b>Bill of Lading.</b> Who is identified as the shipper? Who is named to receive the cargo? Why does weight matter for the operation? Where will the cargo be unloaded? How are the freight charges arranged?</li><li><b>Air Waybill.</b> Who will receive the cargo? Where does the flight leg begin? Is the cargo charged by weight or by volume? Does the cargo need special care?</li><li><b>CMR.</b> Who is responsible on the road? Where does the journey end? What did the driver notice at loading? Who confirms the handover?</li><li><b>Rail Consignment Note.</b> Which terminal will receive the unit? Where is the container on the train? Who collects at destination?</li><li><b>Customs Declaration.</b> How are the goods classified? Where were the goods made? Which value is declared?</li><li><b>Insurance Certificate.</b> How much is covered? Which risks are included? From where to where is the cargo insured?</li><li><b>Booking Confirmation.</b> Which departure has been confirmed? When must the container be at the terminal? What type of container was requested?</li></ul></li>
+<li><h3>Measure, analyse and improve</h3><p>Once the operation is complete, learners review performance, interpret key indicators and explain how their decisions affected the final outcome.</p><ul><li><b>Transit time.</b> Assess how efficient a route is.</li><li><b>Operational costs.</b> Understand how costs are built up.</li><li><b>Profitability.</b> Analyse whether the operation is viable.</li><li><b>CO₂ emissions.</b> Compare the environmental impact of each option.</li><li><b>Service reliability.</b> Evaluate the quality of the service.</li><li><b>Resource utilisation.</b> Make better use of the resources available.</li><li><b>Documentation accuracy.</b> Find and explain documentary errors.</li><li><b>Decision-making.</b> Justify the decisions that were taken.</li></ul><p>The teacher then leads the debriefing. Teams explain what they decided, how it affected the others and what they would do differently.</p></li>
+</ol>
+<!-- /partial:journey -->
+  </div>
 </section>
 
-<!-- 2. HOW A SIMULATION RUNS -->
-<section class="section section--panel" id="how-a-simulation-runs">
+<!-- 3. AI AND PROFESSIONAL JUDGEMENT -->
+<section class="section section--panel ai" id="beyond-copy-and-paste" aria-labelledby="ai-title">
+  <div class="ai-copy">
+    <h2 id="ai-title">AI can generate an answer. <span>Can you explain it?</span></h2>
+    <p class="lead">Artificial intelligence can generate a quotation, summarise a document or suggest a transport route in seconds.</p>
+    <p>But can you verify the information? Identify an operational risk? Explain why one alternative is better than another? Understand the consequences of a decision?</p>
+    <p>At Port Virtual Lab, learners develop the knowledge and professional judgement to work with AI critically, responsibly and effectively.</p>
+  </div>
+  <table class="ai-table">
+    <caption>Beyond copy and paste</caption>
+    <thead><tr><th scope="col">AI can help you…</th><th scope="col">PVL teaches you to…</th></tr></thead>
+    <tbody>
+      <tr><td>Generate a quotation</td><td>Understand the costs behind it</td></tr>
+      <tr><td>Complete a document</td><td>Verify the information it contains</td></tr>
+      <tr><td>Suggest a route</td><td>Evaluate its operational feasibility</td></tr>
+      <tr><td>Calculate emissions</td><td>Interpret the environmental trade-offs</td></tr>
+      <tr><td>Summarise a report</td><td>Question the data and its assumptions</td></tr>
+      <tr><td>Recommend a decision</td><td>Justify it and take responsibility</td></tr>
+    </tbody>
+  </table>
+  <p class="ai-close">The future of logistics belongs to people who know what to ask, what to question and how to decide.</p>
+</section>
+
+<!-- 4. THE SIMULATED COMPANIES -->
+<section class="section" id="companies">
   <div class="section-head" data-reveal>
     <div>
-      <span class="eyebrow">How it runs</span>
-      <h2>Six steps, and the last<br>one is where it <span class="text-cyan">lands</span></h2>
-      <p>The shape of every session, whatever the module. The teacher facilitates; the teams decide.</p>
+      <span class="eyebrow">Virtual Port Community</span>
+      <h2>One connected<br>logistics community</h2>
+      <p>Carriers, forwarders, hauliers, terminals and customs agents, across five transport modes. Every company is run by a team, and every team needs the others.</p>
+    </div>
+    <a class="btn btn-secondary" href="hub-community.html">Open the directory</a>
+  </div>
+  <div data-island="companies" class="island-co">
+<!-- partial:companies -->
+<ul class="co-plain">
+<li><b>MEDtrade</b> International trade. Buyers and sellers agree the deal, the Incoterm and the contract.</li>
+<li><b>Click &amp; Cargo</b> Freight forwarding ERP. Quotes, books, documents and invoices the whole journey.</li>
+<li><b>SDG Lines</b> Shipping line. Sailings, bookings and bills of lading.</li>
+<li><b>SDG Airlines</b> Airline. Flights, capacity and air waybills.</li>
+<li><b>SDG Railway</b> Rail operator. Train paths, terminals and consignment notes.</li>
+<li><b>Haulier Services</b> Road haulier. Collection, delivery and transport orders.</li>
+<li><b>Smart Freight Mobility</b> Distribution. Road distribution.</li>
+<li><b>NVOCC Services</b> NVOCC. Sea freight without its own ships.</li>
+<li><b>SDG Bulk Logistics</b> Bulk logistics. Bulk cargo logistics.</li>
+<li><b>Play Packaging</b> Packaging. Packaging for international trade.</li>
+<li><b>Play TTCircle</b> Cargo insurance. Risk assessment and cover.</li>
+<li><b>SDG Inland</b> Barge operator. Inland waterway services and terminal slots.</li>
+</ul>
+<!-- /partial:companies -->
+  </div>
+</section>
+
+<!-- 5. PROFESSIONAL TOOLS -->
+<section class="section section--panel" id="ecosystem">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="eyebrow">Tools and documents</span>
+      <h2>Professional tools.<br>Real workflows.</h2>
+      <p>Quotations, packing lists, invoices and customs documents are created and exchanged inside the simulation, as companies do it. The tools depend on the module and the format.</p>
     </div>
   </div>
-  <div class="grid grid-3" style="gap:14px;">
-    <div class="flow-step" data-reveal><span class="n">01</span><h3 style="margin:10px 0 8px;">Teams and roles</h3><p class="small">Each team joins the platform as an independent company, with a role brief and real responsibilities the other teams depend on.</p></div>
-    <div class="flow-step" data-reveal><span class="n">02</span><h3 style="margin:10px 0 8px;">The case</h3><p class="small">A shipment with a route, a cargo, a deadline and a cost structure, built from port community practice.</p></div>
-    <div class="flow-step" data-reveal><span class="n">03</span><h3 style="margin:10px 0 8px;">Quotation</h3><p class="small">Teams price the operation and negotiate. The offer that wins has to hold up commercially.</p></div>
-    <div class="flow-step" data-reveal><span class="n">04</span><h3 style="margin:10px 0 8px;">Documentation</h3><p class="small">The file is opened in Click &amp; Cargo and the documents are issued, exchanged and checked, exactly as companies do it.</p></div>
-    <div class="flow-step" data-reveal><span class="n">05</span><h3 style="margin:10px 0 8px;">The incident</h3><p class="small">Something fails, as it does in a real port. A mismatch, a delay, a missing document. The teams have to resolve it.</p></div>
-    <div class="flow-step" style="background:var(--grad-sun); border-color:transparent;" data-reveal><span class="n" style="color:var(--navy);">06</span><h3 style="margin:10px 0 8px; color:var(--navy);">Debrief</h3><p class="small" style="color:rgba(11,45,99,.78);">What each team decided, what it cost the others, and what they would do differently. This is where the experience becomes learning.</p></div>
+  <div class="kit">
+    <div class="kit-list"><dl>
+      <div><dt>Click &amp; Cargo ERP</dt><dd>Job files, offers, bookings and invoicing</dd></div>
+      <div><dt>TMS</dt><dd>Transport planning and tracking</dd></div>
+      <div><dt>Play Haulier</dt><dd>Road transport management</dd></div>
+      <div><dt>Dispatcher PRO</dt><dd>Vehicle and resource allocation</dd></div>
+      <div><dt>PVL Dashboard</dt><dd>Activity monitoring and analysis</dd></div>
+      <div><dt>E-Docs</dt><dd>Document management</dd></div>
+    </dl></div>
+    <figure class="erp-fig" data-reveal><a href="assets/media/erp-offer.webp"><img class="erp" src="assets/media/erp-offer-detail.webp" width="700" height="466" loading="lazy" alt="New commercial offer in Click &amp; Cargo: transport mode, customer, dates, Incoterm, goods, weight and currency"></a><figcaption>A new commercial offer in Click &amp; Cargo, the ERP students use. Select it to see the whole form.</figcaption></figure>
   </div>
-
+  <figure class="wide-photo"><img src="assets/media/course-erp-pair.webp" width="1100" height="733" loading="lazy" alt="Two learners working through a customer offer in the ERP"><figcaption><b>A real course, a real screen.</b> Two learners choose the customs agent for their shipment in Click &amp; Cargo.</figcaption></figure>
   <div class="videos">
     <a class="video-facade" href="https://www.youtube.com/watch?v=AOAzQXKwOjA" target="_blank" rel="noopener" data-reveal aria-label="Play Master Freight Forwarding, a step-by-step guide, on YouTube">
       <img class="video-thumb" src="assets/media/video-AOAzQXKwOjA.webp" alt="" loading="lazy" aria-hidden="true">
@@ -118,62 +178,13 @@
   </div>
 </section>
 
-<!-- 3. THE VIRTUAL PORT COMMUNITY -->
-<section class="section" id="companies">
-  <div class="section-head" data-reveal>
-    <div>
-      <span class="eyebrow">Virtual Port Community</span>
-      <h2>A full port community,<br>played by real people</h2>
-      <p>Carriers, forwarders, hauliers, terminals and customs agents, across five transport modes. Every company is run by a team, and every team needs the others.</p>
-    </div>
-    <a class="btn btn-secondary" href="hub-community.html">Open the directory</a>
-  </div>
-  <div data-island="companies" class="island-co">
-<!-- partial:companies -->
-<ul class="co-plain">
-<li><b>MEDtrade</b> International trade. Buyers and sellers agree the deal, the Incoterm and the contract.</li>
-<li><b>Click &amp; Cargo</b> Freight forwarding ERP. Quotes, books, documents and invoices the whole journey.</li>
-<li><b>SDG Lines</b> Shipping line. Sailings, bookings and bills of lading.</li>
-<li><b>SDG Airlines</b> Airline. Flights, capacity and air waybills.</li>
-<li><b>SDG Railway</b> Rail operator. Train paths, terminals and consignment notes.</li>
-<li><b>Haulier Services</b> Road haulier. Collection, delivery and transport orders.</li>
-<li><b>Smart Freight Mobility</b> Distribution. Road distribution.</li>
-<li><b>NVOCC Services</b> NVOCC. Sea freight without its own ships.</li>
-<li><b>SDG Bulk Logistics</b> Bulk logistics. Bulk cargo logistics.</li>
-<li><b>Play Packaging</b> Packaging. Packaging for international trade.</li>
-<li><b>Play TTCircle</b> Cargo insurance. Risk assessment and cover.</li>
-<li><b>SDG Inland</b> Barge operator. Inland waterway services and terminal slots.</li>
-</ul>
-<!-- /partial:companies -->
-  </div>
-</section>
-
-<!-- 4. THE TOOLS -->
-<section class="section section--panel" id="ecosystem">
-  <div class="grid grid-2" style="gap:52px; align-items:center;">
-    <div data-reveal>
-      <span class="eyebrow">Digitalised document flow</span>
-      <h2 style="margin:14px 0 18px;">Study cases become<br>real paperwork</h2>
-      <p class="lead" style="margin-bottom:22px;">Quotations, packing lists, commercial invoices and customs documents are generated and exchanged inside the simulation environment &mdash; through the Click &amp; Cargo ERP, exactly as companies do it.</p>
-      <ul class="ticks">
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg> Quotations and commercial offers built from real cost structures</li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg> Packing lists, commercial invoices and transport documents</li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg> Customs documentation, tariff management and border coordination</li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg> Every document traceable to the team and the decision behind it</li>
-      </ul>
-    </div>
-    <figure class="erp-fig" data-reveal><a href="assets/media/erp-offer.webp"><img class="erp" src="assets/media/erp-offer-detail.webp" width="700" height="466" loading="lazy" alt="New commercial offer in Click &amp; Cargo: transport mode, customer, dates, Incoterm, goods, weight and currency"></a><figcaption>A new commercial offer in Click &amp; Cargo, the ERP students use. Select it to see the whole form.</figcaption></figure>
-  </div>
-  <figure class="wide-photo"><img src="assets/media/course-erp-pair.webp" width="1100" height="733" loading="lazy" alt="Two learners working through a customer offer in the ERP"><figcaption><b>A real course, a real screen.</b> Two learners choose the customs agent for their shipment in Click &amp; Cargo.</figcaption></figure>
-</section>
-
-<!-- 5. THE NINE MODULES -->
+<!-- 6. THE MODULES -->
 <section class="section" id="modules">
   <div class="section-head" data-reveal>
     <div>
       <span class="eyebrow">Operational modules</span>
       <h2>Every mode of transport.<br>One platform.</h2>
-      <p>Each module replicates a sector of the port-logistics chain. Combine them for a fully intermodal journey.</p>
+      <p>Each module replicates a sector of the port-logistics chain. Use one on its own or combine several.</p>
     </div>
     <a class="btn btn-secondary" href="hub-modules.html">See a module in detail</a>
   </div>
@@ -195,24 +206,25 @@
   </div>
 </section>
 
-<!-- 6. THE METHOD -->
-<section class="section section--panel">
+<!-- 7. THE METHOD -->
+<section class="section section--panel" id="methodology">
   <div class="section-head" data-reveal>
     <div>
-      <span class="eyebrow">Constructivist approach</span>
+      <span class="eyebrow">The learning methodology</span>
       <h2>Learning is built,<br>not delivered</h2>
-      <p>Student-centred, built on discovery and inquiry. Instructors act as facilitators rather than content providers.</p>
+      <p>PVL follows a constructivist approach: learners build knowledge by doing, deciding and reflecting. Teachers act as facilitators rather than content providers.</p>
     </div>
     <a class="btn btn-secondary" href="chiron.html">How we train the trainers</a>
   </div>
-  <div class="grid grid-3">
-    <div class="card" data-reveal><span class="icon-badge icon-badge--cyan">01</span><h3>Real-world experience</h3><p>Every task in the platform mirrors an operational decision someone makes for a living.</p></div>
-    <div class="card" data-reveal><span class="icon-badge icon-badge--cyan">02</span><h3>Active participants</h3><p>Nobody watches a simulation happen: each team has responsibilities the others depend on.</p></div>
-    <div class="card" data-reveal><span class="icon-badge icon-badge--cyan">03</span><h3>Language matters</h3><p>Negotiating, explaining and documenting in English is part of the competence.</p></div>
+  <div class="method">
+    <div><h3>Role-playing</h3><p>Each team runs a company with real responsibilities, and the other teams depend on it.</p></div>
+    <div><h3>Serious games</h3><p>Goals, rules and unexpected events make every decision count, in a place where mistakes are safe.</p></div>
+    <div><h3>Debriefing</h3><p>Teams compare what they decided with what happened. This is where the experience becomes learning.</p></div>
+    <div><h3>Working in English</h3><p>Negotiating, explaining and documenting in English is part of the competence.</p></div>
   </div>
 </section>
 
-<!-- 7. SUPPORTING EDUCATORS -->
+<!-- 8. SUPPORTING EDUCATORS -->
 <section class="section">
   <div class="section-head" data-reveal>
     <div>
@@ -229,7 +241,7 @@
   </div>
 </section>
 
-<!-- 8. PRACTICAL INFORMATION -->
+<!-- 9. PRACTICAL INFORMATION -->
 <section class="section section--panel" id="practical">
   <div class="section-head" data-reveal>
     <div>
@@ -258,13 +270,13 @@
   </div>
 </section>
 
-<!-- CONVERSION BAND -->
+<!-- 10. BRING PVL TO YOUR CLASSROOM -->
 <section class="section section--tight" aria-labelledby="cta-band">
   <div class="card card--deep" style="padding:clamp(28px,4vw,46px);" data-reveal>
     <div class="row" style="gap:32px; align-items:flex-start;">
       <div style="flex:1 1 360px;">
         <span class="eyebrow eyebrow--light">Ready when you are</span>
-        <h2 id="cta-band" style="font-size:clamp(26px,2.8vw,38px); margin:12px 0 10px; color:#fff;">Book a demo, or ask for a proposal</h2>
+        <h2 id="cta-band" style="font-size:clamp(26px,2.8vw,38px); margin:12px 0 10px; color:#fff;">Bring PVL to your classroom</h2>
         <p style="max-width:560px;">A 60-minute demo session to see the platform with your own use case &mdash; or a written proposal for Flash, the Immersion Course or Open Lab, priced for your institution and your group size.</p>
         <p class="small" style="color:rgba(255,255,255,.6); margin-top:12px;">international@escolaeuropea.eu &middot; (+34) 93 298 6070</p>
       </div>
