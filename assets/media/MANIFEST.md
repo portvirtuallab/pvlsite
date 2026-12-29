@@ -26,3 +26,7 @@ They illustrate ports in general. They do not show Barcelona, and no carrier or 
 | `play-your-move*.webp` | Supplied by Escola Europea | Escola Europea | Own illustration | 2026-12-28 | Text and logo removed (they are page text), resized |
 | `port-barcelona-*` | https://commons.wikimedia.org/wiki/File:Shipping_containers_in_a_port_(Unsplash).jpg | Igor Ovsyannykov | CC0 1.0 | 2026-12-28 | Port of Barcelona; resized, converted, navy overlay in CSS |
 | `video/pvl-promo-chiron.mp4`, `video/pvl-promo-poster.webp` | Supplied by Escola Europea, PVL promo with CHIRON | Escola Europea | Own material | 2026-12-28 | Re-encoded at 1080p; poster is a frame of the video |
+| `screens/*` | Public websites of the simulated companies, https://portvirtuallab.github.io/ | Port Virtual Lab | Own material | 2026-12-29 | Screen captures; `play-ttcircle` supplied by Escola Europea |
+| `case/*` | PVL extra case study, supplied by Escola Europea | Escola Europea | Own training material, CC BY-NC-ND, fictional data | 2026-12-29 | Cropped: prices, bank details and answers left out |
+| `companies/playforwarding.webp`, `companies/fine-*`, `companies/play-chemicals.webp` and the other trading companies | Playforwarding website and the logo folder of Escola Europea | Escola Europea | Own marks of simulated companies | 2026-12-29 | Margins trimmed, converted |
+| `platform-signs.webp` | The logos in `companies/*` | Port Virtual Lab | Own material | 2026-12-29 | Joined in one file for the 3D scene |

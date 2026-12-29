@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import data from './data/companies.json';
 
-type Company = { id: string; logo?: string; w?: number; h?: number; name: string; group: string; sector: string; does: string; with: string[]; module?: string };
+type Company = { id: string; logo?: string; w?: number; h?: number; name: string; group: string; sector: string; does: string; with: string[]; module?: string; site?: string };
 const companies = data as Company[];
 const GROUPS = ['All', 'Transport', 'Forwarding', 'Trade and services'];
 
@@ -12,7 +12,7 @@ const Logo = ({ c }: { c: Company }) => (
 export function Companies() {
   const [group, setGroup] = useState('All');
   const [term, setTerm] = useState('');
-  const [active, setActive] = useState('click-cargo');
+  const [active, setActive] = useState('playforwarding');
 
   const board = useRef<HTMLDivElement>(null);
   const moved = useRef<'tile' | 'link' | null>(null);
@@ -60,7 +60,7 @@ export function Companies() {
                 <p>{c.does}</p>
                 <h4>Works with</h4>
                 <ul>{c.with.map((id) => <li key={id}><button type="button" onClick={() => choose(id)}>{companies.find((x) => x.id === id)!.name}</button></li>)}</ul>
-                {c.module && <a href={`index.html#module-${c.module}`}>See its module</a>}
+                <p className="co-links">{c.site && <a href={c.site} target="_blank" rel="noopener">Visit its website</a>}{c.module && <a href={`index.html#module-${c.module}`}>See its module</a>}</p>
               </div>
             )];
           })}

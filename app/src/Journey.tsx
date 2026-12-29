@@ -14,6 +14,21 @@ const LABELS: Record<number, { id: string; name: string }[]> = {
 const quiet = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const webgl = () => { try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; } };
 
+type Firm = { company: string; logo?: string; lw?: number; lh?: number; shot?: string; image?: string; site?: string };
+/** Company card: its mark, a real screen and its website. */
+const Card = ({ c, children }: { c: Firm; children: ReactNode }) => {
+  const src = c.shot ? `assets/media/screens/${c.shot}.webp` : c.image;
+  return (
+    <div className="jn-float jn-firm" aria-live="polite">
+      {src && <img className="jn-shot" src={src} width="1000" height="625" loading="lazy" alt={c.shot ? `Website of ${c.company}, a simulated company` : 'Product sheet from a PVL case study'} />}
+      <div className="jn-id">{c.logo && <img src={`assets/media/companies/${c.logo}.webp`} width={c.lw} height={c.lh} alt="" />}<h4>{c.company}</h4></div>
+      {children}
+      {c.site && <a className="text-link" href={c.site} target="_blank" rel="noopener">Visit its website</a>}
+      <small>Simulated company, for training only.</small>
+    </div>
+  );
+};
+
 const Choice = ({ on, children, onClick }: { on: boolean; children: ReactNode; onClick: () => void }) => (
   <button type="button" aria-pressed={on} onClick={onClick}>{children}</button>
 );
@@ -24,7 +39,7 @@ export function Journey() {
   const [failed, setFailed] = useState(false);
   const [stage, setStage] = useState(0);
   const [paused, setPaused] = useState(false);
-  const [role, setRole] = useState('forwarder');
+  const [role, setRole] = useState('');
   const [mode, setMode] = useState('');
   const [tool, setTool] = useState('erp');
   const [flows, setFlows] = useState<Record<string, boolean>>({ physical: true, information: true, financial: true });
@@ -37,6 +52,7 @@ export function Journey() {
   const canvas = useRef<HTMLCanvasElement>(null);
   const world = useRef<World | null>(null);
   const labels = useRef(new Map<string, HTMLElement>());
+  const measure = useRef<() => void>(() => undefined);
   const still = quiet();
   const simple = flat || failed;
 
@@ -83,10 +99,10 @@ export function Journey() {
       } catch (error) { console.error('PVL scene not available:', error); if (live) setFailed(true); }
     };
     // Tall cards stick by their lower edge, so nothing is cut off on short screens.
-    const fit = () => cards.forEach((c) => { c.style.top = small.matches ? '' : Math.min(116, innerHeight - c.offsetHeight - 82) + 'px'; });
-    const cards = [...el.querySelectorAll<HTMLElement>('.jn-card, .jn-float')];
-    const tall = new ResizeObserver(fit);
-    cards.forEach((c) => tall.observe(c));
+    const fit = () => el.querySelectorAll<HTMLElement>('.jn-card, .jn-float').forEach((c) => { c.style.top = small.matches ? '' : Math.min(116, innerHeight - c.offsetHeight - 82) + 'px'; });
+    const tall = new ResizeObserver(() => { fit(); read(); });
+    el.querySelectorAll('.jn-step').forEach((s) => tall.observe(s)); el.querySelectorAll('.jn-card, .jn-float').forEach((c) => tall.observe(c));
+    measure.current = () => { el.querySelectorAll('.jn-firm').forEach((c) => tall.observe(c)); fit(); read(); };
     const near = new IntersectionObserver(([e]) => { if (e.isIntersecting) { near.disconnect(); void start(); } }, { rootMargin: '900px' });
     near.observe(el);
     const sight = new IntersectionObserver(([e]) => world.current?.show(e.isIntersecting && !document.hidden));
@@ -104,8 +120,9 @@ export function Journey() {
     };
   }, [simple]);
 
+  useEffect(() => { measure.current(); }, [role, mode]); // the company card takes room from the scene
   // A choice moves the camera; moving on gives it back to the scroll.
-  useEffect(() => { world.current?.focus(null); setMode(''); }, [stage]);
+  useEffect(() => { world.current?.focus(null); }, [stage]);
   useEffect(() => { world.current?.setPaused(paused); }, [paused, ready]);
   useEffect(() => { (Object.keys(flows) as FlowId[]).forEach((id) => world.current?.setFlow(id, flows[id])); }, [flows, ready]);
 
@@ -121,7 +138,7 @@ export function Journey() {
     el.querySelector<HTMLElement>('h3')?.focus({ preventScroll: true });
   };
 
-  const who = data.roles.find((r) => r.id === role)!;
+  const who = data.roles.find((r) => r.id === role);
   const by = data.modes.find((m) => m.id === mode);
   const app = data.tools.find((t) => t.id === tool)!;
   const paper = data.documents.find((d) => d.id === doc)!;
@@ -132,14 +149,14 @@ export function Journey() {
       <div className="jn-try">
         <h4>Choose a role</h4>
         <div className="jn-choices" role="group" aria-label="Choose a role">{data.roles.map((r) => <Choice key={r.id} on={r.id === role} onClick={() => pickRole(r.id)}>{r.name}</Choice>)}</div>
-        <div className="jn-answer" aria-live="polite"><b>{who.company}</b><p>{who.does}</p><p>{who.affects}</p></div>
+        {!who && <p className="jn-answer">Select one to visit the company.</p>}
       </div>
     ),
     plan: (
       <div className="jn-try">
         <h4>Choose a mode of transport</h4>
         <div className="jn-choices" role="group" aria-label="Choose a mode of transport">{data.modes.map((m) => <Choice key={m.id} on={m.id === mode} onClick={() => pickMode(m.id)}>{m.name}</Choice>)}</div>
-        <div className="jn-answer" aria-live="polite">{by ? <><b>{by.company}</b><p>{by.text}</p></> : <p>Five modes, each with its own simulated company. Select one to see what learners do there.</p>}</div>
+        {!by && <p className="jn-answer">Five modes, each with its own simulated company. Select one to visit it.</p>}
       </div>
     ),
     connect: (
@@ -158,6 +175,8 @@ export function Journey() {
   };
 
   const beside: Record<string, ReactNode> = {
+    role: who && <Card key={who.id} c={who}><p>{who.does}</p><p>{who.affects}</p></Card>,
+    plan: by && <Card key={by.id} c={by}><p>{by.text}</p></Card>,
     software: (
       <div className="jn-float jn-tools">
         <div className="jn-choices" role="group" aria-label="Professional tools">{data.tools.map((t) => <Choice key={t.id} on={t.id === tool} onClick={() => setTool(t.id)}>{t.name}</Choice>)}</div>
@@ -166,7 +185,7 @@ export function Journey() {
           <h4>{app.name}</h4>
           <p className="jn-short">{app.short}</p>
           <p>{app.text}</p>
-          {app.image && <small>Real screen from the ERP. Select it to see the whole form.</small>}
+          {app.note && <small>{app.note}</small>}
         </div>
         <small>The tools available depend on the module and the format.</small>
       </div>

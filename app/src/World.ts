@@ -10,26 +10,35 @@ type V3 = [number, number, number];
 
 const C = {
   navy: 0x0b2d63, blue: 0x164194, cyan: 0x009fe3, yellow: 0xf9b233, coral: 0xe84e1b, white: 0xffffff,
-  land: 0xe9eff5, edge: 0xc9d6e4, yard: 0xd7e0ea, road: 0x8fa0b5, wall: 0xf7fafc, roof: 0xb9c9db, glass: 0x5fb4dc,
-  grass: 0xc4dfd3, tree: 0x4fa08f, dark: 0x22344f, steel: 0x9fb0c3,
+  land: 0xdde2e6, edge: 0xb4bfca, yard: 0xc9d0d7, road: 0x66717f, wall: 0xf2f3f3, roof: 0xaab4be, glass: 0x4b7f9f,
+  grass: 0xafc4a8, tree: 0x4c7a57, dark: 0x22344f, steel: 0x8d9aa8, crane: 0x2b5c97, slate: 0x46566a, brick: 0xa9543a,
 };
+/** Container colours seen in a real yard. */
+const TONES = [0x1f4368, 0x7d8894, 0x9f4231, 0x2f6d84, 0xe3e6e8, 0x34629a, 0x1f4368, 0xb98a3a];
+/** Company signs: cell in platform-signs.webp, centre, width. Cells without a logo are lettered. */
+const SIGNS: [number, V3, number][] = [
+  [0, [-18.4, 4, -10.7], 2.9], [1, [-23.2, 3.35, 6.8], 2.6], [2, [-18.8, 3.35, 6.8], 2.6], [3, [-13.5, 4.9, 6.2], 3.5], [4, [-10.4, 4.85, -11.1], 2.5], [5, [-13.6, 6.35, -12.6], 2.6],
+  [6, [1.6, 2.85, -2.5], 2.5], [7, [11, 3.05, -11.2], 3.3], [8, [7.5, 4.4, -4.55], 3], [9, [1, 2.2, -17.6], 2.3], [10, [-23.4, 1.75, 9.9], 2],
+  [11, [27.4, 3.4, -2.6], 2.9], [12, [15.6, 3.05, -2.7], 2.6], [13, [21.6, 3.5, -2.5], 2.6],
+];
+const LETTERED: Record<number, string> = { 6: 'Play Customs', 9: 'SDG Inland' };
 const FLOW_COLOURS: Record<FlowId, number> = { physical: 0x0a6fd1, information: 0xf08a1c, financial: 0x1f9d62 };
 
 /** Where each label sits. */
 export const PLACES = {
-  exporter: [-23.6, 4.8, -13], warehouse: [-21, 4, 4.5], forwarder: [-13.5, 5.2, 4.5], finance: [-10.4, 6.2, -14],
-  customs: [1.6, 3.4, -3.7], terminal: [20.5, 9.4, 3.6], maritime: [21, 5.4, 8.2], airfreight: [12, 4.2, -14.5],
-  railway: [8, 4.2, -7], inland: [-5.5, 2.6, -14], haulier: [-19, 2.4, 8.6],
+  exporter: [-20.6, 5.3, -12], warehouse: [-21, 4.4, 4.5], forwarder: [-13.5, 6.3, 4.5], finance: [-11.6, 7.6, -13.4],
+  customs: [1.6, 4, -3.4], terminal: [20.5, 9.4, 3.6], maritime: [21, 5.4, 8.2], airfreight: [11, 4.5, -12],
+  railway: [7.5, 5.7, -5], inland: [-3.4, 3.2, -16], haulier: [-19, 2.4, 8.6],
 } satisfies Record<string, V3>;
 
 /** Camera positions a visitor can ask for by choosing something. */
 const LOOK: Record<string, { t: V3; az: number; el: number; span: number }> = {
-  exporter: { t: [-19, 1, -12], az: 24, el: 26, span: 30 }, warehouse: { t: [-20, 1, 5], az: 24, el: 22, span: 26 },
-  forwarder: { t: [-13.5, 1.5, 4.5], az: 14, el: 20, span: 20 }, finance: { t: [-12, 2, -13], az: 18, el: 24, span: 26 },
-  customs: { t: [2, 1, -2.6], az: 22, el: 26, span: 24 }, terminal: { t: [17, 2, 4], az: 26, el: 22, span: 34 },
-  maritime: { t: [17, 1.5, 8], az: 20, el: 16, span: 32 }, airfreight: { t: [15, 1, -16], az: 14, el: 26, span: 34 },
-  railway: { t: [6, 0.6, -7], az: 24, el: 22, span: 28 }, inland: { t: [-5, 0, -14], az: 30, el: 32, span: 24 },
-  haulier: { t: [-18.6, 0.8, 8.6], az: 26, el: 16, span: 13 }, all: { t: [1, 0, -3], az: 18, el: 40, span: 70 },
+  exporter: { t: [-20, 2, -12], az: 14, el: 18, span: 19 }, warehouse: { t: [-20, 1, 5], az: 24, el: 22, span: 26 },
+  forwarder: { t: [-13.5, 2.9, 4.5], az: 12, el: 13, span: 13 }, finance: { t: [-12, 3.6, -13], az: 12, el: 16, span: 16 },
+  customs: { t: [2.6, 1.5, -2.6], az: 14, el: 18, span: 15 }, terminal: { t: [17, 2, 4], az: 26, el: 22, span: 34 },
+  maritime: { t: [12.2, 2.7, 8], az: 8, el: 12, span: 17 }, airfreight: { t: [11.5, 1.6, -14], az: 6, el: 34, span: 17 },
+  railway: { t: [7.5, 2, -6], az: 12, el: 16, span: 17 }, inland: { t: [-2.4, 0.8, -16], az: 14, el: 22, span: 16 },
+  haulier: { t: [-20.6, 1.1, 8.6], az: 12, el: 12, span: 11 }, all: { t: [1, 0, -3], az: 18, el: 40, span: 70 },
 };
 
 const KEYS: { p: number; t: V3; az: number; el: number; span: number }[] = [
@@ -102,9 +111,9 @@ export class World {
   private renderer: THREE.WebGLRenderer;
   private scene = new THREE.Scene();
   private camera = new THREE.PerspectiveCamera(FOV, 1, 1, 900);
-  private sun = new THREE.DirectionalLight(0xffffff, 2.6);
+  private sun = new THREE.DirectionalLight(0xfff2de, 2.9);
   private solid = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.78, metalness: 0 });
-  private water!: THREE.ShaderMaterial;
+  private water!: THREE.ShaderMaterial; private signs!: THREE.CanvasTexture; private signMat!: THREE.MeshBasicMaterial;
   private truck!: THREE.Object3D; private box!: THREE.Object3D; private ship!: THREE.Object3D; private barge!: THREE.Object3D;
   private plane!: THREE.Object3D; private trolley!: THREE.Object3D; private spreader!: THREE.Object3D; private cables!: THREE.Mesh;
   private train: THREE.Object3D[] = []; private traffic: THREE.Object3D[] = [];
@@ -121,11 +130,11 @@ export class World {
 
   constructor(canvas: HTMLCanvasElement, private opts: { small: boolean; still: boolean }) {
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
-    this.renderer.setPixelRatio(Math.min(devicePixelRatio, opts.small ? 1.5 : 1.75));
+    this.renderer.setPixelRatio(Math.min(devicePixelRatio, opts.small ? 1.35 : 1.75));
     this.renderer.shadowMap.enabled = true;
     this.renderer.shadowMap.type = THREE.PCFShadowMap;
     this.renderer.toneMapping = THREE.NoToneMapping;
-    this.scene.add(new THREE.HemisphereLight(0xffffff, 0xb7cbe0, 1.75));
+    this.scene.add(new THREE.HemisphereLight(0xf4f8ff, 0xa3adb8, 1.5));
     this.sun.position.set(-34, 60, 38);
     this.sun.castShadow = true;
     this.sun.shadow.mapSize.setScalar(opts.small ? 1024 : 2048);
@@ -133,7 +142,7 @@ export class World {
     this.sun.shadow.normalBias = 0.06;
     this.sun.shadow.radius = 3;
     this.scene.add(this.sun);
-    this.ground(); this.districts(); this.port(); this.vehicles(); this.container(); this.links(); this.insight();
+    this.signage(); this.ground(); this.districts(); this.port(); this.vehicles(); this.container(); this.links(); this.insight();
     this.p = this.target;
   }
 
@@ -148,7 +157,7 @@ export class World {
         void main(){
           float a = n(v*vec2(.5,.9) + vec2(t*.22, t*.1)), b = n(v*vec2(1.3,2.4) - vec2(t*.3, -t*.16));
           float w = a*.62 + b*.38;
-          vec3 c = mix(vec3(.10,.47,.70), vec3(.17,.58,.79), smoothstep(.15,.85,w));
+          vec3 c = mix(vec3(.09,.30,.45), vec3(.15,.40,.54), smoothstep(.15,.85,w));
           c += vec3(.5,.6,.62) * smoothstep(.0,.045, .045 - abs(w-.56)) * .13;
           gl_FragColor = vec4(c, 1.);
         }`,
@@ -158,7 +167,7 @@ export class World {
     this.scene.add(sea);
 
     const k = new Kit();
-    k.box(62, 1.4, 38, 1, -2.12, -3, 0x0d5c93);
+    k.box(62, 1.4, 38, 1, -2.12, -3, 0x143f5c);
     k.box(22, 1.3, 33, -19, -1.3, -5.5, C.land).box(35, 1.3, 28, 14.5, -1.3, -8, C.land);
     k.box(62.6, 0.9, 38.6, 1, -3, -3, C.edge);
     // green areas
@@ -180,54 +189,101 @@ export class World {
     for (let x = 4; x < 31; x += 2.2) k.box(1.1, 0.08, 0.12, x, 0, -18.4, C.white);
     // trees
     let seed = 7; const r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-    const tree = (x: number, z: number) => { const s = 0.55 + r() * 0.5; k.tube(0.05, 0.4, x, 0.2, z, 0x8a7a68); k.add(new THREE.IcosahedronGeometry(0.42 * s + 0.12, 1), r() > 0.4 ? C.tree : 0x72b8a4, x, 0.3 + 0.42 * s + 0.12, z); };
+    const tree = (x: number, z: number) => { const s = 0.55 + r() * 0.5; k.tube(0.05, 0.4, x, 0.2, z, 0x8a7a68); k.add(new THREE.IcosahedronGeometry(0.42 * s + 0.12, 1), r() > 0.4 ? C.tree : 0x6b9468, x, 0.3 + 0.42 * s + 0.12, z); };
     for (let i = 0; i < 15; i++) tree(-28.6 + r() * 4.2, -10.4 + r() * 7.4);
     for (let i = 0; i < 13; i++) tree(-17.4 + r() * 7.2 + (i % 2 ? 0 : 0.2), -7.5 + r() * 4);
     for (let i = 0; i < 14; i++) tree(24.4 + r() * 6.4, -13.2 + r() * 4.8);
     for (let i = 0; i < 7; i++) tree(-29 + r() * 2.8, 5.8 + r() * 4.4);
     for (let i = 0; i < 9; i++) tree(0.4 + r() * 5.2, -14.2 + r() * 4.4);
     for (let i = 0; i < 4; i++) tree(-14.4 + i * 1.1, 10.4);
+    // street lamps, quay edge and parked cars give the scene its scale
+    for (let x = -27; x < 31; x += 4.4) k.box(0.05, 1.05, 0.05, x, 0, 0.24, C.slate).box(0.05, 0.04, 0.5, x, 1.05, 0.02, C.slate);
+    k.box(34.8, 0.1, 0.22, 14.5, 0, 5.86, C.brick).box(22, 0.1, 0.18, -19, 0, 10.88, C.steel);
+    for (let x = -2; x < 31; x += 1.7) k.box(0.12, 0.18, 0.12, x, 0.08, 5.8, C.dark);
+    const cars = [0xf4f5f6, 0x2b3440, 0x8a95a1, 0x7a2f2a, 0x2f4f78];
+    const park = (x0: number, z: number, n: number) => { for (let i = 0; i < n; i++) if (r() > 0.22) { const c = cars[Math.floor(r() * 5)], x = x0 + i * 0.42; k.box(0.24, 0.13, 0.54, x, 0.07, z, c).box(0.21, 0.11, 0.3, x, 0.19, z - 0.03, C.dark); } };
+    park(-27, 1.2, 14); park(-17.6, 1.2, 14); park(-24.6, -9.6, 14); park(24.8, -5.2, 13); park(7.2, -10.4, 16);
     this.scene.add(k.mesh(this.solid));
+  }
+
+  /** Company logos, one shared picture for every sign. */
+  private signage() {
+    const c = document.createElement('canvas'); c.width = 1280; c.height = 800;
+    const g = c.getContext('2d')!; g.fillStyle = '#fff'; g.fillRect(0, 0, 1280, 800);
+    this.signs = new THREE.CanvasTexture(c); this.signs.colorSpace = THREE.SRGBColorSpace; this.signs.anisotropy = 8;
+    this.signMat = new THREE.MeshBasicMaterial({ map: this.signs });
+    const img = new Image();
+    img.onload = () => {
+      if (this.gone) return;
+      g.drawImage(img, 0, 0); g.fillStyle = '#0B2D63'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '700 43px Sora, Arial, sans-serif';
+      for (const [cell, name] of Object.entries(LETTERED)) g.fillText(name, (+cell % 4) * 320 + 160, Math.floor(+cell / 4) * 200 + 100, 292);
+      this.signs.needsUpdate = true; this.wake();
+    };
+    img.src = 'assets/media/platform-signs.webp';
+    const boards = new Kit(), faces: THREE.BufferGeometry[] = [];
+    for (const [cell, at, w] of SIGNS) {
+      const h = w * 0.625;
+      boards.box(w + 0.14, h + 0.14, 0.1, at[0], at[1] - h / 2 - 0.07, at[2] - 0.07, C.slate);
+      for (const x of [-0.36, 0.36]) boards.box(0.09, 0.6, 0.09, at[0] + x * w, at[1] - h / 2 - 0.6, at[2] - 0.1, C.slate);
+      faces.push(this.face(cell, w).translate(...at));
+    }
+    this.scene.add(boards.mesh(this.solid), new THREE.Mesh(mergeGeometries(faces), this.signMat));
+  }
+  private face(cell: number, w: number) {
+    const g = new THREE.PlaneGeometry(w, w * 0.625), uv = g.attributes.uv, x = cell % 4, y = Math.floor(cell / 4);
+    for (let i = 0; i < 4; i++) uv.setXY(i, (x + uv.getX(i)) / 4, 1 - (y + 1 - uv.getY(i)) / 4);
+    return g;
   }
 
   private districts() {
     const k = new Kit();
     const windows = (x: number, z: number, w: number, d: number, floors: number, y0 = 0.35, colour = C.glass) => {
-      for (let f = 0; f < floors; f++) k.box(w + 0.06, 0.4, d - 0.5, x, y0 + f * 0.85, z, colour).box(w - 0.5, 0.4, d + 0.06, x, y0 + f * 0.85, z, colour);
+      for (let f = 0; f < floors; f++) {
+        const y = y0 + f * 0.85;
+        k.box(w + 0.06, 0.52, d - 0.4, x, y, z, colour).box(w - 0.4, 0.52, d + 0.06, x, y, z, colour);
+        for (let m = -w / 2 + 0.5; m < w / 2 - 0.3; m += 0.42) k.box(0.05, 0.52, d + 0.1, x + m, y, z, C.wall);
+        for (let m = -d / 2 + 0.5; m < d / 2 - 0.3; m += 0.42) k.box(w + 0.1, 0.52, 0.05, x, y, z + m, C.wall);
+      }
     };
+    /** Cooling units and skylights on a flat roof. */
+    const plant = (x: number, y: number, z: number, n: number, step = 1.3) => { for (let i = 0; i < n; i++) k.box(0.62, 0.26, 0.5, x + i * step, y, z, C.steel).box(0.4, 0.08, 0.34, x + i * step, y + 0.26, z, C.slate); };
     // exporter: a factory with a saw-tooth roof
     k.box(9, 2, 5.4, -21, 0, -13.5, C.wall).box(9.2, 0.18, 5.6, -21, 2, -13.5, C.roof);
     for (let i = 0; i < 4; i++) {
       const s = new THREE.Shape([new THREE.Vector2(-1, 0), new THREE.Vector2(1, 0), new THREE.Vector2(1, 0.9)]);
-      k.add(new THREE.ExtrudeGeometry(s, { depth: 5.2, bevelEnabled: false }), i % 2 ? C.cyan : C.blue, -24.1 + i * 2.1, 2.16, -16.1);
+      k.add(new THREE.ExtrudeGeometry(s, { depth: 5.2, bevelEnabled: false }), i % 2 ? C.roof : C.steel, -24.1 + i * 2.1, 2.16, -16.1);
     }
     k.tube(0.32, 4.6, -26.6, 2.3, -14.6, C.wall).tube(0.34, 0.5, -26.6, 4.3, -14.6, C.coral);
     for (let i = 0; i < 4; i++) k.box(1.1, 1.1, 0.1, -24 + i * 2, 0, -10.78, C.navy);
     // warehouse and distribution centre
-    k.box(8.6, 2.1, 4.8, -21, 0, 4.5, C.wall).box(8.9, 0.22, 5.1, -21, 2.1, 4.5, C.blue).box(8.62, 0.4, 4.82, -21, 1.5, 4.5, C.cyan);
-    for (let i = 0; i < 4; i++) k.box(1.2, 1.15, 0.12, -24 + i * 2, 0, 6.92, C.navy).box(1.35, 0.12, 0.5, -24 + i * 2, 1.2, 7.05, C.yellow);
+    k.box(8.6, 2.1, 4.8, -21, 0, 4.5, C.wall).box(8.9, 0.22, 5.1, -21, 2.1, 4.5, C.roof).box(8.62, 0.3, 4.82, -21, 1.6, 4.5, C.blue); plant(-24, 2.32, 3.2, 5, 1.5);
+    for (let i = 0; i < 4; i++) k.box(1.2, 1.15, 0.12, -24 + i * 2, 0, 6.92, C.navy).box(1.35, 0.12, 0.5, -24 + i * 2, 1.2, 7.05, C.slate);
     k.box(9.4, 0.04, 2.6, -21, 0, 8.4, C.yard);
     // freight forwarder
-    k.box(4.4, 3.5, 3.4, -13.5, 0, 4.5, C.wall); windows(-13.5, 4.5, 4.4, 3.4, 4); k.box(4.7, 0.2, 3.7, -13.5, 3.5, 4.5, C.navy).box(1.4, 0.5, 1, -13.9, 3.7, 4.2, C.roof);
+    k.box(4.4, 3.5, 3.4, -13.5, 0, 4.5, C.wall); windows(-13.5, 4.5, 4.4, 3.4, 4); k.box(4.7, 0.2, 3.7, -13.5, 3.5, 4.5, C.navy).box(1.4, 0.5, 1, -13.9, 3.7, 4.2, C.roof); plant(-12.6, 3.7, 3.7, 2, 0.8);
     k.box(1.2, 0.8, 0.1, -13.5, 0, 6.22, C.yellow).box(5.6, 0.04, 5, -13.5, 0, 4.7, C.yard);
     // finance and insurance
-    k.box(2.8, 5.2, 2.8, -13.6, 0, -14, C.wall); windows(-13.6, -14, 2.8, 2.8, 6); k.box(3, 0.2, 3, -13.6, 5.2, -14, C.cyan);
-    k.box(2.6, 3.6, 3, -10.4, 0, -12.6, C.blue); windows(-10.4, -12.6, 2.6, 3, 4, 0.35, 0xbfe3f5); k.box(2.8, 0.18, 3.2, -10.4, 3.6, -12.6, C.navy);
+    k.box(2.8, 5.2, 2.8, -13.6, 0, -14, C.wall); windows(-13.6, -14, 2.8, 2.8, 6); k.box(3, 0.2, 3, -13.6, 5.2, -14, C.slate);
+    k.box(2.6, 3.6, 3, -10.4, 0, -12.6, C.slate); windows(-10.4, -12.6, 2.6, 3, 4, 0.35, 0xbfe3f5); k.box(2.8, 0.18, 3.2, -10.4, 3.6, -12.6, C.navy);
     // customs, with its gate over the road
-    k.box(3.6, 1.7, 2.4, 1.6, 0, -3.7, C.wall); windows(1.6, -3.7, 3.6, 2.4, 2, 0.3); k.box(3.9, 0.2, 2.7, 1.6, 1.7, -3.7, C.coral);
+    k.box(3.6, 1.7, 2.4, 1.6, 0, -3.7, C.wall); windows(1.6, -3.7, 3.6, 2.4, 2, 0.3); k.box(3.9, 0.2, 2.7, 1.6, 1.7, -3.7, C.slate);
     k.box(0.2, 1.8, 0.2, 5, 0, 0.3, C.navy).box(0.2, 1.8, 0.2, 5, 0, -2.3, C.navy).box(0.5, 0.24, 3, 5, 1.7, -1, C.navy);
     // air cargo terminal and tower
-    k.box(8, 1.7, 2.6, 11, 0, -12.6, C.wall).box(8.3, 0.2, 2.9, 11, 1.7, -12.6, C.cyan);
+    k.box(8, 1.7, 2.6, 11, 0, -12.6, C.wall).box(8.3, 0.2, 2.9, 11, 1.7, -12.6, C.roof).box(8.04, 0.22, 2.64, 11, 1.3, -12.6, C.cyan); plant(8, 1.9, -13.2, 5, 1.5);
     for (let i = 0; i < 4; i++) k.box(1.3, 1, 0.1, 8 + i * 2, 0, -13.92, C.navy).box(1.3, 1, 0.1, 8 + i * 2, 0, -11.28, C.navy);
     k.tube(0.4, 3.6, 17.4, 1.8, -12.6, C.wall, 'y', 0.3).tube(0.55, 0.7, 17.4, 3.9, -12.6, C.glass, 'y', 0.8).tube(0.8, 0.14, 17.4, 4.3, -12.6, C.navy);
     for (let i = 0; i < 4; i++) k.box(0.7, 0.6, 0.7, 13.6 + i * 0.95, 0.06, -14.6, i % 2 ? C.steel : C.white);
     // rail terminal: gantry and stacks
-    for (const x of [5.6, 9.4]) for (const z of [-4.7, -9]) k.box(0.2, 3, 0.2, x, 0, z, C.yellow);
-    for (const x of [5.6, 9.4]) k.box(0.26, 0.3, 5, x, 3, -6.85, C.yellow);
-    k.box(4, 0.24, 0.3, 7.5, 3, -4.7, C.yellow).box(4, 0.24, 0.3, 7.5, 3, -9, C.yellow).box(4, 0.2, 0.6, 7.5, 3.1, -6.8, C.navy);
+    for (const x of [5.6, 9.4]) for (const z of [-4.7, -9]) k.box(0.2, 3, 0.2, x, 0, z, C.crane);
+    for (const x of [5.6, 9.4]) k.box(0.26, 0.3, 5, x, 3, -6.85, C.crane);
+    k.box(4, 0.24, 0.3, 7.5, 3, -4.7, C.crane).box(4, 0.24, 0.3, 7.5, 3, -9, C.crane).box(4, 0.2, 0.6, 7.5, 3.1, -6.8, C.navy);
     // inland terminal on the river
-    k.box(4.2, 0.05, 6, -0.6, 0, -16.6, C.yard).box(0.3, 2.6, 0.3, -2.2, 0, -14.4, C.cyan).box(4.6, 0.24, 0.3, -3.6, 2.6, -14.4, C.cyan).box(0.9, 0.7, 0.7, -2.2, 2.1, -14.4, C.navy);
-    k.box(2.4, 1.2, 1.8, 1, 0, -18.6, C.wall).box(2.6, 0.16, 2, 1, 1.2, -18.6, C.cyan);
+    k.box(4.2, 0.05, 6, -0.6, 0, -16.6, C.yard).box(0.3, 2.6, 0.3, -2.2, 0, -14.4, C.crane).box(4.6, 0.24, 0.3, -3.6, 2.6, -14.4, C.crane).box(0.9, 0.7, 0.7, -2.2, 2.1, -14.4, C.navy);
+    k.box(2.4, 1.2, 1.8, 1, 0, -18.6, C.wall).box(2.6, 0.16, 2, 1, 1.2, -18.6, C.slate);
+    // shipping line office, consolidator and bulk silos beside the port
+    k.box(4.2, 2.3, 2.4, 27.4, 0, -4, C.wall); windows(27.4, -4, 4.2, 2.4, 2, 0.45); k.box(4.4, 0.18, 2.6, 27.4, 2.3, -4, C.navy);
+    k.box(4.4, 1.9, 2.4, 15.6, 0, -4, C.wall).box(4.6, 0.18, 2.6, 15.6, 1.9, -4, C.slate); for (let i = 0; i < 3; i++) k.box(0.95, 1.1, 0.1, 14.3 + i * 1.3, 0, -2.78, C.slate);
+    for (let i = 0; i < 3; i++) k.tube(0.78, 2.5, 20 + i * 1.6, 1.25, -4.2, C.wall).tube(0.78, 0.4, 20 + i * 1.6, 2.7, -4.2, C.steel, 'y', 0.2);
     this.scene.add(k.mesh(this.solid));
 
     // stacked containers across the terminals
@@ -236,8 +292,7 @@ export class World {
     for (let bx = 0; bx < 6; bx++) for (let bz = 0; bz < 3; bz++) { const top = 1 + Math.floor(r() * 3); for (let y = 0; y < top; y++) spots.push([12.2 + bx * 2.75, y * 0.66, -0 + 0.1 + bz * 0.72 + 0.2, r()]); }
     for (let bx = 0; bx < 3; bx++) for (let y = 0; y < 1 + (bx % 2); y++) spots.push([11.6 + bx * 2.7, y * 0.66, -9.4, r()]);
     for (let i = 0; i < 4; i++) spots.push([-0.6, (i % 2) * 0.66, -15.6 + Math.floor(i / 2) * 0.8, r()]);
-    const tones = [C.blue, C.navy, C.cyan, C.yellow, C.coral, 0xdfe7ef, C.blue];
-    this.scene.add(this.stack(spots.map(([x, y, z, c]) => [x, y, z, tones[Math.floor(c * tones.length)]])));
+    this.scene.add(this.stack(spots.map(([x, y, z, c]) => [x, y, z, TONES[Math.floor(c * TONES.length)]])));
   }
 
   /** Plain containers, one instance each. */
@@ -253,7 +308,7 @@ export class World {
 
   private port() {
     const crane = (x: number) => {
-      const k = new Kit(), y = C.yellow;
+      const k = new Kit(), y = C.crane;
       for (const dx of [-1.5, 1.5]) for (const z of [2.3, 5.2]) k.box(0.24, 6.2, 0.24, x + dx, 0, z, y);
       for (const dx of [-1.5, 1.5]) k.box(0.2, 0.22, 3, x + dx, 2.4, 3.75, y).box(0.22, 0.26, 3.1, x + dx, 6, 3.75, y);
       for (const z of [2.3, 5.2]) k.box(3.2, 0.24, 0.24, x, 6, z, y).box(3.2, 0.2, 0.2, x, 0.1, z, C.navy);
@@ -273,21 +328,22 @@ export class World {
     // ship
     const outline = (s: number) => { const p = new THREE.Shape(); p.moveTo(-10 * s, -1.75); p.lineTo(7.4, -1.75); p.quadraticCurveTo(10 * s, -1.3, 11.3 * s, 0); p.quadraticCurveTo(10 * s, 1.3, 7.4, 1.75); p.lineTo(-10 * s, 1.75); return p; };
     const slab = (s: number, h: number, y: number, colour: number, k: Kit) => { const g = new THREE.ExtrudeGeometry(outline(s), { depth: h, bevelEnabled: false, curveSegments: 10 }); g.rotateX(-Math.PI / 2); k.add(g, colour, 0, y, 0); };
-    const k = new Kit(); slab(0.97, 0.5, -0.8, C.coral, k); slab(1, 1.5, -0.32, C.blue, k); slab(1.004, 0.1, 1.12, C.white, k);
-    k.box(1.7, 3.7, 2.9, -8.2, 1.1, 0, C.wall).box(1.9, 0.5, 3.5, -8.2, 4.3, 0, C.wall).box(1.94, 0.24, 3.3, -8.2, 4.42, 0, C.navy).box(0.8, 1.4, 0.9, -9.4, 1.1, 0, C.cyan).box(0.1, 1.1, 0.1, -8.2, 4.8, 0, C.navy);
+    const k = new Kit(); slab(0.97, 0.5, -0.8, C.brick, k); slab(1, 1.5, -0.32, 0x173a63, k); slab(1.004, 0.1, 1.12, C.white, k);
+    k.box(1.7, 3.7, 2.9, -8.2, 1.1, 0, C.wall).box(1.9, 0.5, 3.5, -8.2, 4.3, 0, C.wall).box(1.94, 0.24, 3.3, -8.2, 4.42, 0, C.navy).box(0.8, 1.4, 0.9, -9.4, 1.1, 0, C.navy).box(0.1, 1.1, 0.1, -8.2, 4.8, 0, C.navy);
     for (let f = 0; f < 3; f++) k.box(1.74, 0.24, 2.5, -8.2, 1.7 + f * 0.8, 0, C.glass);
     k.box(0.12, 1.2, 0.12, 9.4, 1.1, 0, C.wall);
     this.ship = new THREE.Group();
     const hull = k.mesh(this.solid); this.ship.add(hull);
-    const items: [number, number, number, number][] = [], tones = [C.navy, C.cyan, C.yellow, C.coral, 0xdfe7ef, C.blue, 0x3f6fb5];
+    const items: [number, number, number, number][] = [];
     let seed = 5; const r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
     for (let i = 0; i < 6; i++) for (let row = 0; row < 5; row++) for (let t = 0; t < 2 + (i > 0 && i < 5 ? 1 : 0); t++) {
       if (i === 2 && t === 2) continue; // the row kept for the PVL container
-      items.push([-5.95 + i * 2.55 - 0, 1.1 + t * 0.66, (row - 2) * 0.62, tones[Math.floor(r() * tones.length)]]);
+      items.push([-5.95 + i * 2.55 - 0, 1.1 + t * 0.66, (row - 2) * 0.62, TONES[Math.floor(r() * TONES.length)]]);
     }
     this.ship.add(this.stack(items));
     const name = this.text('SDG LINES', 1024, 160, '#ffffff');
     for (const s of [1, -1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(5.8, 0.9), name); m.position.set(0.4, 0.42, s * 1.765); if (s < 0) m.rotation.y = Math.PI; this.ship.add(m); }
+    const mark = new THREE.Mesh(this.face(11, 1.5), this.signMat); mark.position.set(-8.2, 3.9, 1.8); this.ship.add(mark);
     this.ship.position.set(14.55, 0, 8.2);
     this.scene.add(this.ship);
   }
@@ -308,20 +364,22 @@ export class World {
 
   private vehicles() {
     this.truck = this.lorry(C.yellow); this.scene.add(this.truck);
-    for (const [c, load] of [[C.cyan, C.blue], [C.white, C.coral]]) {
+    for (const [c, load] of [[0x2f4f78, 0x7d8894], [C.white, 0x9f4231]]) {
       const g = new THREE.Group(); g.add(this.lorry(c)); g.add(this.stack([[0, ON_TRUCK, 0, load]])); this.traffic.push(g); this.scene.add(g);
     }
     // train: one engine and six wagons
-    const engine = new Kit().box(2.7, 0.95, 0.68, 0, 0.2, 0, C.coral).box(2.74, 0.2, 0.7, 0, 0.5, 0, C.white).box(0.4, 0.34, 0.6, 1.2, 0.8, 0, C.glass).box(2.5, 0.12, 0.5, 0, 0.1, 0, C.dark).mesh(this.solid);
+    const engine = new Kit().box(2.7, 0.95, 0.68, 0, 0.2, 0, 0x2f8a4c).box(0.4, 0.34, 0.6, 1.2, 0.8, 0, C.glass).box(2.5, 0.12, 0.5, 0, 0.1, 0, C.dark).mesh(this.solid);
+    const line = this.text('SDG Railway', 1024, 160, '#ffffff');
+    for (const s of [1, -1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(2.3, 0.36), line); m.position.set(-0.12, 0.66, s * 0.352); if (s < 0) m.rotation.y = Math.PI; engine.add(m); }
     this.train.push(engine);
-    for (let i = 0; i < 6; i++) { const g = new THREE.Group(); g.add(new Kit().box(2.6, 0.14, 0.56, 0, 0.24, 0, C.dark).box(0.5, 0.14, 0.5, -0.9, 0.1, 0, 0x1b2a40).box(0.5, 0.14, 0.5, 0.9, 0.1, 0, 0x1b2a40).mesh(this.solid)); g.add(this.stack([[0, 0.38, 0, [C.blue, C.yellow, C.cyan, C.navy, 0xdfe7ef, C.blue][i]]])); this.train.push(g); }
+    for (let i = 0; i < 6; i++) { const g = new THREE.Group(); g.add(new Kit().box(2.6, 0.14, 0.56, 0, 0.24, 0, C.dark).box(0.5, 0.14, 0.5, -0.9, 0.1, 0, 0x1b2a40).box(0.5, 0.14, 0.5, 0.9, 0.1, 0, 0x1b2a40).mesh(this.solid)); g.add(this.stack([[0, 0.38, 0, TONES[i]]])); this.train.push(g); }
     this.train.forEach((o) => this.scene.add(o));
     // barge
     this.barge = new THREE.Group();
     const s = new THREE.Shape(); s.moveTo(-1, -3.4); s.lineTo(1, -3.4); s.lineTo(1, 2.8); s.quadraticCurveTo(0.8, 3.9, 0, 4); s.quadraticCurveTo(-0.8, 3.9, -1, 2.8);
     const hull = new THREE.ExtrudeGeometry(s, { depth: 0.6, bevelEnabled: false }); hull.rotateX(-Math.PI / 2);
     this.barge.add(new Kit().add(hull, C.navy, 0, -0.4, 0).box(1.7, 0.8, 0.9, 0, 0.2, 2.8, C.wall).box(1.74, 0.24, 0.94, 0, 0.6, 2.8, C.glass).mesh(this.solid));
-    const cargo = this.stack([[-1.3, 0.22, -0.33, C.yellow], [1.2, 0.22, -0.33, C.cyan], [-1.3, 0.22, 0.33, C.coral], [1.2, 0.22, 0.33, 0xdfe7ef], [0, 0.88, 0, C.blue]]);
+    const cargo = this.stack([[-1.3, 0.22, -0.33, TONES[0]], [1.2, 0.22, -0.33, TONES[1]], [-1.3, 0.22, 0.33, TONES[2]], [1.2, 0.22, 0.33, TONES[4]], [0, 0.88, 0, TONES[3]]]);
     cargo.rotation.y = Math.PI / 2; cargo.position.z = -0.8; this.barge.add(cargo); this.scene.add(this.barge);
     // cargo aircraft, nose towards +x
     const k = new Kit().tube(0.42, 4.2, 0, 0.75, 0, C.white, 'x');
@@ -332,7 +390,9 @@ export class World {
     for (const z of [-1.2, 1.2]) k.tube(0.17, 0.6, 0.25, 0.42, z, C.navy, 'x');
     const fin = new THREE.ExtrudeGeometry(new THREE.Shape([new THREE.Vector2(0.5, 0), new THREE.Vector2(-0.5, 0), new THREE.Vector2(-0.8, 1.2), new THREE.Vector2(-0.35, 1.2)]), { depth: 0.08, bevelEnabled: false });
     k.add(fin, C.cyan, -2.6, 1, -0.04).box(0.6, 0.06, 2, -2.9, 0.95, 0, C.steel).box(3.6, 0.12, 0.86, 0, 0.72, 0, C.cyan);
-    this.plane = k.mesh(this.solid); this.scene.add(this.plane);
+    this.plane = k.mesh(this.solid);
+    const livery = this.text('SDG Airlines', 1024, 160, '#0B2D63');
+    for (const s of [1, -1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(2.5, 0.39), livery); m.position.set(0.5, 0.98, s * 0.4); m.rotation.set(-s * 0.5, 0, 0); if (s < 0) m.rotation.set(0.5, Math.PI, 0); this.plane.add(m); } this.scene.add(this.plane);
   }
 
   private container() {
@@ -418,6 +478,7 @@ export class World {
   private tick = (now: number) => {
     this.frame = 0;
     if (!this.visible || this.gone) return;
+    if (this.opts.small && now - this.last < 30) { this.frame = requestAnimationFrame(this.tick); return; }
     const dt = Math.min(0.1, (now - this.last) / 1000); this.last = now;
     // Settle for less detail on slow devices.
     if (++this.count > 20) { this.slow = now && dt > 0.045 ? this.slow + 1 : Math.max(0, this.slow - 1); if (this.slow > 40) { this.slow = -1e6; this.renderer.setPixelRatio(1); this.renderer.setSize(this.w, this.h, false); this.renderer.shadowMap.enabled = false; this.solid.needsUpdate = true; } }

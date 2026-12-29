@@ -9,6 +9,7 @@ const footer = read('app/partials/footer.html').trim();
 const tour = JSON.parse(read('app/src/data/journey.json'));
 const modules = JSON.parse(read('app/src/data/modules.json'));
 
+const traders = JSON.parse(read('app/src/data/traders.json'));
 const list = (items) => `<ul>${items.map(([a, b]) => `<li><b>${a.replace(/&/g, '&amp;')}.</b> ${b.replace(/&/g, '&amp;')}</li>`).join('')}</ul>`;
 const more = {
   role: list(tour.roles.map((r) => [r.name, `${r.does} ${r.affects}`])), plan: list(tour.modes.map((m) => [`${m.name}, ${m.company}`, m.text])),
@@ -37,7 +38,10 @@ const esc = (s) => s.replace(/&/g, '&amp;');
 const companies = `<ul class="co-plain">
 ${JSON.parse(read('app/src/data/companies.json')).map((c) => `<li><b>${esc(c.name)}</b> ${c.sector}. ${c.does}</li>`).join('\n')}
 </ul>`;
-const blocks = { companies, family: read('app/partials/family.html').trim(), voices: read('app/partials/voices.html').trim(), news: read('app/partials/news.html').trim(), network, journey, modules: moduleTable, countries: countryOptions };
+const customers = `<ul class="traders">
+${traders.map((t) => `<li><img src="assets/media/companies/${t.id}.webp" alt="${t.name}" width="${t.w}" height="${t.h}" loading="lazy"></li>`).join('\n')}
+</ul>`;
+const blocks = { companies, customers, family: read('app/partials/family.html').trim(), voices: read('app/partials/voices.html').trim(), news: read('app/partials/news.html').trim(), network, journey, modules: moduleTable, countries: countryOptions };
 let changed = 0;
 for (const file of fs.readdirSync('.').filter((f) => f.endsWith('.html'))) {
   const before = read(file);
