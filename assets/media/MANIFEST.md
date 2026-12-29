@@ -31,3 +31,6 @@ They illustrate ports in general. They do not show Barcelona, and no carrier or 
 | `companies/playforwarding.webp`, `companies/fine-*`, `companies/play-chemicals.webp` and the other trading companies | Playforwarding website and the logo folder of Escola Europea | Escola Europea | Own marks of simulated companies | 2026-12-29 | Margins trimmed, converted |
 | `platform-signs.webp` | The logos in `companies/*` | Port Virtual Lab | Own material | 2026-12-29 | Joined in one file for the 3D scene |
 | `chiron-teachers.webp` | Photograph supplied by Escola Europea | Escola Europea | Own material, supplied for this website | 2026-12-29 | Resized and converted |
+| New marks in `companies/*` and symbols in `companies/icons/*` | https://www.pvl.one/virtual-port-community | Escola Europea | Own marks of simulated companies | 2026-12-29 | Trimmed; icons show only the symbol |
+| `case/certificate-of-origin`, `case/phytosanitary`, `case/bill-of-lading`, `case/packing-list-ff` | Made for this website from the layout of the PVL case studies | Port Virtual Lab | Own material, fictional data, marked as training specimens | 2026-12-29 | None |
+| `screens/click-cargo.webp` | Click & Cargo simulator, supplied by Escola Europea | Click & Cargo | Supplied for this website | 2026-12-29 | User name and password fields emptied |

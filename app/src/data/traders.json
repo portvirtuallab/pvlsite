@@ -1,74 +1,18 @@
 [
- {
-  "id": "fine-pharma",
-  "name": "Play Fine Pharma",
-  "w": 186,
-  "h": 199
- },
- {
-  "id": "fine-fruits",
-  "name": "Fine Fruits",
-  "w": 204,
-  "h": 200
- },
- {
-  "id": "agro-trading",
-  "name": "Agro Trading",
-  "w": 199,
-  "h": 200
- },
- {
-  "id": "fine-cars",
-  "name": "Fine Cars",
-  "w": 237,
-  "h": 200
- },
- {
-  "id": "fine-clothing",
-  "name": "Fine Clothing",
-  "w": 195,
-  "h": 200
- },
- {
-  "id": "knitting-play",
-  "name": "Knitting Play",
-  "w": 201,
-  "h": 200
- },
- {
-  "id": "machine-tools",
-  "name": "Machine Tools",
-  "w": 240,
-  "h": 200
- },
- {
-  "id": "play-chemicals",
-  "name": "Play Chemicals",
-  "w": 260,
-  "h": 178
- },
- {
-  "id": "building-materials",
-  "name": "Eco-friendly Building Materials",
-  "w": 167,
-  "h": 169
- },
- {
-  "id": "retail-technologies",
-  "name": "Retail Technologies",
-  "w": 165,
-  "h": 180
- },
- {
-  "id": "natural",
-  "name": "Natural",
-  "w": 122,
-  "h": 125
- },
- {
-  "id": "trading-corporation",
-  "name": "Trading Corporation",
-  "w": 260,
-  "h": 196
- }
+  {"id":"fine-fruits","name":"Fruits and vegetables","w":204,"h":200},
+  {"id":"agro-trading","name":"Agri-food","w":199,"h":200},
+  {"id":"fine-pharma","name":"Pharma","w":186,"h":199},
+  {"id":"health","name":"Health","w":198,"h":200},
+  {"id":"natural","name":"Beauty and cosmetics","w":122,"h":125},
+  {"id":"play-chemicals","name":"Chemicals","w":260,"h":178},
+  {"id":"fine-cars","name":"Automotive","w":237,"h":200},
+  {"id":"machine-tools","name":"Machine tools","w":240,"h":200},
+  {"id":"machinery","name":"Machinery and equipment","w":200,"h":168},
+  {"id":"building-materials","name":"Building materials","w":167,"h":169},
+  {"id":"fine-clothing","name":"Fashion and clothing","w":195,"h":200},
+  {"id":"knitting-play","name":"Knitwear and textiles","w":201,"h":200},
+  {"id":"opi-computers","name":"Computers","w":163,"h":90},
+  {"id":"retail-technologies","name":"Retail","w":165,"h":180},
+  {"id":"optics","name":"Optics","w":176,"h":97},
+  {"id":"trading-corporation","name":"General trade","w":260,"h":196}
 ]

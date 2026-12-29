@@ -39,7 +39,7 @@ const companies = `<ul class="co-plain">
 ${JSON.parse(read('app/src/data/companies.json')).map((c) => `<li><b>${esc(c.name)}</b> ${c.sector}. ${c.does}</li>`).join('\n')}
 </ul>`;
 const customers = `<ul class="traders">
-${traders.map((t) => `<li><img src="assets/media/companies/${t.id}.webp" alt="${t.name}" width="${t.w}" height="${t.h}" loading="lazy"></li>`).join('\n')}
+${traders.map((t) => `<li><img src="assets/media/companies/${t.id}.webp" alt="" width="${t.w}" height="${t.h}" loading="lazy"><span>${t.name}</span></li>`).join('\n')}
 </ul>`;
 const blocks = { companies, customers, family: read('app/partials/family.html').trim(), voices: read('app/partials/voices.html').trim(), news: read('app/partials/news.html').trim(), network, journey, modules: moduleTable, countries: countryOptions };
 let changed = 0;
