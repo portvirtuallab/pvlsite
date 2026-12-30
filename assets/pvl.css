@@ -1781,7 +1781,7 @@ span#operational-flow { position: absolute; top: 0; }
 @media (prefers-reduced-motion: reduce) { .case-pile img { transition: none; } }
 
 /* Platform hero: text and a real class side by side */
-.lab-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; padding-top: clamp(32px, 4vw, 56px); padding-bottom: clamp(28px, 3vw, 44px); }
-.lab-photo { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 22px; }
+.lab-hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; padding-top: clamp(32px, 4vw, 56px); padding-bottom: clamp(28px, 3vw, 44px); }
+.lab-photo { display: block; width: 100%; height: auto; max-width: 560px; aspect-ratio: 900 / 860; object-fit: cover; border-radius: 22px; justify-self: end; }
 .lab-hero + .journey { padding-top: clamp(28px, 3vw, 44px); }
-@media (max-width: 900px) { .lab-hero { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 900px) { .lab-hero { grid-template-columns: minmax(0, 1fr); } .lab-photo { justify-self: start; } }

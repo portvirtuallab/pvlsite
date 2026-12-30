@@ -12,6 +12,7 @@ They illustrate ports in general. They do not show Barcelona, and no carrier or 
 | `logos/net-*` | Member list in `assets/network-data.js` | Each institution | Trademark of each institution, use confirmed by Escola Europea | 2026-12-23 | Margins trimmed, converted |
 | `family/*` | Escola Europea, own logos | Escola Europea | Own material | 2026-12-23 | Margins trimmed |
 | `learner-gmlse`, `case-study*`, `talent-2026`, `flash-madrid`, `arete-sculpture` | Published news on escolaeuropea.eu | Escola Europea and partners | Web use confirmed by Escola Europea | 2026-12-23 | Cropped, resized, converted |
+| `learner-pallet.webp` | https://escolaeuropea.eu/did-you-know/capital-follows-capability-elwyn-pitt-gmlse/ | GMLSe and Escola Europea | Web use confirmed by Escola Europea | 2026-12-30 | Cropped, converted |
 | `hero-students-*`, `hero-container-*`, `hero-future-*`, `social-preview.jpg` | Supplied by Escola Europea | Escola Europea | Digital illustrations, not photographs of real people or places | 2026-12-23 | Resized, converted |
 | `course-*` | Supplied by Escola Europea, PVL courses | Escola Europea | Web use requested by Escola Europea | 2026-12-23 | Cropped, resized, converted |
 | `marisa-clavero.webp` | https://escolaeuropea.eu/wp-content/uploads/2025/05/Entrega-Arete_MarisaClavero.jpg | Escola Europea | Web use requested by Escola Europea | 2026-12-23 | Cropped, resized, converted |
