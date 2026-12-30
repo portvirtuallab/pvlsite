@@ -1835,3 +1835,4 @@ span#operational-flow { position: absolute; top: 0; }
 .pro-card dt { font-size: 14px; color: #55657a; } .pro-card dd { margin: 2px 0 0; font-weight: 600; color: var(--navy); }
 .pro-card .btn { margin-top: 0; } .pro-card [data-until-empty] .btn { margin-top: 22px; }
 @media (max-width: 480px) { .pro-card dl { grid-template-columns: 1fr; } .pro-card .btn, .solo .btn { width: 100%; justify-content: center; } }
+@media (min-width: 901px) { .course--wide { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); } }
