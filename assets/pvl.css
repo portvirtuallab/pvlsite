@@ -1820,3 +1820,18 @@ span#operational-flow { position: absolute; top: 0; }
   .addons { grid-template-columns: repeat(2, minmax(0, 1fr)); } .path { grid-template-columns: 1fr 1fr; } .path li::after { display: none; } .invest { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 620px) { .path, .qa { grid-template-columns: minmax(0, 1fr); } .path { gap: 26px; } .path li { padding: 2px 0 0 62px; } .fmt article { padding: 22px 20px; } .addons li { padding: 18px 16px; font-size: 15px; } }
+
+/* ---------- Open courses: individual registration ---------- */
+@media (min-width: 1081px) { .profile-picker { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.solo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px; margin-top: 28px; padding: 26px 30px; background: #FFF3DE; border-radius: var(--r-md); }
+.solo > div { flex: 1 1 420px; } .solo h2 { font-size: 24px; } .solo p { margin-top: 6px; line-height: 1.55; }
+.solo .btn { background: #fff; }
+.pro { gap: clamp(36px, 5vw, 72px); align-items: center; }
+.pro h2 { margin: 14px 0 18px; } .pro .lead { margin-bottom: 24px; color: var(--on-navy); } .pro .ticks li { font-size: 16px; color: var(--on-navy); }
+.pro-card { padding: clamp(24px, 3vw, 38px); color: var(--ink); background: #fff; border-radius: var(--r-md); }
+.section--deep .pro-card h3 { font-size: 27px; line-height: 1.2; color: var(--navy); } .pro-card p { margin-top: 12px; line-height: 1.6; }
+.pro-card .pro-tag { display: inline-block; margin: 0 0 14px; padding: 5px 12px; font-weight: 600; font-size: 14px; color: var(--navy); background: var(--yellow); border-radius: var(--r-xs); }
+.pro-card dl { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; margin: 22px 0 26px; padding-top: 20px; border-top: 1px solid var(--line); }
+.pro-card dt { font-size: 14px; color: #55657a; } .pro-card dd { margin: 2px 0 0; font-weight: 600; color: var(--navy); }
+.pro-card .btn { margin-top: 0; } .pro-card [data-until-empty] .btn { margin-top: 22px; }
+@media (max-width: 480px) { .pro-card dl { grid-template-columns: 1fr; } .pro-card .btn, .solo .btn { width: 100%; justify-content: center; } }
