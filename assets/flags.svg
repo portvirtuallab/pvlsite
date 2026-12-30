@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<symbol id="ES" viewBox="0 0 30 20"><path fill="#AA151B" d="M0 0h30v20H0z"/><path fill="#F1BF00" d="M0 5h30v10H0z"/></symbol>
+<symbol id="IT" viewBox="0 0 30 20"><path fill="#008C45" d="M0 0h10v20H0z"/><path fill="#F4F9FF" d="M10 0h10v20H10z"/><path fill="#CD212A" d="M20 0h10v20H20z"/></symbol>
+<symbol id="FR" viewBox="0 0 30 20"><path fill="#0055A4" d="M0 0h10v20H0z"/><path fill="#fff" d="M10 0h10v20H10z"/><path fill="#EF4135" d="M20 0h10v20H20z"/></symbol>
+<symbol id="RO" viewBox="0 0 30 20"><path fill="#002B7F" d="M0 0h10v20H0z"/><path fill="#FCD116" d="M10 0h10v20H10z"/><path fill="#CE1126" d="M20 0h10v20H20z"/></symbol>
+<symbol id="SN" viewBox="0 0 30 20"><path fill="#00853F" d="M0 0h10v20H0z"/><path fill="#FDEF42" d="M10 0h10v20H10z"/><path fill="#E31B23" d="M20 0h10v20H20z"/><path d="M15.00 6.40L17.12 12.91L11.58 8.89L18.42 8.89L12.88 12.91z" fill="#00853F" /></symbol>
+<symbol id="NL" viewBox="0 0 30 20"><path fill="#AE1C28" d="M0 0h30v6.700H0z"/><path fill="#fff" d="M0 6.700h30v6.600H0z"/><path fill="#21468B" d="M0 13.300h30V20H0z"/></symbol>
+<symbol id="EG" viewBox="0 0 30 20"><path fill="#CE1126" d="M0 0h30v6.700H0z"/><path fill="#fff" d="M0 6.700h30v6.600H0z"/><path fill="#000" d="M0 13.300h30V20H0z"/><path fill="#C09300" d="M15 7.200l1 1.200 2.200-.6-.7 3.400-1.500.6.6 1h-3.200l.6-1-1.500-.6-.7-3.400 2.200.6z"/></symbol>
+<symbol id="MA" viewBox="0 0 30 20"><path fill="#C1272D" d="M0 0h30v20H0z"/><path d="M15.00 5.20L18.06 14.61L10.05 8.79L19.95 8.79L11.94 14.61z" fill="none" stroke="#006233" stroke-width="1.100"/></symbol>
+<symbol id="PT" viewBox="0 0 30 20"><path fill="#DA291C" d="M0 0h30v20H0z"/><path fill="#046A38" d="M0 0h12v20H0z"/><circle cx="12" cy="10" r="4" fill="none" stroke="#FFE900" stroke-width="1.200"/><path fill="#fff" stroke="#DA291C" stroke-width=".8" d="M10 7.600h4v3q0 1.900-2 2.100-2-.2-2-2.100z"/></symbol>
+<symbol id="ZA" viewBox="0 0 30 20"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#E03C31" d="M0 0h30v6.700H14L4 0z"/><path fill="#001489" d="M0 20h30v-6.700H14L4 20z"/><path fill="none" stroke="#fff" stroke-width="6.700" d="M0 0l15 10L0 20M15 10h15"/><path fill="none" stroke="#007749" stroke-width="4" d="M0 0l15 10L0 20M15 10h15"/><path fill="#000" stroke="#FFB81C" stroke-width="1.300" d="M-1 4.300L7.700 10-1 15.700z"/></symbol>
+<symbol id="SA" viewBox="0 0 30 20"><path fill="#165D31" d="M0 0h30v20H0z"/><text x="15" y="10.500" text-anchor="middle" font-family="Arial,Tahoma,sans-serif" font-size="5" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#fff" direction="rtl">لا إله إلا الله محمد رسول الله</text><path d="M7 14.200h15.500M20.500 13.200v2" stroke="#fff" stroke-width=".9" fill="none"/></symbol>
+</svg>

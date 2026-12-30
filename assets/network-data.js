@@ -311,6 +311,7 @@ window.PVL_NETWORK = {
   "members": [
     {
       "name": "Ajuntament del Prat de Llobregat",
+      "note": "The city next to Barcelona’s port and airport. Its council helps residents find their way into work.",
       "short": "AdPdL",
       "city": "El Prat de Llobregat",
       "country": "Spain",
@@ -318,11 +319,12 @@ window.PVL_NETWORK = {
       "types": [
         "Occupational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/ejqiuimgwe/AJ._PRAT.png",
+      "logo": "assets/media/logos/dir-aj-prat.webp",
       "url": "https://www.elprat.cat/"
     },
     {
       "name": "Barcelona Activa",
+      "note": "Barcelona’s economic development agency. It helps people find a job and turn an idea into a business.",
       "short": "BA",
       "city": "Barcelona",
       "country": "Spain",
@@ -330,11 +332,12 @@ window.PVL_NETWORK = {
       "types": [
         "Occupational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/ghqfampqjw/BCN_ACTIVA.png",
+      "logo": "assets/media/logos/dir-bcn-activa.webp",
       "url": "https://www.barcelonactiva.cat/"
     },
     {
       "name": "Centre d’Estudis Politècnics",
+      "note": "Vocational training in Barcelona, with a lively calendar of events for its students.",
       "short": "CdP",
       "city": "Barcelona",
       "country": "Spain",
@@ -343,11 +346,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/qzmpyevkdn/POLITECNICS.png",
+      "logo": "assets/media/logos/dir-politecnics.webp",
       "url": "https://politecnics.barcelona/es/"
     },
     {
       "name": "eCAT Institut Lluïsa Cura",
+      "note": "A public institute open to the world, with international projects and close links to companies.",
       "short": "eILC",
       "city": "Barcelona",
       "country": "Spain",
@@ -356,11 +360,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/azlqkavrwp/LLUISA_CURA.png",
+      "logo": "assets/media/logos/dir-lluisa-cura.webp",
       "url": "https://www.lluisacura.cat/"
     },
     {
       "name": "FP Santurtzi LH",
+      "note": "An integrated vocational centre beside the Port of Bilbao, with courses in AI and additive manufacturing.",
       "short": "FSL",
       "city": "Santurtzi, Bizkaia",
       "country": "Spain",
@@ -369,11 +374,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/irhisfzaqs/SANTURTZI.png",
+      "logo": "assets/media/logos/dir-santurtzi.webp",
       "url": "https://www.fpsanturtzilh.eus/"
     },
     {
       "name": "Fondazione I.S.Y.L. — Italian Super Yacht Life",
+      "note": "Based in Viareggio, the heart of Tuscany’s yachting industry. It trains specialists for yachts and ports.",
       "short": "FIISY",
       "city": "Viareggio",
       "country": "Italy",
@@ -381,11 +387,12 @@ window.PVL_NETWORK = {
       "types": [
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/yqehhsttao/ISYL.png",
+      "logo": "assets/media/logos/dir-isyl.webp",
       "url": "https://www.isyl.it/"
     },
     {
       "name": "Fondazione ITS Academy La Spezia",
+      "note": "Two-year programmes after secondary school, closely linked to companies and to working life.",
       "short": "FIALS",
       "city": "La Spezia",
       "country": "Italy",
@@ -393,11 +400,12 @@ window.PVL_NETWORK = {
       "types": [
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/rhxjhmlhaj/ITS_LA_SPEZIA.png",
+      "logo": "assets/media/logos/dir-its-la-spezia.webp",
       "url": "https://www.itslaspezia.it/"
     },
     {
       "name": "GMLSe— Global Maritime Legal/Learning Solutions",
+      "note": "Trains customs and freight professionals in South Africa, and lets them make their mistakes in the simulation.",
       "short": "GGMLS",
       "city": "George and Benoni/Johannesburg",
       "country": "South Africa",
@@ -405,7 +413,7 @@ window.PVL_NETWORK = {
       "types": [
         "Professional Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/dznfwybaey/GMLSe.png",
+      "logo": "assets/media/logos/dir-gmlse.webp",
       "url": "https://gmls.co.za/",
       "locations": [
         "George",
@@ -414,6 +422,7 @@ window.PVL_NETWORK = {
     },
     {
       "name": "Centre López Vicuña",
+      "note": "A Barcelona school where students can go from baccalaureate to higher vocational training.",
       "short": "CLV",
       "city": "Barcelona",
       "country": "Spain",
@@ -422,11 +431,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/oaodculmwn/LOPEZZ_VICUNA.png",
+      "logo": "assets/media/logos/dir-lopezz-vicuna.webp",
       "url": "https://www.lopezvicu.info/es/"
     },
     {
       "name": "ILB — Institut de Logística de Barcelona",
+      "note": "A Barcelona institute dedicated to logistics. Its motto says it all: “Connected to change”.",
       "short": "IIdLd",
       "city": "Barcelona",
       "country": "Spain",
@@ -435,11 +445,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/uamotvagsm/ILB.png",
+      "logo": "assets/media/logos/dir-ilb.webp",
       "url": "https://agora.xtec.cat/ilb/"
     },
     {
       "name": "Institut Poblenou — ECAIB",
+      "note": "A dual vocational centre a few steps from Bogatell beach, focused on business, marketing and IT.",
       "short": "IPE",
       "city": "Barcelona",
       "country": "Spain",
@@ -448,11 +459,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/rnddangvjk/POBLENOU.png",
+      "logo": "assets/media/logos/dir-poblenou.webp",
       "url": "https://institutpoblenou.cat/"
     },
     {
       "name": "ITS Academy Fondazione G. Caboto",
+      "note": "An academy of technology for the sea. It trains people for shipping and the whole maritime economy.",
       "short": "IAFGC",
       "city": "Gaeta",
       "country": "Italy",
@@ -460,11 +472,12 @@ window.PVL_NETWORK = {
       "types": [
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/riksnzfysb/CABOTO.png",
+      "logo": "assets/media/logos/dir-caboto.webp",
       "url": "https://www.fondazionecaboto.it/"
     },
     {
       "name": "ITS Mobilità Sostenibile — Meccatronica Aerospazio Piemonte",
+      "note": "Where mobility meets aerospace: higher technical programmes recognised across Italy and Europe.",
       "short": "IMSMA",
       "city": "Turin",
       "country": "Italy",
@@ -472,11 +485,12 @@ window.PVL_NETWORK = {
       "types": [
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/qjscjinvjp/MOBILITA_SOSTENIBLE.png",
+      "logo": "assets/media/logos/dir-mobilita-sostenible.webp",
       "url": "https://www.its-aerospaziopiemonte.it/"
     },
     {
       "name": "Prat FP",
+      "note": "A hundred years of training new talent in Barcelona, with in-person higher vocational programmes.",
       "short": "PF",
       "city": "Barcelona",
       "country": "Spain",
@@ -484,11 +498,12 @@ window.PVL_NETWORK = {
       "types": [
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/szmijzgwxa/PRAT.png",
+      "logo": "assets/media/logos/dir-prat.webp",
       "url": "https://pratfp.com/es/inicio/"
     },
     {
       "name": "Saudi Logistics Academy",
+      "note": "Prepares national talent in logistics and supply chains, in line with Saudi Vision 2030.",
       "short": "SLA",
       "city": "Riyadh",
       "country": "Saudi Arabia",
@@ -496,11 +511,12 @@ window.PVL_NETWORK = {
       "types": [
         "Professional Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/islaachiay/SAUDI.png",
+      "logo": "assets/media/logos/dir-saudi.webp",
       "url": "https://sla.edu.sa/en"
     },
     {
       "name": "IFTL — Institut de Formation aux Métiers du Transport et de la Logistique",
+      "note": "Dedicated to careers in transport and logistics, with innovative teaching and the sector’s real needs in mind.",
       "short": "IIdFa",
       "city": "Nouaceur, Casablanca region",
       "country": "Morocco",
@@ -509,11 +525,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Professional Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/iiibshwjfl/IFTL.png",
+      "logo": "assets/media/logos/dir-iftl.webp",
       "url": "https://iftl.ma/"
     },
     {
       "name": "Sorbonne Université",
+      "note": "Arts and humanities, health, science and engineering, in the heart of Paris.",
       "short": "SU",
       "city": "Paris",
       "country": "France",
@@ -521,11 +538,12 @@ window.PVL_NETWORK = {
       "types": [
         "University Education"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/gqdrzgrdai/SORBONNE.png",
+      "logo": "assets/media/logos/dir-sorbonne.webp",
       "url": "https://www.sorbonne-universite.fr/"
     },
     {
       "name": "STC International",
+      "note": "Maritime and logistics know-how from Rotterdam, shared with learners around the world.",
       "short": "SI",
       "city": "Rotterdam",
       "country": "Netherlands",
@@ -533,11 +551,12 @@ window.PVL_NETWORK = {
       "types": [
         "Professional Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/yacjcheywb/STC.png",
+      "logo": "assets/media/logos/dir-stc.webp",
       "url": "https://stc-international.nl/"
     },
     {
       "name": "TecnoCampus Mataró",
+      "note": "A university centre, a business park and a start-up incubator, all in one place by the sea.",
       "short": "TM",
       "city": "Mataró",
       "country": "Spain",
@@ -545,11 +564,12 @@ window.PVL_NETWORK = {
       "types": [
         "University Education"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/ikskjknegi/TECNOCAMPUS.png",
+      "logo": "assets/media/logos/dir-tecnocampus.webp",
       "url": "https://www.tecnocampus.cat/es/"
     },
     {
       "name": "Universitat de Barcelona",
+      "note": "A public university with more than five centuries of history, and a leader in research and innovation.",
       "short": "UdB",
       "city": "Barcelona",
       "country": "Spain",
@@ -557,11 +577,12 @@ window.PVL_NETWORK = {
       "types": [
         "University Education"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/vajfaxgqrz/UB.png",
+      "logo": "assets/media/logos/dir-ub.webp",
       "url": "https://web.ub.edu/"
     },
     {
       "name": "Fundació UAB",
+      "note": "Drives training, research and social projects around the Universitat Autònoma de Barcelona.",
       "short": "FU",
       "city": "Bellaterra, Cerdanyola del Vallès",
       "country": "Spain",
@@ -570,11 +591,12 @@ window.PVL_NETWORK = {
         "Higher Vocational Training",
         "University Education"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/azgwtomwsl/FUAB.png",
+      "logo": "assets/media/logos/dir-fuab.webp",
       "url": "https://www.uab.cat/web/fundacio-uab-1345739149870.html"
     },
     {
       "name": "Université Paris 8 Vincennes–Saint-Denis",
+      "note": "Born in Vincennes after May 1968, and a reference in the arts, humanities and social sciences.",
       "short": "UPV",
       "city": "Saint-Denis, Greater Paris",
       "country": "France",
@@ -582,11 +604,12 @@ window.PVL_NETWORK = {
       "types": [
         "University Education"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/dddtyapwiu/PARIS_08.png",
+      "logo": "assets/media/logos/dir-paris-08.webp",
       "url": "https://www.univ-paris8.fr/"
     },
     {
       "name": "Constanța Maritime University",
+      "note": "Its story began in 1972 with the Merchant Maritime Institute. Today it is a public maritime university.",
       "short": "CMU",
       "city": "Constanța",
       "country": "Romania",
@@ -594,11 +617,12 @@ window.PVL_NETWORK = {
       "types": [
         "University Education"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/wqijjaypqf/CONSTANTA.png",
+      "logo": "assets/media/logos/dir-constanta.webp",
       "url": "https://cmu-edu.eu/en/"
     },
     {
       "name": "Institut Escola del Treball",
+      "note": "A vocational centre in Lleida, with programmes from international trade to renewable energy.",
       "short": "IEdT",
       "city": "Lleida",
       "country": "Spain",
@@ -607,11 +631,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/aezxfikxud/ESCOLA_DEL_TREBALL.png",
+      "logo": "assets/media/logos/dir-escola-del-treball.webp",
       "url": "https://www.escoladeltreball.cat/"
     },
     {
       "name": "CPIFP Los Viveros — formerly IES Los Viveros",
+      "note": "A public vocational centre in Seville with a fitting motto: “Cultivate your professional growth”.",
       "short": "CLVfI",
       "city": "Seville",
       "country": "Spain",
@@ -620,11 +645,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/ykqwzfhucm/VIVEROS.png",
+      "logo": "assets/media/logos/dir-viveros.webp",
       "url": "https://cpifplosviveros.es/"
     },
     {
       "name": "Institut Bosc de la Coma",
+      "note": "School, baccalaureate and vocational training under one roof, among the volcanoes of La Garrotxa.",
       "short": "IBdlC",
       "city": "Olot",
       "country": "Spain",
@@ -633,11 +659,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/douxpfqdwe/BOSC_LA_COMA.png",
+      "logo": "assets/media/logos/dir-bosc-la-coma.webp",
       "url": "https://www.boscdelacoma.cat/"
     },
     {
       "name": "ESIC Business & Marketing School — Barcelona campus",
+      "note": "A business and marketing school, from vocational training to master’s degrees and executive programmes.",
       "short": "EBMSB",
       "city": "Barcelona",
       "country": "Spain",
@@ -646,11 +673,12 @@ window.PVL_NETWORK = {
         "Higher Vocational Training",
         "University Education"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/ekgquwqywq/ESIC.png",
+      "logo": "assets/media/logos/dir-esic.webp",
       "url": "https://www.esic.edu/barcelona"
     },
     {
       "name": "ETG — Escola Tècnica Girona",
+      "note": "Thirty-five years training professionals in Girona, from the automotive sector to international trade.",
       "short": "EETG",
       "city": "Girona",
       "country": "Spain",
@@ -659,11 +687,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/arkodbrohm/ETG.png",
+      "logo": "assets/media/logos/dir-etg.webp",
       "url": "https://escolatecnicagirona.com/es/etg/inicio.html"
     },
     {
       "name": "CFMPL — Centre de Formation aux Métiers Portuaires et à la Logistique",
+      "note": "Trains young people for port and logistics jobs in Dakar, and connects them with companies.",
       "short": "CCdFa",
       "city": "Dakar",
       "country": "Senegal",
@@ -672,11 +701,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Professional Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/lhcskcwhyo/CFMPL.png",
+      "logo": "assets/media/logos/dir-cfmpl.webp",
       "url": "https://www.cfmpl.sn/"
     },
     {
       "name": "Universidade Politécnica de Setúbal — formerly Instituto Politécnico de Setúbal",
+      "note": "A public polytechnic in one of Portugal’s great port cities, south of Lisbon.",
       "short": "UPdSf",
       "city": "Setúbal",
       "country": "Portugal",
@@ -685,11 +715,12 @@ window.PVL_NETWORK = {
         "Higher Vocational Training",
         "University Education"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/esakjdgwip/SETUBAL.png",
+      "logo": "assets/media/logos/dir-setubal.webp",
       "url": "https://www.unips.pt/"
     },
     {
       "name": "Universitatea Națională de Știință și Tehnologie POLITEHNICA București",
+      "note": "One of the largest universities in south-eastern Europe, and Romania’s biggest engineering school.",
       "short": "UNdȘș",
       "city": "Bucharest",
       "country": "Romania",
@@ -697,11 +728,12 @@ window.PVL_NETWORK = {
       "types": [
         "University Education"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/wjrnytcike/BUCAREST.png",
+      "logo": "assets/media/logos/dir-bucarest.webp",
       "url": "https://upb.ro/"
     },
     {
       "name": "CIFP Plaiaundi LHII",
+      "note": "Vocational training in Irun, on the border with France, and winner of a Lotzen Saria award.",
       "short": "CPL",
       "city": "Irun, Gipuzkoa",
       "country": "Spain",
@@ -710,11 +742,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/xbfxgtauka/PLAIUNDI.png",
+      "logo": "assets/media/logos/dir-plaiundi.webp",
       "url": "https://www.plaiaundi.eus/es/"
     },
     {
       "name": "Institut Jaume Mimó",
+      "note": "An institute with a motto that could be ours: “Think. Act. Transform.”",
       "short": "IJM",
       "city": "Cerdanyola del Vallès",
       "country": "Spain",
@@ -723,11 +756,12 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/svfhsfadjn/JAUME_MIMO.png",
+      "logo": "assets/media/logos/dir-jaume-mimo.webp",
       "url": "https://agora.xtec.cat/iesjaumemimo/"
     },
     {
       "name": "CIFP Repélega LHII",
+      "note": "The public vocational centre of Portugalete, the town of the famous Vizcaya Bridge.",
       "short": "CRL",
       "city": "Portugalete, Bizkaia",
       "country": "Spain",
@@ -736,7 +770,7 @@ window.PVL_NETWORK = {
         "Vocational Training",
         "Higher Vocational Training"
       ],
-      "logo": "https://d25ltszcjeom5i.cloudfront.net/192897/cnjmmndpjw/REPELEGA.png",
+      "logo": "assets/media/logos/dir-repelega.webp",
       "url": "https://cifprepelega.net/"
     },
     {

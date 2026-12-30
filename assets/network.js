@@ -24,6 +24,7 @@
   var members = D.members;
   var regionOf = function (m) { return (D.countries[m.country] || {}).region || 'Other'; };
   var codeOf = function (c) { return (D.countries[c] || {}).code || c.slice(0, 2).toUpperCase(); };
+  var flagOf = function (c) { return '<svg class="nx-flag" viewBox="0 0 30 20" aria-hidden="true"><use href="assets/flags.svg#' + esc(codeOf(c)) + '"></use></svg>'; };
   var catColour = function (t) { return D.categoryColors[t] || '#164194'; };
   var locationsOf = function (m) { return m.locations || [m.city]; };
   var confirmedOnly = function (list) { return list.filter(function (m) { return !m.pending; }); };
@@ -464,18 +465,21 @@
     $('nx-spot-desc').textContent = regionEmpty
       ? 'No institutions are listed in ' + state.region + ' yet.'
       : state.city ? state.city + ', ' + state.country
-      : state.country !== 'All' ? (citiesOf(list).join(' · ') || 'No institutions match the current filters.')
-      : list.length ? countriesIn.join(', ') + ', connected through practical learning.'
+      : state.country !== 'All' ? (list.length ? 'Choose a city to see who is there.' : 'No institutions match the current filters.')
+      : list.length ? 'Connected through practical learning. Choose a country.'
       : 'No institutions match the current filters.';
     $('nx-fig-inst').textContent = confirmedOnly(list).length;
     $('nx-fig-city').textContent = citiesOf(list).length;
     $('nx-fig-ctry').textContent = countriesIn.length;
+    $('nx-see').textContent = list.length === 1 ? 'Meet the institution' : 'Meet the ' + plural(confirmedOnly(list).length, 'institution');
+    $('nx-see').hidden = !confirmedOnly(list).length;
 
     var locBase = state.country === 'All' ? base : base.filter(function (m) { return m.country === state.country; });
     var locKeys = state.country === 'All'
       ? uniq(locBase.map(function (m) { return m.country; }))
       : citiesOf(locBase);
     $('nx-locs-title').textContent = state.country === 'All' ? 'Countries in view' : 'Cities in ' + state.country;
+    $('nx-locs').className = 'nx-locs' + (state.country === 'All' ? ' nx-locs--flags' : '');
     $('nx-locs').innerHTML = locKeys.length ? locKeys.map(function (k) {
       var n = locBase.filter(function (m) {
         return state.country === 'All' ? m.country === k : locationsOf(m).indexOf(k) !== -1;
@@ -483,9 +487,9 @@
       var attrs = state.country === 'All'
         ? 'data-country="' + esc(k) + '"'
         : 'data-city="' + esc(k) + '" aria-pressed="' + (state.city === k) + '"';
-      var code = state.country === 'All' ? '<span class="nx-code" aria-hidden="true">' + esc(codeOf(k)) + '</span>' : '';
+      var code = state.country === 'All' ? flagOf(k) : '';
       return '<li><button type="button" ' + attrs + ' aria-label="' + esc(k) + ', ' + plural(n, 'institution') + '">' +
-        '<span>' + code + esc(k) + '</span><b aria-hidden="true">' + n + '</b></button></li>';
+        code + '<span>' + esc(k) + '</span><b aria-hidden="true">' + n + '</b></button></li>';
     }).join('') : '<li class="nx-locs-empty">' +
       (regionEmpty ? 'Locations appear here once institutions are listed.' : 'No locations match.') + '</li>';
 
@@ -494,7 +498,7 @@
     $('nx-countries').innerHTML = ['All'].concat(countryList).map(function (c) {
       var n = c === 'All' ? base.length : base.filter(function (m) { return m.country === c; }).length;
       return '<button type="button" class="nx-chip" data-country="' + esc(c) + '" aria-pressed="' +
-        (state.country === c) + '">' + (c === 'All' ? 'All countries' : esc(c)) + '<small>' + n + '</small></button>';
+        (state.country === c) + '">' + (c === 'All' ? 'All countries' : flagOf(c) + esc(c)) + '<small>' + n + '</small></button>';
     }).join('');
 
     var cityChip = $('nx-city-chip');
@@ -527,12 +531,13 @@
       return '<li class="nx-card' + (m.pending ? ' is-pending' : '') + '" style="--cat:' + catColour(type) + '" data-city="' + esc(m.city) +
         '" data-country="' + esc(m.country) + '">' +
         '<span class="nx-logo">' +
-          (m.logo ? '<img src="' + esc(m.logo) + '" alt="" loading="lazy" decoding="async" ' +
+          (m.logo ? '<img src="' + esc(m.logo) + '" alt="" width="460" height="240" loading="lazy" decoding="async" ' +
             'onerror="this.closest(\'.nx-logo\').innerHTML=\'<span class=&quot;nx-logo-fallback&quot;>' + esc(initials) + '</span>\'">'
             : '<span class="nx-logo-fallback">' + esc(initials) + '</span>') +
         '</span>' +
         '<h3>' + esc(m.name) + '</h3>' +
-        '<p class="nx-where">' + esc(m.city) + ', ' + esc(m.country) + '</p>' +
+        '<p class="nx-where">' + (m.pending ? '' : flagOf(m.country)) + esc(m.city) + ', ' + esc(m.country) + '</p>' +
+        (m.note ? '<p class="nx-note">' + esc(m.note) + '</p>' : '') +
         '<div class="nx-card-foot">' +
           '<span class="nx-cat">' + esc(m.type) + '</span>' +
           (m.pending ? '<p class="nx-pending-note">Listed because the country is part of the network. ' +

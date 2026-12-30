@@ -1875,3 +1875,13 @@ span#operational-flow { position: absolute; top: 0; }
   .tailor ul, .gains { grid-template-columns: minmax(0, 1fr); } .tailor .ico { flex: 0 0 80px; width: 80px; height: 80px; } .gains { gap: 24px; } .aud-intro .scene { max-width: 220px; } .aud-intro .btn, .aud-next .btn { width: 100%; justify-content: center; } .aud-next { padding: 24px 20px; }
 }
 @media (prefers-reduced-motion: reduce) { .aud-pick a { transition: none; } }
+
+/* ---------- PVL Network: figures and certificate ---------- */
+.stat-band { padding-block: 30px 22px; } .stat-band .stat-strip { background: none; border-radius: 0; }
+.stat-band .stat-strip div { padding: 4px 28px; background: none; border-left: 1px solid rgba(255,255,255,.22); } .stat-band .stat-strip div:first-child { padding-left: 0; border: 0; }
+.stat-band .stat-strip strong { font-size: clamp(34px, 4vw, 58px); line-height: 1.05; } .stat-band .stat-strip span { margin-top: 6px; font-size: 16px; color: var(--on-navy); } .stat-band .figure-source { margin-top: 18px; }
+.iso-strip { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 24px 36px; align-items: center; padding: 22px 32px; background: #fff; border-radius: var(--r-md); } .stories + .iso-strip { margin-top: 26px; }
+.iso-strip img { display: block; width: 150px; height: auto; } .iso-strip h2, .iso-strip h3 { font-size: clamp(20px, 1.8vw, 25px); line-height: 1.25; } .iso-strip p { max-width: 78ch; margin-top: 6px; line-height: 1.6; color: #44566b; } .iso-strip small { display: block; margin-bottom: 6px; font-size: 13.5px; color: #55657a; }
+@media (max-width: 900px) { .iso-strip { grid-template-columns: auto minmax(0, 1fr); } .iso-strip .btn { grid-column: 2; justify-self: start; } }
+@media (max-width: 760px) { .stat-band .stat-strip { grid-template-columns: 1fr 1fr; gap: 22px 0; } .stat-band .stat-strip div { padding: 0 0 0 18px; } .stat-band .stat-strip div:nth-child(odd) { padding-left: 0; border: 0; } .stat-band .stat-strip span { font-size: 14.5px; } }
+@media (max-width: 560px) { .iso-strip { grid-template-columns: minmax(0, 1fr); padding: 24px 20px; } .iso-strip .btn { grid-column: 1; } }
