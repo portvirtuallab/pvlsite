@@ -23,7 +23,7 @@ const ICON = {
 const S: Record<string, Space> = {
   lab: { id: 'open-lab', label: 'Open Lab', text: 'Cases, companies, ERP, documents and help.', icon: ICON.lab, state: 'open' },
   course: { id: 'cohort', label: 'PVL Immersion Course', text: 'Your group, its sessions and its materials.', icon: ICON.route, state: 'open' },
-  flash: { id: 'flash', label: 'PVL Flash', text: 'The three-hour challenge for your event.', icon: ICON.bolt, state: 'external', href: 'https://portvirtuallab.github.io/flash/' },
+  flash: { id: 'flash', label: 'PVL Flash', text: 'The 3.5-hour challenge for your event.', icon: ICON.bolt, state: 'external', href: 'https://portvirtuallab.github.io/flash/' },
   chiron: { id: 'chiron', label: 'CHIRON', text: 'The educators’ space. It checks its own membership.', icon: ICON.book, state: 'external', href: 'https://chiron.escolaeuropea.eu' },
   world: { id: 'world', label: 'Port Virtual World', text: 'Explore how port communities are built.', icon: ICON.globe, state: 'external', href: 'https://pvw.one/' },
   game: { id: 'game', label: 'Port Virtual Game', text: 'Trade across the Mediterranean. It has its own account.', icon: ICON.game, state: 'external', href: 'https://pvl-game.ctnaval.com/dashboard' },

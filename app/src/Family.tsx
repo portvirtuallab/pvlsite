@@ -3,7 +3,7 @@ import { LazyMotion, animate, domAnimation, m, useInView, useMotionValue, useMot
 
 const FAMILY = [
   { href: 'solutions.html#openlab', logo: 'open-lab', w: 880, h: 260, name: 'Port Virtual Open Lab', text: 'An exclusive space for your centre in our virtual campus.' },
-  { href: 'solutions.html#flash', logo: 'flash', w: 566, h: 260, name: 'Port Virtual Flash', text: 'One operation against the clock, in three hours.' },
+  { href: 'solutions.html#flash', logo: 'flash', w: 566, h: 260, name: 'Port Virtual Flash', text: 'One operation against the clock, in three and a half hours.' },
   { href: 'port-virtual-world.html', logo: 'world', w: 525, h: 260, name: 'Port Virtual World', text: 'Explore how port communities are built.' },
   { href: 'https://pvl-game.ctnaval.com/dashboard', logo: 'game', w: 505, h: 260, name: 'Port Virtual Game', text: 'Trade across the Mediterranean and beat your rivals.' },
   { href: 'chiron.html', logo: 'chiron', w: 330, h: 300, name: 'CHIRON', text: 'Training of Trainers for PVL teachers.' },
