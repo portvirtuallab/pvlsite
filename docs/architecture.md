@@ -239,7 +239,7 @@ Prices are published as **On request** by decision of the product owner.
 ### The network explorer
 
 `assets/network-data.js` holds the member list taken from the PVL.ONE member map maintained by
-Escola Europea: 34 institutions, 27 cities, 10 countries, 3 continents, each with its type of
+Escola Europea: 35 institutions, 28 cities, 11 countries, 3 continents, each with its type of
 education and its own website. The map geometry is a Natural Earth projection of public country
 outlines; the logos are loaded from the institutions' own hosted assets, with an initials
 fallback when one fails.

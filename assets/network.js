@@ -493,21 +493,7 @@
     }).join('') : '<li class="nx-locs-empty">' +
       (regionEmpty ? 'Locations appear here once institutions are listed.' : 'No locations match.') + '</li>';
 
-    /* country chips */
-    var countryList = uniq(members.filter(inRegion).map(function (m) { return m.country; }));
-    $('nx-countries').innerHTML = ['All'].concat(countryList).map(function (c) {
-      var n = c === 'All' ? base.length : base.filter(function (m) { return m.country === c; }).length;
-      return '<button type="button" class="nx-chip" data-country="' + esc(c) + '" aria-pressed="' +
-        (state.country === c) + '">' + (c === 'All' ? 'All countries' : esc(c)) + '<small>' + n + '</small></button>';
-    }).join('');
-
-    var cityChip = $('nx-city-chip');
-    cityChip.hidden = !state.city;
-    if (state.city) {
-      cityChip.innerHTML = esc(state.city) + ' <span aria-hidden="true">✕</span>';
-      cityChip.setAttribute('aria-label', 'Remove city filter: ' + state.city);
-    }
-    $('nx-clear').hidden = state.region === 'All' && state.country === 'All' && !state.city &&
+    $('nx-all').hidden = $('nx-clear').hidden = state.region === 'All' && state.country === 'All' && !state.city &&
       state.type === 'All' && !state.query;
 
     /* results line */
@@ -592,14 +578,8 @@
     markerEls.forEach(function (el) { el.classList.remove('is-highlighted'); });
   });
 
-  $('nx-countries').addEventListener('click', function (e) {
-    var b = e.target.closest('[data-country]');
-    if (!b) return;
-    if (b.dataset.country === 'All') { state.country = 'All'; state.city = null; render(true); }
-    else selectCountry(b.dataset.country);
-  });
-  $('nx-city-chip').addEventListener('click', function () { selectCity(null); });
   $('nx-clear').addEventListener('click', resetAll);
+  $('nx-all').addEventListener('click', resetAll);
   $('nx-empty-reset').addEventListener('click', resetAll);
 
   var queryTimer;

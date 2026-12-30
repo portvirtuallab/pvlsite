@@ -315,7 +315,10 @@
 .nx-segments button[aria-pressed="true"] { background: var(--yellow); color: var(--navy); }
 .nx-segments small { margin-left: 6px; font-size: 12px; opacity: .75; }
 
-.nx-results { padding: 18px 0 22px; font-size: 14px; color: var(--muted); }
+.nx-resultbar { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; padding: 0 0 20px; }
+.nx-all { min-height: 40px; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; font-size: 14px; font-weight: 700; color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+.nx-all[hidden] { display: none; }
+.nx-results { margin: 0; font-size: 14px; color: var(--muted); }
 .nx-results strong { color: var(--ink); font-weight: 700; }
 
 /* ---------- empty state ---------- */

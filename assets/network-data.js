@@ -774,6 +774,19 @@ window.PVL_NETWORK = {
       "url": "https://cifprepelega.net/"
     },
     {
+      "name": "La Salle Gràcia",
+      "note": "A Barcelona school that goes from infant education to higher vocational training, including international trade.",
+      "short": "LSG",
+      "city": "Barcelona",
+      "country": "Spain",
+      "type": "Higher Vocational Training",
+      "types": [
+        "Higher Vocational Training"
+      ],
+      "logo": "assets/media/logos/dir-la-salle-gracia.webp",
+      "url": "https://gracia.lasalle.cat/"
+    },
+    {
       "name": "Egypt — institution to be confirmed",
       "short": "EG",
       "city": "To be confirmed",
