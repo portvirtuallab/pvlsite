@@ -205,8 +205,9 @@
 .nx-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 18px; }
 .nx-card {
   position: relative;
-  display: flex; flex-direction: column;
-  padding: 22px;
+  /* logo, name, place, note and foot share their rows with the cards beside them */
+  display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0;
+  padding: 18px 22px 16px;
   background: #fff;
   border: 1px solid var(--line);
   border-radius: var(--r-md);
@@ -224,7 +225,7 @@
 
 .nx-logo {
   display: flex; align-items: center; justify-content: center;
-  height: 150px; margin-bottom: 16px;
+  height: 104px; margin-bottom: 14px;
   border-radius: var(--r-sm);
   background: #fff;
   overflow: hidden;
@@ -235,7 +236,7 @@
 .nx-logo img {
   display: block;
   width: auto; height: auto;
-  max-width: 100%; max-height: 126px;
+  max-width: 100%; max-height: 92px;
 }
 .nx-logo-fallback {
   display: grid; place-items: center;
@@ -246,9 +247,9 @@
   color: var(--cat, var(--blue));
 }
 .nx-card h3 { font-family: Inter, sans-serif; font-size: 17px; line-height: 1.35; font-weight: 600; letter-spacing: 0; color: var(--ink); }
-.nx-where { display: flex; gap: 9px; align-items: center; margin-top: 8px; font-size: 14px; color: #55657a; }
-.nx-note { margin-top: 12px; font-size: 15px; line-height: 1.55; color: #44566b; }
-.nx-card-foot { margin-top: auto; padding-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+.nx-where { margin-top: 6px; font-size: 14px; color: #55657a; }
+.nx-note { margin-top: 10px; font-size: 13.5px; line-height: 1.5; color: #44566b; }
+.nx-card-foot { padding-top: 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
 .nx-cat { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; color: var(--muted); }
 .nx-cat::before { content: ''; flex: none; width: 10px; height: 10px; border-radius: 3px; background: var(--cat, var(--blue)); }
 .nx-actions {

@@ -498,7 +498,7 @@
     $('nx-countries').innerHTML = ['All'].concat(countryList).map(function (c) {
       var n = c === 'All' ? base.length : base.filter(function (m) { return m.country === c; }).length;
       return '<button type="button" class="nx-chip" data-country="' + esc(c) + '" aria-pressed="' +
-        (state.country === c) + '">' + (c === 'All' ? 'All countries' : flagOf(c) + esc(c)) + '<small>' + n + '</small></button>';
+        (state.country === c) + '">' + (c === 'All' ? 'All countries' : esc(c)) + '<small>' + n + '</small></button>';
     }).join('');
 
     var cityChip = $('nx-city-chip');
@@ -536,8 +536,8 @@
             : '<span class="nx-logo-fallback">' + esc(initials) + '</span>') +
         '</span>' +
         '<h3>' + esc(m.name) + '</h3>' +
-        '<p class="nx-where">' + (m.pending ? '' : flagOf(m.country)) + esc(m.city) + ', ' + esc(m.country) + '</p>' +
-        (m.note ? '<p class="nx-note">' + esc(m.note) + '</p>' : '') +
+        '<p class="nx-where">' + esc(m.city) + ', ' + esc(m.country) + '</p>' +
+        '<p class="nx-note">' + esc(m.note || '') + '</p>' +
         '<div class="nx-card-foot">' +
           '<span class="nx-cat">' + esc(m.type) + '</span>' +
           (m.pending ? '<p class="nx-pending-note">Listed because the country is part of the network. ' +
